@@ -1,0 +1,19 @@
+<!doctype html>
+<style>body{font:13px system-ui;margin:16px}button{font:inherit;padding:8px 12px;margin-right:8px}</style>
+<p id="status">Reading variables…</p>
+<button id="download" disabled>Download variables.json</button>
+<button onclick="parent.postMessage({pluginMessage:'close'},'*')">Close</button>
+<script>
+onmessage = event => {
+  const { json, count, collections } = event.data.pluginMessage;
+  document.getElementById('status').textContent = `${count} variables in ${collections} collections.`;
+  const button = document.getElementById('download');
+  button.disabled = false;
+  button.onclick = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+    a.download = 'variables.json';
+    a.click();
+  };
+};
+</script>
