@@ -21,3 +21,6 @@ component-state-bindings.json
 design-system-engine-check-result.json
 .design-system-engine-out/
 .claude/settings.local.json
+
+# Generated token outputs are committed so native packages can use them without Node.
+!tokens/build/

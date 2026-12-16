@@ -1,0 +1,4 @@
+{
+  "$description": "Known contrast failures in the Figma tokens. Fix them in Figma, then run npm run tokens:contrast -- --update-baseline. New failures fail CI.",
+  "failures": []
+}
