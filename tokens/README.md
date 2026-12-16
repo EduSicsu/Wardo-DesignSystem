@@ -54,6 +54,20 @@ A mode block contains every token whose value changes with that collection, incl
 
 `npm run tokens:check` fails when any generated file is stale and runs `npm run tokens:contrast`, which checks text and non-text contrast pairs in all ten themes. Known failures would be listed in `contrast-baseline.json`; it is currently empty because every pair passes.
 
-## Not yet done (Phase 2)
+## Where the outputs are used
 
-The React components, `src/styles/tokens.css`, and the native `ColorTokens.swift`/`ColorTokens.kt` still use the older snapshot in `colors.figma.json` and `controls.figma.json`. Moving them onto these generated files changes some values (see the Phase 1 PR for the list) and needs a visual review.
+- Web: `scripts/build-tokens.mjs` copies `css/wardo-tokens.css` into `src/styles/tokens.css` and prepends it to `styles.css`. `components.css` uses the spacing, padding, radius and motion tokens instead of literal values.
+- Apple: `native/apple/Sources/WardoDesignSystem/Generated/WardoTokens.swift`, plus the generated `ColorTokens.swift` and `ControlTokens.swift`.
+- Android: `native/android/src/main/kotlin/com/wardo/designsystem/tokens/WardoTokens.kt`, plus the generated `ColorTokens.kt` and `ControlTokens.kt`.
+
+## Modes in CSS
+
+- Mode selectors match case-insensitively (`data-wardo-size="M"` and `"m"` both work).
+- Older markup keeps working: `data-wardo-size="Chonky"`/`"Hero"` select `3XL`/`4XL`, `data-wardo-condition` selects the Shape modes, and `--control-theme-radius` is a deprecated copy of `--control-shape-radius`.
+- When one element sets two related collections (size and shape on a button), a combined selector carries the jointly resolved value.
+- Limitation: when the two attributes are on different elements (shape on a parent, size on a child), the inner block resolves the other collection at its default mode.
+
+## Still to do
+
+- Native component code still has some literal spacing and type values; moving them onto `WardoTokens` needs native builds in CI (Phase 3).
+- Writing code syntax back into Figma is deferred until Figma editing resumes (see AGENTS.md).

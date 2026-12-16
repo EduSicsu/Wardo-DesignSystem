@@ -93,9 +93,9 @@ See [`native/README.md`](native/README.md) for the Apple and Android source pack
 
 ## Tokens and maintenance
 
-`tokens/colors.figma.json` and `tokens/controls.figma.json` record the exported Figma values from November 6, 2026. `npm run tokens` generates `src/styles/tokens.css` and the combined stylesheet. The generator validates every color and resolves alias opacity. It adds web-only readable foreground aliases where an original foreground/background pair falls below 4.5:1; the original Figma token values remain unchanged.
+All tokens come from the Figma variables export in `tokens/figma/variables.json` (see [`tokens/README.md`](tokens/README.md)). `npm run tokens` converts it to W3C DTCG files, generates every platform output, and packages them: `src/styles/tokens.css` and the combined `styles.css` for web, `ColorTokens`/`ControlTokens` plus the full `WardoTokens` file in each native package. The web stylesheet adds readable foreground aliases where an original foreground/background pair falls below 4.5:1; the Figma values themselves are never changed.
 
-These files are snapshots; changing Figma does not automatically update this repository. Re-export, regenerate, and run checks after design changes.
+Changing Figma does not update this repository automatically. Re-export with the plugin in `tools/figma-variables-export`, run `npm run tokens`, and run the checks.
 
 ## Verify and build
 

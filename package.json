@@ -29,7 +29,7 @@
   ],
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "tokens": "node scripts/build-tokens.mjs && npm run tokens:import && npm run tokens:build",
+    "tokens": "npm run tokens:import && npm run tokens:build && node scripts/build-tokens.mjs",
     "typecheck": "tsc --noEmit",
     "build": "npm run tokens && vite build && tsc -p tsconfig.build.json && cp src/styles/styles.css dist/styles.css",
     "build:demo": "vite build --config vite.demo.config.ts",
@@ -42,7 +42,7 @@
     "coverage:complete": "node scripts/coverage.mjs check --complete",
     "coverage:lookup": "node scripts/coverage.mjs lookup",
     "coverage:summary": "node scripts/coverage.mjs summary",
-    "tokens:check": "node scripts/build-tokens.mjs --check && node scripts/tokens/import-figma.mjs --check && node scripts/tokens/build.mjs --check && npm run tokens:contrast",
+    "tokens:check": "node scripts/tokens/import-figma.mjs --check && node scripts/tokens/build.mjs --check && node scripts/build-tokens.mjs --check && npm run tokens:contrast",
     "tokens:import": "node scripts/tokens/import-figma.mjs",
     "tokens:build": "node scripts/tokens/build.mjs",
     "tokens:contrast": "node scripts/tokens/contrast.mjs"
