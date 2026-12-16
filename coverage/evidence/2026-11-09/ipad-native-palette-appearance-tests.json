@@ -1,0 +1,109 @@
+{
+  "devices" : [
+    {
+      "architecture" : "arm64",
+      "deviceId" : "E4C6690C-4056-475D-9565-02E40401B066",
+      "deviceName" : "Wardo iPad QA",
+      "modelName" : "iPad Pro 13-inch (M5)",
+      "osBuildNumber" : "24B8117",
+      "osVersion" : "27.2",
+      "platform" : "iOS Simulator"
+    }
+  ],
+  "testNodes" : [
+    {
+      "children" : [
+        {
+          "children" : [
+            {
+              "children" : [
+                {
+                  "children" : [
+                    {
+                      "name" : "XCTAssertTrue failed",
+                      "nodeType" : "Failure Message",
+                      "sourceLocation" : {
+                        "filePath" : "/tmp/wardo-web-validation/native/apple/Sample/WardoCatalogueUITests/CatalogueUITests.swift",
+                        "lineNumber" : 353
+                      }
+                    },
+                    {
+                      "name" : "Update the Info.plist: Support for all orientations will soon be required.",
+                      "nodeType" : "Runtime Warning",
+                      "sourceLocation" : {
+                        "filePath" : "/tmp/wardo-web-validation/native/apple/Sample/CatalogueApp.swift",
+                        "lineNumber" : 0
+                      }
+                    }
+                  ],
+                  "duration" : "58s",
+                  "durationInSeconds" : 58.180299043655396,
+                  "name" : "testNativeActivityPresentsAndCancelsWithoutSending()",
+                  "nodeIdentifier" : "CatalogueUITests/testNativeActivityPresentsAndCancelsWithoutSending()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests/testNativeActivityPresentsAndCancelsWithoutSending",
+                  "nodeType" : "Test Case",
+                  "result" : "Failed"
+                },
+                {
+                  "children" : [
+                    {
+                      "name" : "Update the Info.plist: Support for all orientations will soon be required.",
+                      "nodeType" : "Runtime Warning",
+                      "sourceLocation" : {
+                        "filePath" : "/tmp/wardo-web-validation/native/apple/Sample/CatalogueApp.swift",
+                        "lineNumber" : 0
+                      }
+                    }
+                  ],
+                  "duration" : "53s",
+                  "durationInSeconds" : 53.44946801662445,
+                  "name" : "testNativeContextMenuUsesPreviewDisabledActionsAndSubmenus()",
+                  "nodeIdentifier" : "CatalogueUITests/testNativeContextMenuUsesPreviewDisabledActionsAndSubmenus()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests/testNativeContextMenuUsesPreviewDisabledActionsAndSubmenus",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                },
+                {
+                  "children" : [
+                    {
+                      "name" : "Update the Info.plist: Support for all orientations will soon be required.",
+                      "nodeType" : "Runtime Warning",
+                      "sourceLocation" : {
+                        "filePath" : "/tmp/wardo-web-validation/native/apple/Sample/CatalogueApp.swift",
+                        "lineNumber" : 0
+                      }
+                    }
+                  ],
+                  "duration" : "44s",
+                  "durationInSeconds" : 44.53241205215454,
+                  "name" : "testNativePresentationsAdaptToDarkRTLAndLargeText()",
+                  "nodeIdentifier" : "CatalogueUITests/testNativePresentationsAdaptToDarkRTLAndLargeText()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests/testNativePresentationsAdaptToDarkRTLAndLargeText",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                }
+              ],
+              "name" : "CatalogueUITests",
+              "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests",
+              "nodeType" : "Test Suite",
+              "result" : "Failed"
+            }
+          ],
+          "name" : "WardoCatalogueUITests",
+          "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests",
+          "nodeType" : "UI test bundle",
+          "result" : "Failed"
+        }
+      ],
+      "name" : "WardoCatalogue",
+      "nodeType" : "Test Plan",
+      "result" : "Failed"
+    }
+  ],
+  "testPlanConfigurations" : [
+    {
+      "configurationId" : "1",
+      "configurationName" : "Test Scheme Action"
+    }
+  ]
+}
