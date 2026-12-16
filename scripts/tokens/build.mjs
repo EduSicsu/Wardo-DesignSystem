@@ -314,7 +314,7 @@ const modeSelector = (c, m) => {
       default: return d(v);
     }
   };
-  let s = `// ${HEADER}\n// Dimensions are logical pixels.\n// ignore_for_file: constant_identifier_names, public_member_api_docs\nimport 'dart:ui' show lerpDouble;\n\nimport 'package:flutter/animation.dart' show Cubic;\nimport 'package:flutter/material.dart';\n`;
+  let s = `// ${HEADER}\n// Dimensions are logical pixels.\n// ignore_for_file: constant_identifier_names, public_member_api_docs\n// Uses only package:flutter/widgets.dart, so it works with Material, Cupertino or custom widget sets.\nimport 'dart:ui' show lerpDouble;\n\nimport 'package:flutter/widgets.dart';\n`;
   for (const c of collections) {
     s += `\n/// Figma collection “${c.name}”${c.modes.length > 1 ? ` at its default mode (${c.default}).` : '.'}\nabstract final class ${typeName(c)} {\n`;
     for (const t of tokens.filter(t => t.collection === c.name)) s += `  static const ${dType(t)} ${safe(memberName.get(t.key))} = ${dv(t, defaults.get(t.key))};\n`;
@@ -326,7 +326,7 @@ const modeSelector = (c, m) => {
     const T = typeName(c);
     const fields = affected.map(p => tokens.byKey.get(p));
     const isTheme = c.name === 'Color Tokens';
-    s += `\n/// Values that change with the “${c.name}” modes.${isTheme ? ' Add to ThemeData.extensions.' : ''}\n@immutable\nclass ${T}Values${isTheme ? ` extends ThemeExtension<${T}Values>` : ''} {\n  const ${T}Values({\n`;
+    s += `\n/// Values that change with the “${c.name}” modes.${isTheme ? ' Provide them with WardoTheme; with Material, wrap them in a ThemeExtension if you prefer.' : ''}\n@immutable\nclass ${T}Values {\n  const ${T}Values({\n`;
     s += fields.map(t => `    required this.${safe(fullName(t))},`).join('\n') + '\n  });\n\n';
     s += fields.map(t => `  final ${dType(t)} ${safe(fullName(t))};`).join('\n') + '\n';
     for (const [m, values] of modes) {
@@ -336,11 +336,16 @@ const modeSelector = (c, m) => {
     s += `\n  static const Map<String, ${T}Values> modes = {\n`;
     s += c.modes.map(m => `    '${m}': ${safe(camel(m))},`).join('\n') + '\n  };\n';
     if (isTheme) {
-      s += `\n  @override\n  ${T}Values copyWith() => this;\n\n  @override\n  ${T}Values lerp(${T}Values? other, double t) {\n    if (other == null) return this;\n    return ${T}Values(\n`;
+      s += `\n  /// Interpolates between two themes, for animated theme changes.\n  ${T}Values lerp(${T}Values? other, double t) {\n    if (other == null) return this;\n    return ${T}Values(\n`;
       s += fields.map(f => { const n = safe(fullName(f)); return f.type === 'color' ? `      ${n}: Color.lerp(${n}, other.${n}, t)!,` : f.type === 'dimension' || f.type === 'number' ? `      ${n}: lerpDouble(${n}, other.${n}, t)!,` : `      ${n}: t < 0.5 ? ${n} : other.${n},`; }).join('\n');
       s += '\n    );\n  }\n';
     }
     s += '}\n';
+    if (isTheme) {
+      const hasDouble = fields.some(f => f.type === 'dimension' || f.type === 'number');
+      if (!hasDouble) s = s.replace("import 'dart:ui' show lerpDouble;\n\n", '');
+      s += `\n/// Provides the active Wardo colour theme to the widgets below it.\nclass WardoTheme extends InheritedWidget {\n  const WardoTheme({super.key, required this.colors, required super.child});\n\n  final ${T}Values colors;\n\n  /// The nearest theme's colours, or the default (${c.default}) when none is above [context].\n  static ${T}Values of(BuildContext context) =>\n      context.dependOnInheritedWidgetOfExactType<WardoTheme>()?.colors ?? ${T}Values.${safe(camel(c.default))};\n\n  @override\n  bool updateShouldNotify(WardoTheme oldWidget) => colors != oldWidget.colors;\n}\n`;
+    }
   }
   await out.write(join(paths.build, 'flutter/wardo_tokens.dart'), s);
 }
