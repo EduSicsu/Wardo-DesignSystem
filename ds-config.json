@@ -1,0 +1,44 @@
+{
+  "figmaFileKey": "rkJclvwYpmw9ja5vUwkl3P",
+  "frames": [],
+  "figma": {
+    "colorCollection": "Color",
+    "sizingCollection": null,
+    "primitivePrefix": "primitives/",
+    "fromCapture": [
+      "colorCollection",
+      "sizingCollection",
+      "modes",
+      "namingConvention"
+    ],
+    "modes": [
+      {
+        "name": "Light",
+        "snapshotKey": "light",
+        "cssSelector": "root"
+      },
+      {
+        "name": "Dark",
+        "snapshotKey": "dark",
+        "cssSelector": "data:wardo-theme=wardo-dark"
+      }
+    ]
+  },
+  "paths": {
+    "themeCSS": [
+      "src/styles/styles.css",
+      "src/styles/tokens.css"
+    ],
+    "snapshotVars": "src/styles/figma-vars.snapshot.json",
+    "snapshotStructure": "src/styles/figma-structure.snapshot.json",
+    "compPropsSnapshot": "src/styles/figma-component-props.snapshot.json",
+    "snapshotFrameGeometry": "src/styles/figma-frame-geometry.snapshot.json",
+    "snapshotIcons": "src/styles/figma-icons.snapshot.json",
+    "snapshotScreenComponents": "src/styles/figma-screen-components.snapshot.json",
+    "pluginCSS": [],
+    "plugins": []
+  },
+  "visualRefs": ".design-system-engine-refs",
+  "knownUnusedVars": [],
+  "knownHardcodedExceptions": []
+}

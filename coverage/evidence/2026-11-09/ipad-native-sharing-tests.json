@@ -1,0 +1,53 @@
+{
+  "devices" : [
+    {
+      "architecture" : "arm64",
+      "deviceId" : "E4C6690C-4056-475D-9565-02E40401B066",
+      "deviceName" : "Wardo iPad QA",
+      "modelName" : "iPad Pro 13-inch (M5)",
+      "osBuildNumber" : "24B8117",
+      "osVersion" : "27.2",
+      "platform" : "iOS Simulator"
+    }
+  ],
+  "testNodes" : [
+    {
+      "children" : [
+        {
+          "children" : [
+            {
+              "children" : [
+                {
+                  "duration" : "52s",
+                  "durationInSeconds" : 52.943949937820435,
+                  "name" : "testNativeActivityPresentsAndCancelsWithoutSending()",
+                  "nodeIdentifier" : "CatalogueUITests/testNativeActivityPresentsAndCancelsWithoutSending()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests/testNativeActivityPresentsAndCancelsWithoutSending",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                }
+              ],
+              "name" : "CatalogueUITests",
+              "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests",
+              "nodeType" : "Test Suite",
+              "result" : "Passed"
+            }
+          ],
+          "name" : "WardoCatalogueUITests",
+          "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests",
+          "nodeType" : "UI test bundle",
+          "result" : "Passed"
+        }
+      ],
+      "name" : "WardoCatalogue",
+      "nodeType" : "Test Plan",
+      "result" : "Passed"
+    }
+  ],
+  "testPlanConfigurations" : [
+    {
+      "configurationId" : "1",
+      "configurationName" : "Test Scheme Action"
+    }
+  ]
+}

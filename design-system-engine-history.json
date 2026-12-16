@@ -1,0 +1,137 @@
+[
+  {
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T15:33:25.058Z",
+    "pass": 2,
+    "planLimited": 16,
+    "fail": 7,
+    "total": 25,
+    "gates": [
+      {
+        "label": "Data is up to date  (Figma snapshots & build output are current)",
+        "pass": false,
+        "planLimited": false
+      },
+      {
+        "label": "Figma frame unchanged  (live frame vs saved reference screenshot)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Token values  (color · sizing · typography · breakpoints · text)",
+        "pass": false,
+        "planLimited": false
+      },
+      {
+        "label": "Tokens used in screens exist in CSS  (every token bound in a DS screen has a CSS variable)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Every mode is covered  (tokens adapt across light/dark and all configured modes)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Exception lists are valid  (no stale or overly broad entries)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "No invented CSS variables  (every CSS variable traces back to a Figma token)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Docs tell the truth  (a doc of the system references only tokens & vars that exist)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "No invented text casing  (no text-transform the DS/Figma does not define)",
+        "pass": true,
+        "planLimited": false
+      },
+      {
+        "label": "No hand-built DS components  (screens use the DS component, not a local look-alike)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Clean CSS  (no unused variables · no values that contradict Figma · safe containment)",
+        "pass": false,
+        "planLimited": false
+      },
+      {
+        "label": "Nested components keep their own styles  (no parent rule overrides a child component)",
+        "pass": false,
+        "planLimited": false
+      },
+      {
+        "label": "Structure  (height · spacing · base-rule variable bindings)",
+        "pass": false,
+        "planLimited": false
+      },
+      {
+        "label": "All states are built  (each state implemented · correct selector · variable in the right rule)",
+        "pass": true,
+        "planLimited": false
+      },
+      {
+        "label": "Component props match Figma  (names, defaults, variant options & slots vs code)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Sub-components match Figma  (the sub-components Figma nests are the ones the code uses)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Templates compose the right components  (each template/page uses the components Figma composes)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Markup  (ids · component classes · icon references · every DS screen control is built)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Required pieces are in place  (icon slots · component slots · form controls)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Icons  (symbol markup · path data · live Figma check · every Figma icon is in the code)",
+        "pass": false,
+        "planLimited": false
+      },
+      {
+        "label": "Transitions  (duration · easing · property per DS selector)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Motion  (easing & duration variables → CSS)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "Shadows  (Figma effect styles → CSS box-shadow)",
+        "pass": false,
+        "planLimited": false
+      },
+      {
+        "label": "Renders correctly in a browser  (real computed styles vs the DS spec)",
+        "pass": true,
+        "planLimited": true
+      },
+      {
+        "label": "What this audit actually checked  (which DS components & states are covered)",
+        "pass": true,
+        "planLimited": true
+      }
+    ]
+  }
+]

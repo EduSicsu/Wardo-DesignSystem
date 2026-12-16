@@ -1,0 +1,90 @@
+{
+  "devices" : [
+    {
+      "architecture" : "arm64",
+      "deviceId" : "6BB26579-D4E8-4C8F-A425-EB29B68D7A92",
+      "deviceName" : "Wardo iPhone QA",
+      "modelName" : "iPhone 18 Pro",
+      "osBuildNumber" : "24B8117",
+      "osVersion" : "27.2",
+      "platform" : "iOS Simulator"
+    }
+  ],
+  "testNodes" : [
+    {
+      "children" : [
+        {
+          "children" : [
+            {
+              "children" : [
+                {
+                  "children" : [
+                    {
+                      "name" : "XCTAssertTrue failed",
+                      "nodeType" : "Failure Message",
+                      "sourceLocation" : {
+                        "filePath" : "/tmp/wardo-web-validation/native/apple/Sample/WardoCatalogueUITests/CatalogueUITests.swift",
+                        "lineNumber" : 317
+                      }
+                    }
+                  ],
+                  "duration" : "43s",
+                  "durationInSeconds" : 43.58930993080139,
+                  "name" : "testNativeActivityPresentsAndCancelsWithoutSending()",
+                  "nodeIdentifier" : "CatalogueUITests/testNativeActivityPresentsAndCancelsWithoutSending()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests/testNativeActivityPresentsAndCancelsWithoutSending",
+                  "nodeType" : "Test Case",
+                  "result" : "Failed"
+                },
+                {
+                  "duration" : "58s",
+                  "durationInSeconds" : 58.03082311153412,
+                  "name" : "testNativeAlertFieldsRolesAndApplicationCallbacks()",
+                  "nodeIdentifier" : "CatalogueUITests/testNativeAlertFieldsRolesAndApplicationCallbacks()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests/testNativeAlertFieldsRolesAndApplicationCallbacks",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                },
+                {
+                  "duration" : "43s",
+                  "durationInSeconds" : 43.30449092388153,
+                  "name" : "testNativeContextMenuUsesPreviewDisabledActionsAndSubmenus()",
+                  "nodeIdentifier" : "CatalogueUITests/testNativeContextMenuUsesPreviewDisabledActionsAndSubmenus()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests/testNativeContextMenuUsesPreviewDisabledActionsAndSubmenus",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                },
+                {
+                  "duration" : "35s",
+                  "durationInSeconds" : 35.71034598350525,
+                  "name" : "testNativePageSheetStacksAndRestoresItsPresenter()",
+                  "nodeIdentifier" : "CatalogueUITests/testNativePageSheetStacksAndRestoresItsPresenter()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests/testNativePageSheetStacksAndRestoresItsPresenter",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                }
+              ],
+              "name" : "CatalogueUITests",
+              "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests/CatalogueUITests",
+              "nodeType" : "Test Suite",
+              "result" : "Failed"
+            }
+          ],
+          "name" : "WardoCatalogueUITests",
+          "nodeIdentifierURL" : "test://com.apple.xcode/WardoCatalogue/WardoCatalogueUITests",
+          "nodeType" : "UI test bundle",
+          "result" : "Failed"
+        }
+      ],
+      "name" : "WardoCatalogue",
+      "nodeType" : "Test Plan",
+      "result" : "Failed"
+    }
+  ],
+  "testPlanConfigurations" : [
+    {
+      "configurationId" : "1",
+      "configurationName" : "Test Scheme Action"
+    }
+  ]
+}

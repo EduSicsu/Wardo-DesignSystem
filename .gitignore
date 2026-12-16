@@ -11,3 +11,13 @@ test-results/
 **/.gradle/
 **/build/
 **/local.properties
+coverage/WORK-IN-PROGRESS.md
+
+# rms-design-system-engine: secrets + auto-generated transients - do not commit
+.env
+bound-tokens.json
+component-state-tokens.json
+component-state-bindings.json
+design-system-engine-check-result.json
+.design-system-engine-out/
+.claude/settings.local.json
