@@ -1,58 +1,68 @@
-import { readFile, writeFile } from 'node:fs/promises';
-import { generateControlTokens } from './control-tokens.mjs';
+// Packages the generated Figma tokens into the web stylesheet and the native libraries.
+// Source: tokens/dtcg (imported from Figma by scripts/tokens/import-figma.mjs).
+// Run after scripts/tokens/build.mjs; `npm run tokens` runs the whole chain.
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { generateControlTokens, controlTokensFromModel } from './control-tokens.mjs';
+import { loadTokens } from './tokens/model.mjs';
+import { paths, root, writer, camel } from './tokens/shared.mjs';
+
 const checkOnly = process.argv.includes('--check');
-const colors = JSON.parse(await readFile(new URL('../tokens/colors.figma.json', import.meta.url), 'utf8'));
-for(const token of colors.tokens) for(const [mode,value] of Object.entries(token.modes)) if(!/^#[0-9a-f]{6}([0-9a-f]{2})?$/i.test(value)) throw Error(`Invalid color: ${token.name}, ${mode}`);
-const controls = JSON.parse(await readFile(new URL('../tokens/controls.figma.json', import.meta.url), 'utf8'));
-export const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-function rgb(hex){return [1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255);}
-function luminance(hex){return rgb(hex).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);}
-function contrast(a,b){const x=luminance(a),y=luminance(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);}
-function readable(preferred,backgrounds){if(backgrounds.every(bg=>contrast(preferred,bg)>=4.5))return preferred;return ['#161615','#fffdfc','#000000','#ffffff'].sort((a,b)=>Math.min(...backgrounds.map(bg=>contrast(b,bg)))-Math.min(...backgrounds.map(bg=>contrast(a,bg))))[0];}
-let css = '/* Generated from Figma. Edit tokens/*.figma.json, then npm run tokens. */\n';
-for (const mode of colors.modes) {
-  css += `${mode === 'Wardo Light' ? ':root, ' : ''}[data-wardo-theme="${slug(mode)}"] {\n`;
-  for (const t of colors.tokens) css += `  --${slug(t.name.replace('color/semantic/', 'color/'))}: ${t.modes[mode]};\n`;
-  const color = name => colors.tokens.find(t=>t.name===`color/semantic/${name}`).modes[mode];
-  // Web readability aliases preserve the exact Figma snapshot and adapt only rendered text.
-  const surfaces=[color('background/default'),color('background/raised')];
-  css += `  --color-action-transparent-foreground: ${readable(color('text/brand'),surfaces)};\n`;
-  for(const tone of ['success','warning','error','info']) {
-    const fg=color(`feedback/${tone}-foreground`),bg=color(`feedback/${tone}-background`);
-    css += `  --color-feedback-${tone}-readable: ${readable(fg,[bg])};\n`;
-    css += `  --color-feedback-${tone}-text: ${readable(fg,surfaces)};\n`;
-  }
-  css += `  color-scheme: ${mode.endsWith('Dark') ? 'dark' : 'light'};\n}\n`;
+const out = writer(checkOnly);
+const model = await loadTokens();
+const at = p => join(root, p);
+
+// ---------- Web: tokens.css and the combined styles.css ----------
+const tokensCss = await readFile(join(paths.build, 'css/wardo-tokens.css'), 'utf8');
+const componentsCss = await readFile(at('src/styles/components.css'), 'utf8');
+await out.write(at('src/styles/tokens.css'), tokensCss);
+await out.write(at('src/styles/styles.css'), `${tokensCss}\n${componentsCss}`);
+
+// ---------- Native: full token files inside each package ----------
+await out.write(at('native/apple/Sources/WardoDesignSystem/Generated/WardoTokens.swift'), await readFile(join(paths.build, 'swift/WardoTokens.swift'), 'utf8'));
+await out.write(at('native/android/src/main/kotlin/com/wardo/designsystem/tokens/WardoTokens.kt'), await readFile(join(paths.build, 'kotlin/WardoTokens.kt'), 'utf8'));
+
+// ---------- Native: theme colour API (WardoColorToken / WardoColors) ----------
+// Same public API as before; the values now come from the Figma "Color Tokens" collection.
+const themeCollection = model.collections.find(c => c.name === 'Color Tokens');
+const themeModes = themeCollection.modes;
+const perTheme = new Map(themeModes.map(m => [m, model.resolve({ 'Color Tokens': m })]));
+const colorTokens = model.tokens.filter(t => t.collection === 'Color Tokens' && t.type === 'color').map(t => {
+  const key = (t.path[0] === 'color' && t.path[1] === 'semantic' ? t.path.slice(2) : t.path).join('/');
+  return { key, symbol: camel(key), values: Object.fromEntries(themeModes.map(m => [m, perTheme.get(m).get(t.key)])) };
+});
+{
+  const seen = new Set();
+  for (const t of colorTokens) { if (seen.has(t.symbol)) throw Error(`Duplicate native colour symbol ${t.symbol}`); seen.add(t.symbol); }
 }
-const sizes = controls.find(t=>t.name==='control/size/min-height');
-for (const size of Object.keys(sizes.modes)) {
-  css += `${size === 'M' ? ':root, ' : ''}[data-wardo-size="${size}"] {\n`;
-  for(const token of controls.filter(t=>Object.hasOwn(t.modes,size))) css+=`  --${slug(token.name)}: ${Number((token.modes[size]/16).toFixed(6))}rem;\n`;
-  css += '}\n';
+const themes = themeModes.map(mode => ({ mode, swift: camel(mode), kotlin: camel(mode)[0].toUpperCase() + camel(mode).slice(1) }));
+const rgba = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255).concat(hex.length === 9 ? parseInt(hex.slice(7, 9), 16) / 255 : 1);
+const GEN = '// Generated by npm run tokens from tokens/dtcg (Figma "Color Tokens"). Do not edit by hand.\n';
+
+let swift = `${GEN}import SwiftUI\npublic enum WardoColorToken: String, CaseIterable, Sendable {\n`;
+for (const t of colorTokens) swift += `    case ${t.symbol} = "${t.key}"\n`;
+swift += '    public func color(in theme: WardoTheme) -> Color {\n        let rgba: (Double, Double, Double, Double)\n        switch self {\n';
+for (const t of colorTokens) {
+  swift += `        case .${t.symbol}:\n            switch theme {\n`;
+  for (const { mode, swift: theme } of themes) swift += `            case .${theme}: rgba = (${rgba(t.values[mode]).join(', ')})\n`;
+  swift += '            }\n';
 }
-css += ':root { --control-content-padding-x: 1.5rem; --control-content-padding-y: .75rem; --control-theme-radius: .5rem; --font-heading: "Geologica Variable", "Geologica", system-ui, sans-serif; --font-body: "Source Serif 4 Variable", "Source Serif 4", Georgia, serif; }\n';
-css += '[data-wardo-condition="serious"] { --control-theme-radius: .25rem; }\n[data-wardo-condition="chonky"] { --control-theme-radius: 16rem; }\n';
-await writeIfChanged(new URL('../src/styles/tokens.css', import.meta.url), css);
-const base=await readFile(new URL('../src/styles/components.css',import.meta.url),'utf8');
-await writeIfChanged(new URL('../src/styles/styles.css', import.meta.url), css+'\n'+base);
-console.log(`Generated ${colors.tokens.length} color tokens × ${colors.modes.length} themes and ${Object.keys(sizes.modes).length} sizes.`);
+swift += '        }\n        return Color(.sRGB, red: rgba.0, green: rgba.1, blue: rgba.2, opacity: rgba.3)\n    }\n}\n';
+await out.write(at('native/apple/Sources/WardoDesignSystem/ColorTokens.swift'), swift);
 
-// Native snapshots are generated from the same unmodified Figma token values.
-const camel = name => name.split(/[^a-zA-Z0-9]+/).filter(Boolean).map((part,index)=>index?part[0].toUpperCase()+part.slice(1):part.toLowerCase()).join('');
-const nativeTokens=colors.tokens.map(token=>({...token,key:token.name.replace('color/semantic/',''),symbol:camel(token.name.replace('color/semantic/',''))}));
-const themes=colors.modes.map(mode=>({mode,swift:camel(mode),kotlin:camel(mode)[0].toUpperCase()+camel(mode).slice(1)}));
-function rgba(hex){return [parseInt(hex.slice(1,3),16)/255,parseInt(hex.slice(3,5),16)/255,parseInt(hex.slice(5,7),16)/255,hex.length===9?parseInt(hex.slice(7,9),16)/255:1];}
-let swift='// Generated by npm run tokens from tokens/colors.figma.json.\nimport SwiftUI\npublic enum WardoColorToken: String, CaseIterable, Sendable {\n';
-for(const token of nativeTokens) swift+=`    case ${token.symbol} = "${token.key}"\n`;
-swift+='    public func color(in theme: WardoTheme) -> Color {\n        let rgba: (Double, Double, Double, Double)\n        switch self {\n';
-for(const token of nativeTokens){swift+=`        case .${token.symbol}:\n            switch theme {\n`;for(const {mode,swift:theme} of themes)swift+=`            case .${theme}: rgba = (${rgba(token.modes[mode]).join(', ')})\n`;swift+='            }\n';}
-swift+='        }\n        return Color(.sRGB, red: rgba.0, green: rgba.1, blue: rgba.2, opacity: rgba.3)\n    }\n}\n';
-await writeIfChanged(new URL('../native/apple/Sources/WardoDesignSystem/ColorTokens.swift',import.meta.url),swift);
-let kotlin='// Generated by npm run tokens from tokens/colors.figma.json.\npackage com.wardo.designsystem\n\nimport androidx.compose.ui.graphics.Color\n\nenum class WardoTheme { '+themes.map(t=>t.kotlin).join(', ')+' }\n\ndata class WardoColors(\n'+nativeTokens.map(t=>`    val ${t.symbol}: Color,`).join('\n')+'\n)\n\nfun wardoColors(theme: WardoTheme): WardoColors = when(theme) {\n';
-for(const {mode,kotlin:theme} of themes){kotlin+=`    WardoTheme.${theme} -> WardoColors(\n`;for(const token of nativeTokens){const hex=token.modes[mode].slice(1);const argb=hex.length===8?hex.slice(6)+hex.slice(0,6):'ff'+hex;kotlin+=`        ${token.symbol} = Color(0x${argb.toUpperCase()}),\n`;}kotlin+='    )\n';}
-kotlin+='}\n';
-await writeIfChanged(new URL('../native/android/src/main/kotlin/com/wardo/designsystem/ColorTokens.kt',import.meta.url),kotlin);
+const argb = hex => { const h = hex.slice(1); return (h.length === 8 ? h.slice(6) + h.slice(0, 6) : `ff${h}`).toUpperCase(); };
+let kotlin = `${GEN}package com.wardo.designsystem\n\nimport androidx.compose.ui.graphics.Color\n\nenum class WardoTheme { ${themes.map(t => t.kotlin).join(', ')} }\n\ndata class WardoColors(\n${colorTokens.map(t => `    val ${t.symbol}: Color,`).join('\n')}\n)\n\nfun wardoColors(theme: WardoTheme): WardoColors = when(theme) {\n`;
+for (const { mode, kotlin: theme } of themes) {
+  kotlin += `    WardoTheme.${theme} -> WardoColors(\n`;
+  for (const t of colorTokens) kotlin += `        ${t.symbol} = Color(0x${argb(t.values[mode])}),\n`;
+  kotlin += '    )\n';
+}
+kotlin += '}\n';
+await out.write(at('native/android/src/main/kotlin/com/wardo/designsystem/ColorTokens.kt'), kotlin);
 
-for (const [path, content] of generateControlTokens(controls)) await writeIfChanged(new URL(path, import.meta.url), content);
+// ---------- Native: shared control metrics ----------
+for (const [path, content] of generateControlTokens(controlTokensFromModel(model))) await out.write(new URL(path, import.meta.url).pathname, content);
 
-async function writeIfChanged(path,content){ let current; try { current=await readFile(path,'utf8'); } catch(error){if(error.code!=='ENOENT')throw error;} if(current!==content){if(checkOnly)throw Error(`Generated token file is stale: ${path.pathname}. Run npm run tokens.`);await writeFile(path,content);} }
+const stale = out.stale;
+if (stale?.length) { console.error(`Stale generated files:\n  ${stale.join('\n  ')}\nRun npm run tokens.`); process.exit(1); }
+console.log(`Packaged ${colorTokens.length} theme colours × ${themes.length} themes, control metrics and full token files for web, Apple and Android.`);

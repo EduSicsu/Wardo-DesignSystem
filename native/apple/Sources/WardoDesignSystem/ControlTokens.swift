@@ -1,4 +1,4 @@
-// Generated from tokens/controls.figma.json by npm run tokens.
+// Generated from tokens/dtcg by npm run tokens. Do not edit by hand.
 import CoreGraphics
 
 public enum WardoSharedControlSize: String, CaseIterable, Sendable {
@@ -8,8 +8,12 @@ public enum WardoSharedControlSize: String, CaseIterable, Sendable {
     case l = "L"
     case xl = "XL"
     case xxl = "2XL"
-    case chonky = "Chonky"
-    case hero = "Hero"
+    case xxxl = "3XL"
+    case xxxxl = "4XL"
+    @available(*, deprecated, renamed: "xxxl", message: "Figma renamed Chonky to 3XL")
+    public static let chonky = WardoSharedControlSize.xxxl
+    @available(*, deprecated, renamed: "xxxxl", message: "Figma renamed Hero to 4XL")
+    public static let hero = WardoSharedControlSize.xxxxl
 }
 
 public struct WardoSharedControlMetrics: Sendable {
@@ -19,14 +23,14 @@ public struct WardoSharedControlMetrics: Sendable {
     public let labelLineHeight: CGFloat
     public init(size: WardoSharedControlSize = .m) {
         switch size {
-        case .m: self.minHeight = 48; self.contentSpacing = 8; self.labelFontSize = 16; self.labelLineHeight = 19.200000762939453
-        case .xs: self.minHeight = 32; self.contentSpacing = 4; self.labelFontSize = 12; self.labelLineHeight = 14.399999618530273
-        case .s: self.minHeight = 40; self.contentSpacing = 4; self.labelFontSize = 14; self.labelLineHeight = 16.799999237060547
+        case .m: self.minHeight = 48; self.contentSpacing = 8; self.labelFontSize = 16; self.labelLineHeight = 19.2
+        case .xs: self.minHeight = 32; self.contentSpacing = 4; self.labelFontSize = 12; self.labelLineHeight = 14.4
+        case .s: self.minHeight = 40; self.contentSpacing = 4; self.labelFontSize = 14; self.labelLineHeight = 16.8
         case .l: self.minHeight = 64; self.contentSpacing = 8; self.labelFontSize = 20; self.labelLineHeight = 24
-        case .xl: self.minHeight = 72; self.contentSpacing = 12; self.labelFontSize = 24; self.labelLineHeight = 28.799999237060547
-        case .xxl: self.minHeight = 88; self.contentSpacing = 12; self.labelFontSize = 32; self.labelLineHeight = 38.400001525878906
-        case .chonky: self.minHeight = 100; self.contentSpacing = 16; self.labelFontSize = 36; self.labelLineHeight = 43.20000076293945
-        case .hero: self.minHeight = 116; self.contentSpacing = 16; self.labelFontSize = 40; self.labelLineHeight = 48
+        case .xl: self.minHeight = 72; self.contentSpacing = 12; self.labelFontSize = 24; self.labelLineHeight = 28.8
+        case .xxl: self.minHeight = 88; self.contentSpacing = 12; self.labelFontSize = 32; self.labelLineHeight = 38.4
+        case .xxxl: self.minHeight = 100; self.contentSpacing = 16; self.labelFontSize = 36; self.labelLineHeight = 43.2
+        case .xxxxl: self.minHeight = 116; self.contentSpacing = 16; self.labelFontSize = 40; self.labelLineHeight = 48
         }
     }
 }

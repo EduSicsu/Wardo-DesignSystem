@@ -3,7 +3,7 @@
 // Android XML resources and Flutter (Dart).
 // Usage: node scripts/tokens/build.mjs [--check]
 import { join } from 'node:path';
-import { paths, writer, slug, camel, pascal, hexToRgba } from './shared.mjs';
+import { paths, writer, slug, camel, pascal, hexToRgba, contrast } from './shared.mjs';
 import { loadTokens } from './model.mjs';
 
 const checkOnly = process.argv.includes('--check');
@@ -63,13 +63,19 @@ const isFont = t => t.scopes?.some(s => ['FONT_SIZE', 'LINE_HEIGHT', 'LETTER_SPA
 const num = n => { const r = Number(Number(n).toFixed(4)); return Object.is(r, -0) ? 0 : r; };
 const hex8 = h => (h.length === 7 ? `${h}ff` : h);
 
+// Variable-font builds (Fontsource) register "<Family> Variable"; static installs use the plain name.
+const fontStack = f => {
+  const generic = /mono/i.test(f) ? 'ui-monospace, monospace' : /serif/i.test(f) && !/sans/i.test(f) ? 'Georgia, serif' : 'system-ui, sans-serif';
+  return `"${f} Variable", "${f}", ${generic}`;
+};
+
 const css = (t, v) => {
   switch (t.type) {
     case 'color': return v.length === 9 && v.endsWith('ff') ? v.slice(0, 7) : v;
     case 'dimension': return t.scopes?.includes('STROKE_FLOAT') ? `${num(v)}px` : v === 0 ? '0' : `${num(v / 16)}rem`;
     case 'duration': return `${num(v)}ms`;
     case 'cubicBezier': return `cubic-bezier(${v.join(', ')})`;
-    case 'fontFamily': return `"${v}"`;
+    case 'fontFamily': return fontStack(v);
     case 'string': return `"${v}"`;
     case 'boolean': return v ? '1' : '0';
     default: return String(num(v));
@@ -77,19 +83,77 @@ const css = (t, v) => {
 };
 
 // ---------- CSS ----------
+// Mode selectors match case-insensitively, so data-wardo-size="M" and "m" both work.
+// Extra attribute values keep older markup working (React props and HTML written before
+// Figma renamed the modes).
+const MODE_ALIASES = {
+  Size: { '3XL': ['chonky'], '4XL': ['hero'] },
+};
+// Older attribute names that select the same collection.
+const ATTR_ALIASES = { Shape: ['condition'] };
+// Deprecated CSS names kept as copies of the current token, so existing stylesheets keep working.
+const LEGACY_CSS = { 'control-theme-radius': 'control/shape/radius' };
+// Web-only readable text colours derived per theme. Figma values stay untouched; these pick the
+// Figma colour when it reaches 4.5:1 and otherwise the most readable neutral.
+const NEUTRALS = ['#161615', '#fffdfc', '#000000', '#ffffff'];
+const readable = (preferred, bgs) => {
+  const opaque = h => h.slice(0, 7);
+  if (bgs.every(bg => contrast(opaque(preferred), opaque(bg)) >= 4.5)) return preferred;
+  const worst = c => Math.min(...bgs.map(bg => contrast(c, opaque(bg))));
+  return [...NEUTRALS].sort((a, b) => worst(b) - worst(a))[0];
+};
+const derivedColors = values => {
+  const get = name => values.get(`color.semantic.${name}`);
+  const surfaces = [get('background.default'), get('background.raised')];
+  const out = [['color-action-transparent-foreground', readable(get('text.brand'), surfaces)]];
+  for (const tone of ['success', 'warning', 'error', 'info']) {
+    const fg = get(`feedback.${tone}-foreground`), bg = get(`feedback.${tone}-background`);
+    out.push([`color-feedback-${tone}-readable`, readable(fg, [bg])]);
+    out.push([`color-feedback-${tone}-text`, readable(fg, surfaces)]);
+  }
+  return out;
+};
+const legacyFor = (key, value, t) => Object.entries(LEGACY_CSS).filter(([, k]) => k.replaceAll('/', '.') === key).map(([n]) => `  --${n}: ${css(t, value)}; /* deprecated */\n`).join('');
+const modeSelector = (c, m) => {
+  const values = [m, ...(MODE_ALIASES[c.name]?.[m] ?? [])].map(slug);
+  return [attr(c), ...(ATTR_ALIASES[c.name] ?? [])].flatMap(a => values.map(v => `[data-wardo-${a}="${v}" i]`)).join(', ');
+};
 {
   const all = tokens.map(t => [t, cssName(t)]);
-  let s = `/* ${HEADER}\n * :root holds every token at its default mode. Each multi-mode Figma collection\n * gets a data attribute, for example [data-wardo-theme="ocean-dark"].\n * Mode blocks override every token whose value changes with that collection. */\n:root {\n`;
-  for (const [t, n] of all) s += `  --${n}: ${css(t, defaults.get(t.key))};\n`;
+  let s = `/* ${HEADER}\n * :root holds every token at its default mode. Each multi-mode Figma collection\n * gets a data attribute, for example [data-wardo-theme="ocean-dark"].\n * Mode blocks override every token whose value changes with that collection.\n * Limitation: a mode block resolves other collections at their default mode, so\n * nesting two different collections (size inside shape) uses the inner block's values. */\n:root {\n`;
+  for (const [t, n] of all) s += `  --${n}: ${css(t, defaults.get(t.key))};\n` + legacyFor(t.key, defaults.get(t.key), t);
+  for (const [n, v] of derivedColors(defaults)) s += `  --${n}: ${v};\n`;
   s += '}\n';
   for (const c of multi) {
     const { affected, modes } = perMode.get(c.name);
     if (!affected.length) continue;
     for (const [m, values] of modes) {
-      s += `\n[data-wardo-${attr(c)}="${slug(m)}"] {\n`;
-      for (const p of affected) s += `  --${cssName(tokens.byKey.get(p))}: ${css(tokens.byKey.get(p), values.get(p))};\n`;
-      if (c.name === 'Color Tokens') s += `  color-scheme: ${/dark/i.test(m) ? 'dark' : 'light'};\n`;
+      s += `\n${modeSelector(c, m)} {\n`;
+      for (const p of affected) { const t = tokens.byKey.get(p); s += `  --${cssName(t)}: ${css(t, values.get(p))};\n` + legacyFor(p, values.get(p), t); }
+      if (c.name === 'Color Tokens') {
+        const full = resolve({ [c.name]: m });
+        for (const [n, v] of derivedColors(full)) s += `  --${n}: ${v};\n`;
+        s += `  color-scheme: ${/dark/i.test(m) ? 'dark' : 'light'};\n`;
+      }
       s += '}\n';
+    }
+  }
+  // Same-element combinations: when one element sets two collections whose tokens depend on
+  // each other (data-wardo-size with data-wardo-shape), the two-attribute selector wins and
+  // carries the jointly resolved value.
+  const affectedSets = new Map(multi.map(c => [c.name, new Set(perMode.get(c.name).affected)]));
+  for (let i = 0; i < multi.length; i++) for (let j = i + 1; j < multi.length; j++) {
+    const [a, b] = [multi[i], multi[j]];
+    const shared = [...affectedSets.get(a.name)].filter(k => affectedSets.get(b.name).has(k));
+    if (!shared.length) continue;
+    for (const ma of a.modes) for (const mb of b.modes) {
+      const joint = resolve({ [a.name]: ma, [b.name]: mb });
+      const ra = perMode.get(a.name).modes.get(ma), rb = perMode.get(b.name).modes.get(mb);
+      const lines = shared.filter(k => JSON.stringify(joint.get(k)) !== JSON.stringify(ra.get(k)) || JSON.stringify(joint.get(k)) !== JSON.stringify(rb.get(k)))
+        .map(k => { const t = tokens.byKey.get(k); return `  --${cssName(t)}: ${css(t, joint.get(k))};\n` + legacyFor(k, joint.get(k), t); });
+      if (!lines.length) continue;
+      const sel = modeSelector(a, ma).split(', ').flatMap(x => modeSelector(b, mb).split(', ').map(y => x + y)).join(', ');
+      s += `\n${sel} {\n${lines.join('')}}\n`;
     }
   }
   await out.write(join(paths.build, 'css/wardo-tokens.css'), s);
