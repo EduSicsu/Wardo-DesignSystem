@@ -60,18 +60,26 @@ jobs:
       - name: Sample UI tests (iPhone and iPad)
         run: |
           xcodebuild -project Sample/WardoCatalogue.xcodeproj -resolvePackageDependencies
+          status=0
           for family in IPHONE IPAD; do
             id_var="${family}_ID"
             echo "::group::$family (${!id_var})"
-            xcodebuild -project Sample/WardoCatalogue.xcodeproj -scheme WardoCatalogue \
+            # A per-test time limit turns a stuck UI test into a failure instead of a hung job.
+            if xcodebuild -project Sample/WardoCatalogue.xcodeproj -scheme WardoCatalogue \
               -destination "platform=iOS Simulator,id=${!id_var}" -parallel-testing-enabled NO \
+              -test-timeouts-enabled YES -default-test-execution-time-allowance 180 -maximum-test-execution-time-allowance 300 \
               CODE_SIGNING_ALLOWED=NO -resultBundlePath "$RUNNER_TEMP/$family.xcresult" test \
-              > "$RUNNER_TEMP/$family-build.log" 2>&1 || {
-                grep -nE "error|warning: |Package|WardoDesignSystem" "$RUNNER_TEMP/$family-build.log" | head -150
-                tail -40 "$RUNNER_TEMP/$family-build.log"; exit 1; }
-            grep -nE "Test Case|Executed|TEST " "$RUNNER_TEMP/$family-build.log" | tail -40
+              > "$RUNNER_TEMP/$family-build.log" 2>&1; then
+              result=passed
+            else
+              result=failed; status=1
+              grep -nE "error:|BUILD FAILED" "$RUNNER_TEMP/$family-build.log" | grep -v "^.*warning" | head -60
+            fi
+            grep -E "Test [Cc]ase .*(passed|failed|skipped)|Executed [0-9]+ test" "$RUNNER_TEMP/$family-build.log" | tail -60
             echo "::endgroup::"
+            echo "$family UI tests $result"
           done
+          exit $status
       - name: Summarise failed tests
         if: failure()
         run: |
