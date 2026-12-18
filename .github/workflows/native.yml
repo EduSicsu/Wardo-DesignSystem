@@ -59,12 +59,18 @@ jobs:
           fi
       - name: Sample UI tests (iPhone and iPad)
         run: |
+          xcodebuild -project Sample/WardoCatalogue.xcodeproj -resolvePackageDependencies
+          xcodebuild -project Sample/WardoCatalogue.xcodeproj -list
           for family in IPHONE IPAD; do
             id_var="${family}_ID"
             echo "::group::$family (${!id_var})"
             xcodebuild -project Sample/WardoCatalogue.xcodeproj -scheme WardoCatalogue \
               -destination "platform=iOS Simulator,id=${!id_var}" -parallel-testing-enabled NO \
-              CODE_SIGNING_ALLOWED=NO -resultBundlePath "$RUNNER_TEMP/$family.xcresult" test -quiet
+              CODE_SIGNING_ALLOWED=NO -resultBundlePath "$RUNNER_TEMP/$family.xcresult" test \
+              > "$RUNNER_TEMP/$family-build.log" 2>&1 || {
+                grep -nE "error|warning: |Package|WardoDesignSystem" "$RUNNER_TEMP/$family-build.log" | head -150
+                tail -40 "$RUNNER_TEMP/$family-build.log"; exit 1; }
+            grep -nE "Test Case|Executed|TEST " "$RUNNER_TEMP/$family-build.log" | tail -40
             echo "::endgroup::"
           done
       - name: Summarise failed tests
