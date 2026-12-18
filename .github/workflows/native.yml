@@ -67,6 +67,25 @@ jobs:
               CODE_SIGNING_ALLOWED=NO -resultBundlePath "$RUNNER_TEMP/$family.xcresult" test -quiet
             echo "::endgroup::"
           done
+      - name: Summarise failed tests
+        if: failure()
+        run: |
+          for bundle in "$RUNNER_TEMP"/*.xcresult; do
+            echo "::group::$(basename "$bundle")"
+            xcrun xcresulttool get test-results summary --path "$bundle" --compact || true
+            xcrun xcresulttool get test-results tests --path "$bundle" --compact | python3 -c "
+          import json, sys
+          def walk(n, path=''):
+              name = path + '/' + n.get('name', '')
+              if n.get('nodeType') in ('Test Case',) and n.get('result') == 'Failed':
+                  print('FAILED', name)
+                  for c in n.get('children', []):
+                      if c.get('nodeType') == 'Failure Message': print('   ', c.get('name'))
+              for c in n.get('children', []): walk(c, name)
+          for n in json.load(sys.stdin).get('testNodes', []): walk(n)
+          " || true
+            echo "::endgroup::"
+          done
       - uses: actions/upload-artifact@v4
         if: failure()
         with:

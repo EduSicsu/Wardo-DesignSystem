@@ -66,7 +66,7 @@ private struct WardoNativePageControl: UIViewRepresentable {
     final class Coordinator: NSObject {
         var selection: Binding<Int>
         init(selection: Binding<Int>) { self.selection = selection }
-        @objc func changed(_ control: UIPageControl) { selection.wrappedValue = control.currentPage }
+        @MainActor @objc func changed(_ control: UIPageControl) { selection.wrappedValue = control.currentPage }
     }
 }
 #endif
