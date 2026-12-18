@@ -103,7 +103,7 @@ public struct WardoVisionSlider<Symbol: View>: View {
         .onKeyPress(.leftArrow) { adjust(direction == .leftToRight ? -1 : 1); return .handled }
         .onKeyPress(.rightArrow) { adjust(direction == .leftToRight ? 1 : -1); return .handled }
         .accessibilityRepresentation {
-            Slider(value: Binding(get: { range.lowerBound + fraction * (range.upperBound - range.lowerBound) }, set: update), in: range, step: step, onEditingChanged: editing) { Text(title) }
+            Slider(value: Binding(get: { range.lowerBound + fraction * (range.upperBound - range.lowerBound) }, set: { update($0) }), in: range, step: step, onEditingChanged: editing) { Text(title) }
                 .accessibilityValue((range.lowerBound + fraction * (range.upperBound - range.lowerBound)).formatted(.number.precision(.fractionLength(0...2))))
                 .disabled(!enabled)
         }
