@@ -1,6 +1,7 @@
 name: Native builds
 on:
   push:
+    branches: [main]
     paths: ['native/**', 'tokens/**', 'scripts/**', '.github/workflows/native.yml']
   pull_request:
     paths: ['native/**', 'tokens/**', 'scripts/**', '.github/workflows/native.yml']
