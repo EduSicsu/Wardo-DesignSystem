@@ -60,7 +60,6 @@ jobs:
       - name: Sample UI tests (iPhone and iPad)
         run: |
           xcodebuild -project Sample/WardoCatalogue.xcodeproj -resolvePackageDependencies
-          xcodebuild -project Sample/WardoCatalogue.xcodeproj -list
           for family in IPHONE IPAD; do
             id_var="${family}_ID"
             echo "::group::$family (${!id_var})"
