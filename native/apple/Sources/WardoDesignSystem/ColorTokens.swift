@@ -46,6 +46,7 @@ public enum WardoColorToken: String, CaseIterable, Sendable {
     case feedbackWarningBackground = "feedback/warning-background"
     case feedbackWarningForeground = "feedback/warning-foreground"
     case iconBrand = "icon/brand"
+    case iconPrimary = "icon/primary"
     case overlayScrim = "overlay/scrim"
     case overlaySubtle = "overlay/subtle"
     case separatorDefault = "separator/default"
@@ -665,6 +666,19 @@ public enum WardoColorToken: String, CaseIterable, Sendable {
             case .emberDark: rgba = (1, 0.8156862745098039, 0.6509803921568628, 1)
             case .cloudLight: rgba = (0.2, 0.2, 0.2, 1)
             case .cloudDark: rgba = (0.9098039215686274, 0.9098039215686274, 0.9098039215686274, 1)
+            }
+        case .iconPrimary:
+            switch theme {
+            case .wardoLight: rgba = (0.08627450980392157, 0.08627450980392157, 0.08235294117647059, 1)
+            case .wardoDark: rgba = (1, 0.9921568627450981, 0.9882352941176471, 1)
+            case .oceanLight: rgba = (0.08235294117647059, 0.09411764705882353, 0.11764705882352941, 1)
+            case .oceanDark: rgba = (0.9882352941176471, 0.9882352941176471, 0.9921568627450981, 1)
+            case .orchidLight: rgba = (0.09019607843137255, 0.09019607843137255, 0.12156862745098039, 1)
+            case .orchidDark: rgba = (0.9882352941176471, 0.9882352941176471, 0.9921568627450981, 1)
+            case .emberLight: rgba = (0.10196078431372549, 0.09019607843137255, 0.10980392156862745, 1)
+            case .emberDark: rgba = (0.9882352941176471, 0.9882352941176471, 0.9882352941176471, 1)
+            case .cloudLight: rgba = (0.07058823529411765, 0.07058823529411765, 0.07058823529411765, 1)
+            case .cloudDark: rgba = (1, 1, 1, 1)
             }
         case .overlayScrim:
             switch theme {

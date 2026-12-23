@@ -24287,6 +24287,31 @@
   },
   {
    "c": "Color Tokens",
+   "n": "color/semantic/icon/primary",
+   "t": "COLOR",
+   "v": [
+    "@color/semantic/text/primary",
+    "@color/semantic/text/primary",
+    "@color/semantic/text/primary",
+    "@color/semantic/text/primary",
+    "@color/semantic/text/primary",
+    "@color/semantic/text/primary",
+    "@color/semantic/text/primary",
+    "@color/semantic/text/primary",
+    "@color/semantic/text/primary",
+    "@color/semantic/text/primary"
+   ],
+   "cs": {
+    "WEB": "var(--color-icon-primary)"
+   },
+   "s": [
+    "SHAPE_FILL",
+    "STROKE_COLOR"
+   ],
+   "d": "Icons on default and raised surfaces. Follows text/primary in every theme."
+  },
+  {
+   "c": "Color Tokens",
    "n": "color/semantic/overlay/scrim",
    "t": "COLOR",
    "v": [

@@ -1738,6 +1738,8 @@ public enum WardoColorTokens {
     public static let colorFeedbackWarningForeground: Color = Color(.sRGB, red: 0.5216, green: 0.1882, blue: 0.0275, opacity: 1)
     /// Readable lime icon accent on light or raised surfaces. Keep action/primary for filled brand actions.
     public static let colorIconBrand: Color = Color(.sRGB, red: 0.4, green: 0.451, blue: 0.0157, opacity: 1)
+    /// Icons on default and raised surfaces. Follows text/primary in every theme.
+    public static let colorIconPrimary: Color = Color(.sRGB, red: 0.0863, green: 0.0863, blue: 0.0824, opacity: 1)
     /// Modal scrim — Dim layer behind modal content.
     public static let colorOverlayScrim: Color = Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.4784)
     /// Subtle overlay — Low-emphasis transient overlay.
@@ -3738,6 +3740,7 @@ public struct WardoColorTokensValues: Sendable {
     public let colorFeedbackWarningBackground: Color
     public let colorFeedbackWarningForeground: Color
     public let colorIconBrand: Color
+    public let colorIconPrimary: Color
     public let colorOverlayScrim: Color
     public let colorOverlaySubtle: Color
     public let colorSeparatorDefault: Color
@@ -3840,6 +3843,7 @@ public enum WardoColorTokensMode: String, CaseIterable, Sendable {
             colorFeedbackWarningBackground: Color(.sRGB, red: 1, green: 0.8157, blue: 0.651, opacity: 1),
             colorFeedbackWarningForeground: Color(.sRGB, red: 0.5216, green: 0.1882, blue: 0.0275, opacity: 1),
             colorIconBrand: Color(.sRGB, red: 0.4, green: 0.451, blue: 0.0157, opacity: 1),
+            colorIconPrimary: Color(.sRGB, red: 0.0863, green: 0.0863, blue: 0.0824, opacity: 1),
             colorOverlayScrim: Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.4784),
             colorOverlaySubtle: Color(.sRGB, red: 0.1412, green: 0.1412, blue: 0.1333, opacity: 0.0784),
             colorSeparatorDefault: Color(.sRGB, red: 0.6431, green: 0.6235, blue: 0.6, opacity: 0.3412),
@@ -3927,6 +3931,7 @@ public enum WardoColorTokensMode: String, CaseIterable, Sendable {
             colorFeedbackWarningBackground: Color(.sRGB, red: 0.349, green: 0.1137, blue: 0.0118, opacity: 1),
             colorFeedbackWarningForeground: Color(.sRGB, red: 1, green: 0.8157, blue: 0.651, opacity: 1),
             colorIconBrand: Color(.sRGB, red: 0.9059, green: 0.949, blue: 0.4078, opacity: 1),
+            colorIconPrimary: Color(.sRGB, red: 1, green: 0.9922, blue: 0.9882, opacity: 1),
             colorOverlayScrim: Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.6),
             colorOverlaySubtle: Color(.sRGB, red: 1, green: 1, blue: 1, opacity: 0.0784),
             colorSeparatorDefault: Color(.sRGB, red: 0.9765, green: 0.949, blue: 0.9176, opacity: 0.3412),
@@ -4014,6 +4019,7 @@ public enum WardoColorTokensMode: String, CaseIterable, Sendable {
             colorFeedbackWarningBackground: Color(.sRGB, red: 1, green: 0.8157, blue: 0.651, opacity: 1),
             colorFeedbackWarningForeground: Color(.sRGB, red: 0.5216, green: 0.1882, blue: 0.0275, opacity: 1),
             colorIconBrand: Color(.sRGB, red: 0.0706, green: 0.2078, blue: 0.4078, opacity: 1),
+            colorIconPrimary: Color(.sRGB, red: 0.0824, green: 0.0941, blue: 0.1176, opacity: 1),
             colorOverlayScrim: Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.6),
             colorOverlaySubtle: Color(.sRGB, red: 0.0824, green: 0.0941, blue: 0.1176, opacity: 0.0784),
             colorSeparatorDefault: Color(.sRGB, red: 0.2706, green: 0.298, blue: 0.3686, opacity: 0.3412),
@@ -4101,6 +4107,7 @@ public enum WardoColorTokensMode: String, CaseIterable, Sendable {
             colorFeedbackWarningBackground: Color(.sRGB, red: 0.349, green: 0.1137, blue: 0.0118, opacity: 1),
             colorFeedbackWarningForeground: Color(.sRGB, red: 1, green: 0.9137, blue: 0.8471, opacity: 1),
             colorIconBrand: Color(.sRGB, red: 0.8196, green: 0.898, blue: 1, opacity: 1),
+            colorIconPrimary: Color(.sRGB, red: 0.9882, green: 0.9882, blue: 0.9922, opacity: 1),
             colorOverlayScrim: Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.6),
             colorOverlaySubtle: Color(.sRGB, red: 0.9882, green: 0.9882, blue: 0.9922, opacity: 0.0784),
             colorSeparatorDefault: Color(.sRGB, red: 0.898, green: 0.9137, blue: 0.9373, opacity: 0.3412),
@@ -4188,6 +4195,7 @@ public enum WardoColorTokensMode: String, CaseIterable, Sendable {
             colorFeedbackWarningBackground: Color(.sRGB, red: 1, green: 0.8157, blue: 0.651, opacity: 1),
             colorFeedbackWarningForeground: Color(.sRGB, red: 0.5216, green: 0.1882, blue: 0.0275, opacity: 1),
             colorIconBrand: Color(.sRGB, red: 0.2706, green: 0.1176, blue: 0.4078, opacity: 1),
+            colorIconPrimary: Color(.sRGB, red: 0.0902, green: 0.0902, blue: 0.1216, opacity: 1),
             colorOverlayScrim: Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.6),
             colorOverlaySubtle: Color(.sRGB, red: 0.0902, green: 0.0902, blue: 0.1216, opacity: 0.0784),
             colorSeparatorDefault: Color(.sRGB, red: 0.2863, green: 0.2902, blue: 0.3686, opacity: 0.3412),
@@ -4275,6 +4283,7 @@ public enum WardoColorTokensMode: String, CaseIterable, Sendable {
             colorFeedbackWarningBackground: Color(.sRGB, red: 0.349, green: 0.1137, blue: 0.0118, opacity: 1),
             colorFeedbackWarningForeground: Color(.sRGB, red: 1, green: 0.9137, blue: 0.8471, opacity: 1),
             colorIconBrand: Color(.sRGB, red: 0.9451, green: 0.8353, blue: 1, opacity: 1),
+            colorIconPrimary: Color(.sRGB, red: 0.9882, green: 0.9882, blue: 0.9922, opacity: 1),
             colorOverlayScrim: Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.6),
             colorOverlaySubtle: Color(.sRGB, red: 0.9882, green: 0.9882, blue: 0.9922, opacity: 0.0784),
             colorSeparatorDefault: Color(.sRGB, red: 0.9098, green: 0.9059, blue: 0.9373, opacity: 0.3412),
@@ -4362,6 +4371,7 @@ public enum WardoColorTokensMode: String, CaseIterable, Sendable {
             colorFeedbackWarningBackground: Color(.sRGB, red: 1, green: 0.8157, blue: 0.651, opacity: 1),
             colorFeedbackWarningForeground: Color(.sRGB, red: 0.5216, green: 0.1882, blue: 0.0275, opacity: 1),
             colorIconBrand: Color(.sRGB, red: 0.5216, green: 0.1882, blue: 0.0275, opacity: 1),
+            colorIconPrimary: Color(.sRGB, red: 0.102, green: 0.0902, blue: 0.1098, opacity: 1),
             colorOverlayScrim: Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.6),
             colorOverlaySubtle: Color(.sRGB, red: 0.102, green: 0.0902, blue: 0.1098, opacity: 0.0784),
             colorSeparatorDefault: Color(.sRGB, red: 0.3373, green: 0.2941, blue: 0.3333, opacity: 0.3412),
@@ -4449,6 +4459,7 @@ public enum WardoColorTokensMode: String, CaseIterable, Sendable {
             colorFeedbackWarningBackground: Color(.sRGB, red: 0.349, green: 0.1137, blue: 0.0118, opacity: 1),
             colorFeedbackWarningForeground: Color(.sRGB, red: 1, green: 0.9137, blue: 0.8471, opacity: 1),
             colorIconBrand: Color(.sRGB, red: 1, green: 0.8157, blue: 0.651, opacity: 1),
+            colorIconPrimary: Color(.sRGB, red: 0.9882, green: 0.9882, blue: 0.9882, opacity: 1),
             colorOverlayScrim: Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.6),
             colorOverlaySubtle: Color(.sRGB, red: 0.9882, green: 0.9882, blue: 0.9882, opacity: 0.0784),
             colorSeparatorDefault: Color(.sRGB, red: 0.9137, green: 0.9059, blue: 0.9137, opacity: 0.3412),
@@ -4536,6 +4547,7 @@ public enum WardoColorTokensMode: String, CaseIterable, Sendable {
             colorFeedbackWarningBackground: Color(.sRGB, red: 1, green: 0.8157, blue: 0.651, opacity: 1),
             colorFeedbackWarningForeground: Color(.sRGB, red: 0.5216, green: 0.1882, blue: 0.0275, opacity: 1),
             colorIconBrand: Color(.sRGB, red: 0.2, green: 0.2, blue: 0.2, opacity: 1),
+            colorIconPrimary: Color(.sRGB, red: 0.0706, green: 0.0706, blue: 0.0706, opacity: 1),
             colorOverlayScrim: Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.6),
             colorOverlaySubtle: Color(.sRGB, red: 0.0706, green: 0.0706, blue: 0.0706, opacity: 0.0784),
             colorSeparatorDefault: Color(.sRGB, red: 0.2824, green: 0.2824, blue: 0.2824, opacity: 0.3412),
@@ -4623,6 +4635,7 @@ public enum WardoColorTokensMode: String, CaseIterable, Sendable {
             colorFeedbackWarningBackground: Color(.sRGB, red: 0.349, green: 0.1137, blue: 0.0118, opacity: 1),
             colorFeedbackWarningForeground: Color(.sRGB, red: 1, green: 0.9137, blue: 0.8471, opacity: 1),
             colorIconBrand: Color(.sRGB, red: 0.9098, green: 0.9098, blue: 0.9098, opacity: 1),
+            colorIconPrimary: Color(.sRGB, red: 1, green: 1, blue: 1, opacity: 1),
             colorOverlayScrim: Color(.sRGB, red: 0, green: 0, blue: 0, opacity: 0.6),
             colorOverlaySubtle: Color(.sRGB, red: 1, green: 1, blue: 1, opacity: 0.0784),
             colorSeparatorDefault: Color(.sRGB, red: 0.9098, green: 0.9098, blue: 0.9098, opacity: 0.3412),

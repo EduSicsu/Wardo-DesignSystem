@@ -894,6 +894,7 @@ abstract final class WardoColorTokens {
   static const Color colorFeedbackWarningBackground = Color(0xFFFFD0A6);
   static const Color colorFeedbackWarningForeground = Color(0xFF853007);
   static const Color colorIconBrand = Color(0xFF667304);
+  static const Color colorIconPrimary = Color(0xFF161615);
   static const Color colorOverlayScrim = Color(0x7A000000);
   static const Color colorOverlaySubtle = Color(0x14242422);
   static const Color colorSeparatorDefault = Color(0x57A49F99);
@@ -2257,6 +2258,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     required this.colorFeedbackWarningBackground,
     required this.colorFeedbackWarningForeground,
     required this.colorIconBrand,
+    required this.colorIconPrimary,
     required this.colorOverlayScrim,
     required this.colorOverlaySubtle,
     required this.colorSeparatorDefault,
@@ -2344,6 +2346,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
   final Color colorFeedbackWarningBackground;
   final Color colorFeedbackWarningForeground;
   final Color colorIconBrand;
+  final Color colorIconPrimary;
   final Color colorOverlayScrim;
   final Color colorOverlaySubtle;
   final Color colorSeparatorDefault;
@@ -2431,6 +2434,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     colorFeedbackWarningBackground: Color(0xFFFFD0A6),
     colorFeedbackWarningForeground: Color(0xFF853007),
     colorIconBrand: Color(0xFF667304),
+    colorIconPrimary: Color(0xFF161615),
     colorOverlayScrim: Color(0x7A000000),
     colorOverlaySubtle: Color(0x14242422),
     colorSeparatorDefault: Color(0x57A49F99),
@@ -2519,6 +2523,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     colorFeedbackWarningBackground: Color(0xFF591D03),
     colorFeedbackWarningForeground: Color(0xFFFFD0A6),
     colorIconBrand: Color(0xFFE7F268),
+    colorIconPrimary: Color(0xFFFFFDFC),
     colorOverlayScrim: Color(0x99000000),
     colorOverlaySubtle: Color(0x14FFFFFF),
     colorSeparatorDefault: Color(0x57F9F2EA),
@@ -2607,6 +2612,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     colorFeedbackWarningBackground: Color(0xFFFFD0A6),
     colorFeedbackWarningForeground: Color(0xFF853007),
     colorIconBrand: Color(0xFF123568),
+    colorIconPrimary: Color(0xFF15181E),
     colorOverlayScrim: Color(0x99000000),
     colorOverlaySubtle: Color(0x1415181E),
     colorSeparatorDefault: Color(0x57454C5E),
@@ -2695,6 +2701,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     colorFeedbackWarningBackground: Color(0xFF591D03),
     colorFeedbackWarningForeground: Color(0xFFFFE9D8),
     colorIconBrand: Color(0xFFD1E5FF),
+    colorIconPrimary: Color(0xFFFCFCFD),
     colorOverlayScrim: Color(0x99000000),
     colorOverlaySubtle: Color(0x14FCFCFD),
     colorSeparatorDefault: Color(0x57E5E9EF),
@@ -2783,6 +2790,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     colorFeedbackWarningBackground: Color(0xFFFFD0A6),
     colorFeedbackWarningForeground: Color(0xFF853007),
     colorIconBrand: Color(0xFF451E68),
+    colorIconPrimary: Color(0xFF17171F),
     colorOverlayScrim: Color(0x99000000),
     colorOverlaySubtle: Color(0x1417171F),
     colorSeparatorDefault: Color(0x57494A5E),
@@ -2871,6 +2879,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     colorFeedbackWarningBackground: Color(0xFF591D03),
     colorFeedbackWarningForeground: Color(0xFFFFE9D8),
     colorIconBrand: Color(0xFFF1D5FF),
+    colorIconPrimary: Color(0xFFFCFCFD),
     colorOverlayScrim: Color(0x99000000),
     colorOverlaySubtle: Color(0x14FCFCFD),
     colorSeparatorDefault: Color(0x57E8E7EF),
@@ -2959,6 +2968,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     colorFeedbackWarningBackground: Color(0xFFFFD0A6),
     colorFeedbackWarningForeground: Color(0xFF853007),
     colorIconBrand: Color(0xFF853007),
+    colorIconPrimary: Color(0xFF1A171C),
     colorOverlayScrim: Color(0x99000000),
     colorOverlaySubtle: Color(0x141A171C),
     colorSeparatorDefault: Color(0x57564B55),
@@ -3047,6 +3057,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     colorFeedbackWarningBackground: Color(0xFF591D03),
     colorFeedbackWarningForeground: Color(0xFFFFE9D8),
     colorIconBrand: Color(0xFFFFD0A6),
+    colorIconPrimary: Color(0xFFFCFCFC),
     colorOverlayScrim: Color(0x99000000),
     colorOverlaySubtle: Color(0x14FCFCFC),
     colorSeparatorDefault: Color(0x57E9E7E9),
@@ -3135,6 +3146,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     colorFeedbackWarningBackground: Color(0xFFFFD0A6),
     colorFeedbackWarningForeground: Color(0xFF853007),
     colorIconBrand: Color(0xFF333333),
+    colorIconPrimary: Color(0xFF121212),
     colorOverlayScrim: Color(0x99000000),
     colorOverlaySubtle: Color(0x14121212),
     colorSeparatorDefault: Color(0x57484848),
@@ -3223,6 +3235,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
     colorFeedbackWarningBackground: Color(0xFF591D03),
     colorFeedbackWarningForeground: Color(0xFFFFE9D8),
     colorIconBrand: Color(0xFFE8E8E8),
+    colorIconPrimary: Color(0xFFFFFFFF),
     colorOverlayScrim: Color(0x99000000),
     colorOverlaySubtle: Color(0x14FFFFFF),
     colorSeparatorDefault: Color(0x57E8E8E8),
@@ -3330,6 +3343,7 @@ class WardoColorTokensValues extends ThemeExtension<WardoColorTokensValues> {
       colorFeedbackWarningBackground: Color.lerp(colorFeedbackWarningBackground, other.colorFeedbackWarningBackground, t)!,
       colorFeedbackWarningForeground: Color.lerp(colorFeedbackWarningForeground, other.colorFeedbackWarningForeground, t)!,
       colorIconBrand: Color.lerp(colorIconBrand, other.colorIconBrand, t)!,
+      colorIconPrimary: Color.lerp(colorIconPrimary, other.colorIconPrimary, t)!,
       colorOverlayScrim: Color.lerp(colorOverlayScrim, other.colorOverlayScrim, t)!,
       colorOverlaySubtle: Color.lerp(colorOverlaySubtle, other.colorOverlaySubtle, t)!,
       colorSeparatorDefault: Color.lerp(colorSeparatorDefault, other.colorSeparatorDefault, t)!,

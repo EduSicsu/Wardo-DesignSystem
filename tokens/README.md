@@ -27,7 +27,7 @@ The plugin uses the Plugin API, so it works on the Figma Professional plan; the 
 
 ## What is included
 
-All 1,568 published variables in 43 collections: color primitives and the 10 color themes, base scale, spacing, padding, radius, typography, opacity, font weight, line height, letter spacing, stroke width, durations, easing, z-index, aspect ratios, sizes, layout, liquid glass, platform values and the component collections (card, tag, accordion, carousel, data table, list row, section header/footer, control size, shape, edge and content). The hidden Apple Watch device reference is excluded.
+All 1,569 published variables in 43 collections: color primitives and the 10 color themes, base scale, spacing, padding, radius, typography, opacity, font weight, line height, letter spacing, stroke width, durations, easing, z-index, aspect ratios, sizes, layout, liquid glass, platform values and the component collections (card, tag, accordion, carousel, data table, list row, section header/footer, control size, shape, edge and content). The hidden Apple Watch device reference is excluded.
 
 ## Modes
 

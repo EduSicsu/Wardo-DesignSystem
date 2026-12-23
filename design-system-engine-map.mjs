@@ -117,7 +117,7 @@ export const EXPLICIT = {
   "color/semantic/skeleton/surface": "--color-skeleton-surface",
   "color/semantic/card/filled-surface": "--color-card-filled-surface",
   "color/semantic/card/filled-border": "--color-card-filled-border",
-  // Written by scripts/build-figma-tokens.mjs into src/styles/tokens-figma.css (2026-12-22):
+  // Declared in src/styles/tokens.css by the token pipeline:
   "color/semantic/transparent": "--color-transparent",
   "color/semantic/action/primary-edge": "--color-action-primary-edge",
 };
