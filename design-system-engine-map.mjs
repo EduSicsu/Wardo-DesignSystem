@@ -45,7 +45,81 @@ export const NEUTRAL_DARK  = {};
 // Only add entries where the naming convention doesn't produce the right var.
 // Example: 'button/iconText': '--button-text'
 export const EXPLICIT = {
-  // Add your token→var exceptions here
+  // Wardo: the CSS drops Figma's "semantic/" segment and keeps "/default" (color/semantic/background/default → --color-background-default).
+  // Drafted 2026-12-22 from the captured snapshot and src/styles/tokens.css: each pair agrees in all 10 colour modes unless noted.
+  "color/semantic/background/default": "--color-background-default",
+  "color/semantic/background/raised": "--color-background-raised",
+  "color/semantic/background/brand": "--color-background-brand",
+  "color/semantic/text/primary": "--color-text-primary",
+  "color/semantic/text/secondary": "--color-text-secondary",
+  "color/semantic/text/brand": "--color-text-brand",
+  "color/semantic/border/default": "--color-border-default",   // matched by name only: values agree in 8 of 10 colour modes
+  "color/semantic/action/primary": "--color-action-primary",
+  "color/semantic/action/primary-foreground": "--color-action-primary-foreground",
+  "color/semantic/background/sunken": "--color-background-sunken",
+  "color/semantic/background/inverse": "--color-background-inverse",
+  "color/semantic/background/brand-hover": "--color-background-brand-hover",   // matched by name only: values agree in 9 of 10 colour modes
+  "color/semantic/text/tertiary": "--color-text-tertiary",
+  "color/semantic/text/inverse": "--color-text-inverse",
+  "color/semantic/text/link": "--color-text-link",
+  "color/semantic/border/subtle": "--color-border-subtle",
+  "color/semantic/border/strong": "--color-border-strong",   // matched by name only: values agree in 7 of 10 colour modes
+  "color/semantic/border/focus": "--color-border-focus",   // matched by name only: values agree in 0 of 10 colour modes
+  "color/semantic/action/primary-hover": "--color-action-primary-hover",
+  "color/semantic/action/secondary": "--color-action-secondary",
+  "color/semantic/action/secondary-foreground": "--color-action-secondary-foreground",
+  "color/semantic/state/disabled-background": "--color-state-disabled-background",
+  "color/semantic/state/disabled-foreground": "--color-state-disabled-foreground",
+  "color/semantic/feedback/success-background": "--color-feedback-success-background",
+  "color/semantic/feedback/success-foreground": "--color-feedback-success-foreground",
+  "color/semantic/feedback/error-background": "--color-feedback-error-background",
+  "color/semantic/feedback/error-foreground": "--color-feedback-error-foreground",
+  "color/semantic/feedback/warning-background": "--color-feedback-warning-background",
+  "color/semantic/feedback/warning-foreground": "--color-feedback-warning-foreground",
+  "color/semantic/feedback/info-background": "--color-feedback-info-background",
+  "color/semantic/feedback/info-foreground": "--color-feedback-info-foreground",
+  "color/semantic/overlay/scrim": "--color-overlay-scrim",
+  "color/semantic/overlay/subtle": "--color-overlay-subtle",
+  "color/semantic/state/hover": "--color-state-hover",
+  "color/semantic/state/pressed": "--color-state-pressed",
+  "color/semantic/state/selected": "--color-state-selected",
+  "color/semantic/separator/default": "--color-separator-default",
+  "color/semantic/background/subtle": "--color-background-subtle",
+  "color/semantic/text/on-brand": "--color-text-on-brand",   // matched by name only: values agree in 9 of 10 colour modes
+  "color/semantic/background/tertiary": "--color-background-tertiary",
+  "color/semantic/text/on-inverse": "--color-text-on-inverse",
+  "color/semantic/action/neutral": "--color-action-neutral",
+  "color/semantic/action/neutral-foreground": "--color-action-neutral-foreground",
+  "color/semantic/background/message-received": "--color-background-message-received",
+  "color/semantic/icon/brand": "--color-icon-brand",
+  "color/semantic/icon/primary": "--color-icon-primary",
+  "color/semantic/text/on-media": "--color-text-on-media",
+  "component/button/foreground/secondary/default/hover": "--component-button-foreground-secondary-default-hover",
+  "component/button/foreground/secondary/default/pressed": "--component-button-foreground-secondary-default-pressed",
+  "component/button/foreground/text/default/hover": "--component-button-foreground-text-default-hover",
+  "component/button/foreground/text/default/pressed": "--component-button-foreground-text-default-pressed",
+  "color/semantic/state/selected-indicator": "--color-state-selected-indicator",
+  "component/input/focus": "--component-input-focus",   // matched by name only: values agree in 0 of 10 colour modes
+  "color/semantic/text/visionos/on-selected": "--color-text-visionos-on-selected",   // matched by name only: values agree in 0 of 10 colour modes
+  "color/semantic/card/shadow-raised": "--color-card-shadow-raised",
+  "color/semantic/card/shadow-floating": "--color-card-shadow-floating",
+  "color/semantic/card/state-hover": "--color-card-state-hover",
+  "color/semantic/card/state-pressed": "--color-card-state-pressed",
+  "color/semantic/card/state-dragged": "--color-card-state-dragged",
+  "color/semantic/code/keyword": "--color-code-keyword",
+  "color/semantic/code/string": "--color-code-string",
+  "color/semantic/code/number": "--color-code-number",
+  "color/semantic/code/function": "--color-code-function",
+  "color/semantic/code/inverse/keyword": "--color-code-inverse-keyword",
+  "color/semantic/code/inverse/string": "--color-code-inverse-string",
+  "color/semantic/code/inverse/number": "--color-code-inverse-number",
+  "color/semantic/code/inverse/function": "--color-code-inverse-function",
+  "color/semantic/skeleton/surface": "--color-skeleton-surface",
+  "color/semantic/card/filled-surface": "--color-card-filled-surface",
+  "color/semantic/card/filled-border": "--color-card-filled-border",
+  // Written by scripts/build-figma-tokens.mjs into src/styles/tokens-figma.css (2026-12-22):
+  "color/semantic/transparent": "--color-transparent",
+  "color/semantic/action/primary-edge": "--color-action-primary-edge",
 };
 
 // ─── Tokens that share a CSS var with another token ───────────────────────────
