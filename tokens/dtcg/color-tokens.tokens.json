@@ -2261,6 +2261,35 @@
               }
             }
           }
+        },
+        "primary": {
+          "$type": "color",
+          "$value": "{color.semantic.text.primary}",
+          "$description": "Icons on default and raised surfaces. Follows text/primary in every theme.",
+          "$extensions": {
+            "com.figma.variables": {
+              "collection": "Color Tokens",
+              "modes": {
+                "Wardo Light": "{color.semantic.text.primary}",
+                "Wardo Dark": "{color.semantic.text.primary}",
+                "Ocean Light": "{color.semantic.text.primary}",
+                "Ocean Dark": "{color.semantic.text.primary}",
+                "Orchid Light": "{color.semantic.text.primary}",
+                "Orchid Dark": "{color.semantic.text.primary}",
+                "Ember Light": "{color.semantic.text.primary}",
+                "Ember Dark": "{color.semantic.text.primary}",
+                "Cloud Light": "{color.semantic.text.primary}",
+                "Cloud Dark": "{color.semantic.text.primary}"
+              },
+              "scopes": [
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ],
+              "codeSyntax": {
+                "WEB": "var(--color-icon-primary)"
+              }
+            }
+          }
         }
       },
       "overlay": {

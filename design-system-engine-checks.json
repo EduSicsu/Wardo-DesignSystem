@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "$description": "The checks this project runs, and since when (rms-design-system-engine). A check new to the project starts as advice: what it found on its first run is open and fails nothing until it is fixed, then binds. Commit it; never edit it by hand.",
+ "checks": {
+  "All states are built": {
+   "since": "2026-12-23"
+  },
+  "Clean CSS": {
+   "since": "2026-12-23"
+  },
+  "Component props match Figma": {
+   "since": "2026-12-23"
+  },
+  "Data is up to date": {
+   "since": "2026-12-23"
+  },
+  "Every mode is covered": {
+   "since": "2026-12-23"
+  },
+  "Exception lists are valid": {
+   "since": "2026-12-23"
+  },
+  "Icons": {
+   "since": "2026-12-23"
+  },
+  "Nested components keep their own styles": {
+   "since": "2026-12-23"
+  },
+  "No invented CSS variables": {
+   "since": "2026-12-23"
+  },
+  "No invented text casing": {
+   "since": "2026-12-23"
+  },
+  "Token values": {
+   "since": "2026-12-23"
+  },
+  "What this audit actually checked": {
+   "since": "2026-12-23"
+  }
+ }
+}

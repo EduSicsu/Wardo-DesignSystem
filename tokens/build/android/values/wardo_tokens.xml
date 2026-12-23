@@ -843,6 +843,7 @@
     <color name="wardo_color_feedback_warning_background">#FFFFD0A6</color>
     <color name="wardo_color_feedback_warning_foreground">#FF853007</color>
     <color name="wardo_color_icon_brand">#FF667304</color>
+    <color name="wardo_color_icon_primary">#FF161615</color>
     <color name="wardo_color_overlay_scrim">#7A000000</color>
     <color name="wardo_color_overlay_subtle">#14242422</color>
     <color name="wardo_color_separator_default">#57A49F99</color>

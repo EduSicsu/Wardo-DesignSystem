@@ -2,25 +2,59 @@
   "figmaFileKey": "rkJclvwYpmw9ja5vUwkl3P",
   "frames": [],
   "figma": {
-    "colorCollection": "Color",
+    "colorCollection": "Color Tokens",
     "sizingCollection": null,
     "primitivePrefix": "primitives/",
-    "fromCapture": [
-      "colorCollection",
-      "sizingCollection",
-      "modes",
-      "namingConvention"
-    ],
     "modes": [
       {
-        "name": "Light",
-        "snapshotKey": "light",
+        "name": "Wardo Light",
+        "snapshotKey": "wardo-light",
         "cssSelector": "root"
       },
       {
-        "name": "Dark",
-        "snapshotKey": "dark",
+        "name": "Wardo Dark",
+        "snapshotKey": "wardo-dark",
         "cssSelector": "data:wardo-theme=wardo-dark"
+      },
+      {
+        "name": "Ocean Light",
+        "snapshotKey": "ocean-light",
+        "cssSelector": "data:wardo-theme=ocean-light"
+      },
+      {
+        "name": "Ocean Dark",
+        "snapshotKey": "ocean-dark",
+        "cssSelector": "data:wardo-theme=ocean-dark"
+      },
+      {
+        "name": "Orchid Light",
+        "snapshotKey": "orchid-light",
+        "cssSelector": "data:wardo-theme=orchid-light"
+      },
+      {
+        "name": "Orchid Dark",
+        "snapshotKey": "orchid-dark",
+        "cssSelector": "data:wardo-theme=orchid-dark"
+      },
+      {
+        "name": "Ember Light",
+        "snapshotKey": "ember-light",
+        "cssSelector": "data:wardo-theme=ember-light"
+      },
+      {
+        "name": "Ember Dark",
+        "snapshotKey": "ember-dark",
+        "cssSelector": "data:wardo-theme=ember-dark"
+      },
+      {
+        "name": "Cloud Light",
+        "snapshotKey": "cloud-light",
+        "cssSelector": "data:wardo-theme=cloud-light"
+      },
+      {
+        "name": "Cloud Dark",
+        "snapshotKey": "cloud-dark",
+        "cssSelector": "data:wardo-theme=cloud-dark"
       }
     ]
   },
