@@ -15,11 +15,11 @@ Open the local address shown in the terminal. The preview includes theme switchi
 
 ## App component coverage — incomplete
 
-Only reusable components used inside apps are implementation and connection targets. This includes app controls, reusable compositions, their internal building blocks, and icons such as Lucide. Documentation, showcase/example screens, original UI-kit/device references, archives, and Apple Watch/watchOS are excluded. The policy is versioned in `coverage/scope.json`.
+Only reusable components used inside apps are implementation and connection targets. This includes app controls, reusable compositions, their internal building blocks, and icons. Documentation, showcase/example screens, original UI-kit/device references, archives, and Apple Watch/watchOS are excluded. The policy is versioned in `coverage/scope.json`.
 
 The audit retains 765 published records, but only **562 app components** count toward completion; **203 records are excluded references**. The default `/coverage` view shows app components. Excluded records remain available through the reference filter without implementation requirements or code examples.
 
-There are **374 saved app source links**. The historical Figma records still contain **380 total saved links**, including **six example-screen connections scheduled for removal** in `coverage/connection-cleanup.json`. All 153 Lucide source connections are now saved and confirmed. The user resumed connection work and requested skipped entries remain untouched; the six existing example links have not been removed. React remains active and native activation remains deferred.
+There are **374 saved app source links**. The historical Figma records still contain **380 total saved links**, including **six example-screen connections scheduled for removal** in `coverage/connection-cleanup.json`. All 153 icon source connections are saved and confirmed. The icons now render Phosphor glyphs (`src/components/PhosphorIcons.tsx`, mapped in `coverage/phosphor-icons.json`); the Figma masters still draw the older Lucide glyphs until Figma moves to Phosphor. The user resumed connection work and requested skipped entries remain untouched; the six existing example links have not been removed. React remains active and native activation remains deferred.
 
 Implementation and validation remain independent: 172 app records are implemented, 13 are verified, and 549 still require validation or implementation work. Existing example screens and native samples may remain development fixtures; they are not production component targets. No Apple Watch implementation is required.
 

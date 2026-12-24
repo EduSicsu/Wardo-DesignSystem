@@ -25,4 +25,4 @@ export { NotificationScrim, type NotificationScrimProps } from './components/Scr
 
 export * from './components/FlowerArtwork';
 
-export * from './components/LucideIcons';
+export * from './components/PhosphorIcons';
