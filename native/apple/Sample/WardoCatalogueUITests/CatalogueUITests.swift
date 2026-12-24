@@ -402,7 +402,11 @@ import XCTest
         present.tap()
         XCTAssertTrue(alert.waitForExistence(timeout: 5))
         XCTAssertGreaterThan(alert.staticTexts["Edit event"].frame.height, baseline)
+        // At the largest text size the keyboard covers the lower actions, so a
+        // person scrolls the alert to reach Cancel. Do the same before tapping.
+        revealInAlert(alert.buttons["Cancel"], alert: alert)
         alert.buttons["Cancel"].tap()
+        XCTAssertTrue(alert.waitForNonExistence(timeout: 5))
     }
     func testNativeActivityPresentsAndCancelsWithoutSending() throws { try exerciseNativeActivity(dark: false) }
     func testNativeDarkActivityPresentsAndCancelsWithoutSending() throws { try exerciseNativeActivity(dark: true) }
@@ -448,6 +452,13 @@ import XCTest
     }
     private func setSlider(_ slider: XCUIElement, to value: CGFloat) {
         slider.coordinate(withNormalizedOffset: CGVector(dx: value == 0 ? 0.05 : 0.95, dy: 0.5)).tap()
+    }
+    private func revealInAlert(_ element: XCUIElement, alert: XCUIElement) {
+        for _ in 0..<6 {
+            if element.exists && element.isHittable { return }
+            alert.swipeUp()
+        }
+        XCTAssertTrue(element.exists && element.isHittable, "Cancel must be reachable by scrolling the alert")
     }
     private func revealAbove(_ element: XCUIElement, in app: XCUIApplication) {
         for _ in 0..<8 {
