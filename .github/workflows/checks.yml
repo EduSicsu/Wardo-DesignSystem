@@ -17,5 +17,7 @@ jobs:
       - run: npm run coverage:check
       - run: npm run check
       - run: npm run figma:check
+      - name: Package contents (npm pack dry run)
+        run: npm pack --dry-run
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
