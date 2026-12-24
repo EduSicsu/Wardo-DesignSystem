@@ -35,7 +35,7 @@ import SwiftUI
     #expect(WardoRGBA.spectrum(hue: 0.5, saturation: 0).hex == "FFFFFF")
 }
 @Test func everySemanticColorResolvesInEveryTheme() {
-    #expect(WardoColorToken.allCases.count == 77) // every colour in the Figma "Color Tokens" collection
+    #expect(WardoColorToken.allCases.count == 78) // every colour in the Figma "Color Tokens" collection
     #expect(WardoTheme.allCases.count == 10)
     for theme in WardoTheme.allCases { for token in WardoColorToken.allCases { _ = token.color(in: theme) } }
 }
