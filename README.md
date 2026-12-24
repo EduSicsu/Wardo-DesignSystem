@@ -13,6 +13,16 @@ npm run dev
 
 Open the local address shown in the terminal. The preview includes theme switching, editable forms, selection controls, keyboard-operated navigation and disclosures. Open `/library` for the expanded gallery. Fonts are bundled locally in the preview; no third-party font requests are needed.
 
+## Browse the components in Storybook
+
+```sh
+npm run storybook
+```
+
+Open <http://localhost:6006>. Every React component has a page with its variants and states, its Figma master, and the closest native source. The toolbar switches between the ten themes and between left-to-right and right-to-left layouts.
+
+Stories live in `stories/`. When you export a new component, add a story and list the component in `stories/support/counterparts.ts`; `npm test` fails until both exist. To check that every story renders and its interactions pass, run `npm run build-storybook` and then `npm run test:storybook`.
+
 ## App component coverage — incomplete
 
 Only reusable components used inside apps are implementation and connection targets. This includes app controls, reusable compositions, their internal building blocks, and icons such as Lucide. Documentation, showcase/example screens, original UI-kit/device references, archives, and Apple Watch/watchOS are excluded. The policy is versioned in `coverage/scope.json`.
@@ -104,6 +114,8 @@ npm run check
 npm run figma:check
 npx playwright install chromium
 npm run test:e2e
+npm run build-storybook
+npm run test:storybook
 ```
 
 The library build emits JavaScript, TypeScript declarations, and `dist/styles.css`. `npm run build:demo` produces the standalone preview in `demo-dist`. GitHub Actions runs the same checks. Automated accessibility checks complement manual screen-reader and cross-browser testing; they do not certify WCAG conformance.

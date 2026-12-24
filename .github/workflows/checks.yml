@@ -18,3 +18,5 @@ jobs:
       - run: npm run figma:check
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+      - run: npm run build-storybook
+      - run: npm run test:storybook

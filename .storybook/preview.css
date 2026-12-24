@@ -1,0 +1,10 @@
+/* Canvas surface only. Component styles come from src/styles/styles.css. */
+body { margin: 0; }
+.story-surface { box-sizing: border-box; background: var(--color-background-default); color: var(--color-text-primary); font: 400 1rem/1.5 var(--font-body); }
+.story-surface[data-view='story'] { min-height: 100vh; }
+.story-surface[data-padded='true'] { padding: 1.5rem; }
+.story-row { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+.story-stack { display: grid; gap: 1.5rem; }
+.story-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 1.5rem; align-items: start; }
+.story-specimen { min-width: 0; }
+.story-specimen > .story-label { display: block; margin-block-end: .5rem; font: 400 .75rem/1.4 var(--font-heading); color: var(--color-text-secondary); }
