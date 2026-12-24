@@ -8379,9 +8379,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `currency-circle-dollar` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `currency-circle-dollar` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:4859 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3769:4859 to BadgeTurkishLira in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8408,8 +8408,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `balloon` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `balloon` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:142 on the Iconset page.",
+        "Connect Figma node 3769:142 to Balloon in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8436,8 +8436,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `hand-withdraw` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `hand-withdraw` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:6916 on the Iconset page.",
+        "Connect Figma node 3770:6916 to BanknoteArrowDown in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8464,8 +8464,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `hand-deposit` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `hand-deposit` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:6278 on the Iconset page.",
+        "Connect Figma node 3770:6278 to BanknoteArrowUp in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8492,8 +8492,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `money` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `money` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:8821 on the Iconset page.",
+        "Connect Figma node 3769:8821 to BanknoteX in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8520,9 +8520,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `database` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `database` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3771:3771 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3771:3771 to Barrel in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8549,8 +8549,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `battery-plus` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `battery-plus` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:5906 on the Iconset page.",
+        "Connect Figma node 3767:5906 to BatteryPlus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8577,8 +8577,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `bird` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `bird` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3762:295 on the Iconset page.",
+        "Connect Figma node 3762:295 to Birdhouse in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8605,8 +8605,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `book` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `book` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3771:8694 on the Iconset page.",
+        "Connect Figma node 3771:8694 to BookAlert in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8633,8 +8633,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `magnifying-glass` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `magnifying-glass` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3664:1793 on the Iconset page.",
+        "Connect Figma node 3664:1793 to BookSearch in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8661,8 +8661,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `wine` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `wine` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:14048 on the Iconset page.",
+        "Connect Figma node 3769:14048 to BottleWine in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8689,9 +8689,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `arrow-up-right` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `arrow-up-right` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3664:1772 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3664:1772 to BowArrow in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8718,8 +8718,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `fire` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `fire` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3763:1196 on the Iconset page.",
+        "Connect Figma node 3763:1196 to BrickWallFire in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8746,8 +8746,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `shield` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `shield` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3771:7519 on the Iconset page.",
+        "Connect Figma node 3771:7519 to BrickWallShield in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8774,8 +8774,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `broom` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `broom` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:1603 on the Iconset page.",
+        "Connect Figma node 3769:1603 to BrushCleaning in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8802,9 +8802,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `drop` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `drop` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3763:978 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3763:978 to Bubbles in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8831,8 +8831,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `arrows-clockwise` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `arrows-clockwise` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:2030 on the Iconset page.",
+        "Connect Figma node 3770:2030 to CalendarSync in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8859,8 +8859,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `calendar` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `calendar` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:17181 on the Iconset page.",
+        "Connect Figma node 3764:17181 to Calendars in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8887,9 +8887,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `prohibit` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `prohibit` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3675:264 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3675:264 to CannabisOff in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8916,8 +8916,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `sim-card` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `sim-card` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:15953 on the Iconset page.",
+        "Connect Figma node 3767:15953 to CardSim in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8944,8 +8944,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `check` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `check` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3664:1709 on the Iconset page.",
+        "Connect Figma node 3664:1709 to CheckLine in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -8972,9 +8972,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `crown-simple` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `crown-simple` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:1111 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3765:1111 to ChessBishop in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9001,8 +9001,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `crown` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `crown` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:969 on the Iconset page.",
+        "Connect Figma node 3765:969 to ChessKing in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9029,8 +9029,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `horse` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `horse` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:3141 on the Iconset page.",
+        "Connect Figma node 3765:3141 to ChessKnight in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9057,9 +9057,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `user` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `user` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3666:1708 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3666:1708 to ChessPawn in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9086,8 +9086,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `crown-cross` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `crown-cross` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:1045 on the Iconset page.",
+        "Connect Figma node 3765:1045 to ChessQueen in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9114,8 +9114,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `castle-turret` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `castle-turret` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:458 on the Iconset page.",
+        "Connect Figma node 3765:458 to ChessRook in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9142,8 +9142,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `circles-three` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `circles-three` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:7525 on the Iconset page.",
+        "Connect Figma node 3765:7525 to CirclePile in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9170,8 +9170,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `currency-gbp` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `currency-gbp` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:5312 on the Iconset page.",
+        "Connect Figma node 3769:5312 to CirclePoundSterling in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9198,8 +9198,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `circle` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `circle` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:7042 on the Iconset page.",
+        "Connect Figma node 3765:7042 to CircleSmall in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9226,8 +9226,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `star` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `star` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3667:1701 on the Iconset page.",
+        "Connect Figma node 3667:1701 to CircleStar in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9254,8 +9254,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `clipboard` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `clipboard` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:6652 on the Iconset page.",
+        "Connect Figma node 3768:6652 to ClipboardClock in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9282,8 +9282,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `clock` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `clock` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3665:1708 on the Iconset page.",
+        "Connect Figma node 3665:1708 to ClockCheck in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9310,8 +9310,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `clock-countdown` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `clock-countdown` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:18325 on the Iconset page.",
+        "Connect Figma node 3764:18325 to ClockFading in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9338,8 +9338,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `clock` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `clock` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3665:1708 on the Iconset page.",
+        "Connect Figma node 3665:1708 to ClockPlus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9366,8 +9366,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `closed-captioning` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `closed-captioning` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:9064 on the Iconset page.",
+        "Connect Figma node 3764:9064 to ClosedCaption in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9394,8 +9394,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `cloud-warning` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `cloud-warning` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:9084 on the Iconset page.",
+        "Connect Figma node 3767:9084 to CloudAlert in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9422,8 +9422,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `cloud-arrow-up` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `cloud-arrow-up` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:8856 on the Iconset page.",
+        "Connect Figma node 3767:8856 to CloudBackup in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9450,8 +9450,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `cloud-check` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `cloud-check` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:8927 on the Iconset page.",
+        "Connect Figma node 3767:8927 to CloudCheck in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9478,8 +9478,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `arrows-clockwise` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `arrows-clockwise` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:2030 on the Iconset page.",
+        "Connect Figma node 3770:2030 to CloudSync in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9506,8 +9506,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `columns` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `columns` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:7685 on the Iconset page.",
+        "Connect Figma node 3765:7685 to Columns3Cog in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9534,9 +9534,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `arrow-left` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `arrow-left` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3664:1751 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3664:1751 to DecimalsArrowLeft in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9563,9 +9563,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `arrow-right` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `arrow-right` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3664:1744 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3664:1744 to DecimalsArrowRight in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9592,8 +9592,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `door` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `door` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:5934 on the Iconset page.",
+        "Connect Figma node 3769:5934 to DoorClosedLocked in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9620,8 +9620,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `drone` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `drone` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:1985 on the Iconset page.",
+        "Connect Figma node 3765:1985 to Drone in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9648,8 +9648,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `drop-slash` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `drop-slash` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:8581 on the Iconset page.",
+        "Connect Figma node 3765:8581 to DropletOff in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9676,8 +9676,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `approximate-equals` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `approximate-equals` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:17560 on the Iconset page.",
+        "Connect Figma node 3767:17560 to EqualApproximately in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9704,8 +9704,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `charging-station` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `charging-station` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:1508 on the Iconset page.",
+        "Connect Figma node 3764:1508 to EvCharger in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9732,8 +9732,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file-code` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file-code` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:7669 on the Iconset page.",
+        "Connect Figma node 3768:7669 to FileBracesCorner in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9760,8 +9760,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3665:1771 on the Iconset page.",
+        "Connect Figma node 3665:1771 to FileCheckCorner in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9788,8 +9788,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file-code` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file-code` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:7669 on the Iconset page.",
+        "Connect Figma node 3768:7669 to FileCodeCorner in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9816,8 +9816,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file-audio` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file-audio` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:7339 on the Iconset page.",
+        "Connect Figma node 3768:7339 to FileHeadphone in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9844,8 +9844,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file-minus` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file-minus` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:8966 on the Iconset page.",
+        "Connect Figma node 3768:8966 to FileMinusCorner in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9872,8 +9872,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file-video` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file-video` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:10114 on the Iconset page.",
+        "Connect Figma node 3768:10114 to FilePlay in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9900,8 +9900,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file-plus` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file-plus` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:9138 on the Iconset page.",
+        "Connect Figma node 3768:9138 to FilePlusCorner in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9928,8 +9928,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file-magnifying-glass` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file-magnifying-glass` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:8809 on the Iconset page.",
+        "Connect Figma node 3768:8809 to FileSearchCorner in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9956,8 +9956,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file-text` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file-text` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:9745 on the Iconset page.",
+        "Connect Figma node 3768:9745 to FileTypeCorner in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -9984,8 +9984,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file-video` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file-video` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:10114 on the Iconset page.",
+        "Connect Figma node 3768:10114 to FileVideoCamera in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10012,8 +10012,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `file-x` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `file-x` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:10286 on the Iconset page.",
+        "Connect Figma node 3768:10286 to FileXCorner in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10040,8 +10040,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `fish` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `fish` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3763:1338 on the Iconset page.",
+        "Connect Figma node 3763:1338 to FishingHook in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10068,8 +10068,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `textbox` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `textbox` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:16257 on the Iconset page.",
+        "Connect Figma node 3768:16257 to Form in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10096,8 +10096,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `funnel` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `funnel` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3666:1778 on the Iconset page.",
+        "Connect Figma node 3666:1778 to Funnel in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10124,8 +10124,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `funnel` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `funnel` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3666:1778 on the Iconset page.",
+        "Connect Figma node 3666:1778 to FunnelPlus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10152,8 +10152,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `funnel-x` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `funnel-x` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:12195 on the Iconset page.",
+        "Connect Figma node 3768:12195 to FunnelX in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10180,8 +10180,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `game-controller` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `game-controller` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:2404 on the Iconset page.",
+        "Connect Figma node 3765:2404 to GamepadDirectional in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10208,9 +10208,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `currency-circle-dollar` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `currency-circle-dollar` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:4859 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3769:4859 to GeorgianLari in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10237,8 +10237,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `git-branch` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `git-branch` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3771:3857 on the Iconset page.",
+        "Connect Figma node 3771:3857 to GitBranchMinus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10265,8 +10265,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `globe-x` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `globe-x` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:3277 on the Iconset page.",
+        "Connect Figma node 3764:3277 to GlobeX in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10293,8 +10293,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `graphics-card` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `graphics-card` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3771:4384 on the Iconset page.",
+        "Connect Figma node 3771:4384 to Gpu in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10321,8 +10321,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `grid-four` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `grid-four` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:9729 on the Iconset page.",
+        "Connect Figma node 3765:9729 to Grid3x2 in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10349,8 +10349,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `hamburger` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `hamburger` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:7353 on the Iconset page.",
+        "Connect Figma node 3769:7353 to Hamburger in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10377,8 +10377,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `hand-fist` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `hand-fist` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:6440 on the Iconset page.",
+        "Connect Figma node 3770:6440 to HandFist in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10405,8 +10405,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `handbag` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `handbag` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:7583 on the Iconset page.",
+        "Connect Figma node 3769:7583 to Handbag in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10433,8 +10433,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `detective` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `detective` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3771:5297 on the Iconset page.",
+        "Connect Figma node 3771:5297 to HatGlasses in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10461,8 +10461,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `high-definition` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `high-definition` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:11147 on the Iconset page.",
+        "Connect Figma node 3764:11147 to Hd in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10489,8 +10489,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `heart-break` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `heart-break` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:2763 on the Iconset page.",
+        "Connect Figma node 3765:2763 to HeartMinus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10517,8 +10517,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `heart` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `heart` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3667:1694 on the Iconset page.",
+        "Connect Figma node 3667:1694 to HeartPlus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10545,9 +10545,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `airplane-tilt` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `airplane-tilt` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:573 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3764:573 to Helicopter in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10574,8 +10574,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `house` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `house` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3666:1694 on the Iconset page.",
+        "Connect Figma node 3666:1694 to HouseHeart in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10602,8 +10602,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `house` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `house` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3666:1694 on the Iconset page.",
+        "Connect Figma node 3666:1694 to HouseWifi in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10630,8 +10630,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `identification-badge` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `identification-badge` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:7273 on the Iconset page.",
+        "Connect Figma node 3770:7273 to IdCardLanyard in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10658,8 +10658,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `resize` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `resize` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:13050 on the Iconset page.",
+        "Connect Figma node 3765:13050 to ImageUpscale in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10686,8 +10686,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `boat` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `boat` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:990 on the Iconset page.",
+        "Connect Figma node 3764:990 to Kayak in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10714,8 +10714,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `laptop` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `laptop` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:12294 on the Iconset page.",
+        "Connect Figma node 3767:12294 to LaptopMinimalCheck in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10742,8 +10742,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `stack-plus` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `stack-plus` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:15536 on the Iconset page.",
+        "Connect Figma node 3765:15536 to LayersPlus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10770,8 +10770,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `wave-sine` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `wave-sine` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:16525 on the Iconset page.",
+        "Connect Figma node 3764:16525 to LineSquiggle in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10798,8 +10798,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `arrows-in-line-vertical` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `arrows-in-line-vertical` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:2620 on the Iconset page.",
+        "Connect Figma node 3770:2620 to ListChevronsDownUp in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10826,8 +10826,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `arrows-out-line-vertical` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `arrows-out-line-vertical` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:3221 on the Iconset page.",
+        "Connect Figma node 3770:3221 to ListChevronsUpDown in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10854,8 +10854,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `list-plus` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `list-plus` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:12781 on the Iconset page.",
+        "Connect Figma node 3768:12781 to ListFilterPlus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10882,8 +10882,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `map-trifold` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `map-trifold` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:4898 on the Iconset page.",
+        "Connect Figma node 3764:4898 to MapMinus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10910,8 +10910,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `map-pin` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `map-pin` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3667:1750 on the Iconset page.",
+        "Connect Figma node 3667:1750 to MapPinPen in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10938,8 +10938,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `map-pin-plus` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `map-pin-plus` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:4599 on the Iconset page.",
+        "Connect Figma node 3764:4599 to MapPlus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10966,8 +10966,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `gender-male` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `gender-male` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:5726 on the Iconset page.",
+        "Connect Figma node 3770:5726 to Mars in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -10994,8 +10994,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `gender-transgender` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `gender-transgender` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:5959 on the Iconset page.",
+        "Connect Figma node 3770:5959 to MarsStroke in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11022,8 +11022,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `monitor` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `monitor` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:13765 on the Iconset page.",
+        "Connect Figma node 3767:13765 to MonitorCloud in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11050,8 +11050,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `motorcycle` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `motorcycle` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:5237 on the Iconset page.",
+        "Connect Figma node 3764:5237 to Motorbike in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11078,8 +11078,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `cursor` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `cursor` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:9462 on the Iconset page.",
+        "Connect Figma node 3767:9462 to MousePointer2Off in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11106,8 +11106,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `gender-nonbinary` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `gender-nonbinary` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:5878 on the Iconset page.",
+        "Connect Figma node 3770:5878 to NonBinary in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11134,9 +11134,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `paw-print` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `paw-print` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3763:2398 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3763:2398 to Panda in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11163,8 +11163,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `sidebar-simple` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `sidebar-simple` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3665:1729 on the Iconset page.",
+        "Connect Figma node 3665:1729 to PanelLeftRightDashed in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11191,8 +11191,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `rectangle-dashed` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `rectangle-dashed` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:12959 on the Iconset page.",
+        "Connect Figma node 3765:12959 to PanelTopBottomDashed in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11219,8 +11219,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `receipt` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `receipt` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:10607 on the Iconset page.",
+        "Connect Figma node 3769:10607 to ReceiptTurkishLira in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11247,8 +11247,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `rectangle` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `rectangle` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:12858 on the Iconset page.",
+        "Connect Figma node 3765:12858 to RectangleCircle in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11275,8 +11275,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `virtual-reality` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `virtual-reality` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:5598 on the Iconset page.",
+        "Connect Figma node 3765:5598 to RectangleGoggles in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11303,8 +11303,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `flower` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `flower` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3689:171695 on the Iconset page.",
+        "Connect Figma node 3689:171695 to Rose in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11331,8 +11331,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `key` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `key` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3771:5857 on the Iconset page.",
+        "Connect Figma node 3771:5857 to RotateCcwKey in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11359,8 +11359,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `ruler` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `ruler` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:13367 on the Iconset page.",
+        "Connect Figma node 3765:13367 to RulerDimensionLine in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11387,9 +11387,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `currency-circle-dollar` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `currency-circle-dollar` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:4859 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3769:4859 to SaudiRiyal in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11416,8 +11416,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `heartbeat` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `heartbeat` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:4108 on the Iconset page.",
+        "Connect Figma node 3767:4108 to ScanHeart in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11444,8 +11444,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `scooter` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `scooter` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:5991 on the Iconset page.",
+        "Connect Figma node 3764:5991 to Scooter in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11472,8 +11472,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `magnifying-glass` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `magnifying-glass` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3664:1793 on the Iconset page.",
+        "Connect Figma node 3664:1793 to SearchAlert in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11500,8 +11500,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `shield` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `shield` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3771:7519 on the Iconset page.",
+        "Connect Figma node 3771:7519 to ShieldUser in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11528,9 +11528,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `trash` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `trash` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3666:1764 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3666:1764 to Shredder in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11557,8 +11557,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `shrimp` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `shrimp` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3763:2975 on the Iconset page.",
+        "Connect Figma node 3763:2975 to Shrimp in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11585,8 +11585,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `hand-soap` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `hand-soap` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:4037 on the Iconset page.",
+        "Connect Figma node 3767:4037 to SoapDispenserDroplet in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11613,8 +11613,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `solar-panel` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `solar-panel` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:11946 on the Iconset page.",
+        "Connect Figma node 3769:11946 to SolarPanel in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11641,8 +11641,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `bezier-curve` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `bezier-curve` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:6786 on the Iconset page.",
+        "Connect Figma node 3765:6786 to SplinePointer in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11669,9 +11669,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `spiral` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `spiral` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:4922 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3765:4922 to Spool in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11698,9 +11698,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `lamp` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `lamp` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:8569 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3769:8569 to Spotlight in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11727,8 +11727,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `square` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `square` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:14898 on the Iconset page.",
+        "Connect Figma node 3765:14898 to SquareDashedTopSolid in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11755,8 +11755,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `pause` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `pause` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3665:1757 on the Iconset page.",
+        "Connect Figma node 3665:1757 to SquarePause in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11783,8 +11783,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `square` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `square` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:14898 on the Iconset page.",
+        "Connect Figma node 3765:14898 to SquareRoundCorner in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11811,8 +11811,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `star` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `star` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3667:1701 on the Iconset page.",
+        "Connect Figma node 3667:1701 to SquareStar in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11839,8 +11839,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `stop` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `stop` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:15524 on the Iconset page.",
+        "Connect Figma node 3764:15524 to SquareStop in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11867,8 +11867,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `exclude-square` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `exclude-square` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:8842 on the Iconset page.",
+        "Connect Figma node 3765:8842 to SquaresExclude in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11895,8 +11895,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `intersect-square` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `intersect-square` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:10186 on the Iconset page.",
+        "Connect Figma node 3765:10186 to SquaresIntersect in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11923,8 +11923,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `subtract-square` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `subtract-square` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:15852 on the Iconset page.",
+        "Connect Figma node 3765:15852 to SquaresSubtract in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11951,8 +11951,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `unite-square` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `unite-square` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:16344 on the Iconset page.",
+        "Connect Figma node 3765:16344 to SquaresUnite in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -11979,8 +11979,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `circle-dashed` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `circle-dashed` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:7133 on the Iconset page.",
+        "Connect Figma node 3765:7133 to SquircleDashed in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12007,9 +12007,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `hexagon` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `hexagon` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:9881 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3765:9881 to Stone in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12036,8 +12036,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `text-indent` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `text-indent` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3768:15548 on the Iconset page.",
+        "Connect Figma node 3768:15548 to TextWrap in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12064,8 +12064,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `toilet` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `toilet` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:4828 on the Iconset page.",
+        "Connect Figma node 3767:4828 to Toilet in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12092,8 +12092,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `toolbox` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `toolbox` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:13064 on the Iconset page.",
+        "Connect Figma node 3769:13064 to ToolCase in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12120,8 +12120,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `toolbox` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `toolbox` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:13064 on the Iconset page.",
+        "Connect Figma node 3769:13064 to Toolbox in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12148,8 +12148,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `gender-transgender` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `gender-transgender` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:5959 on the Iconset page.",
+        "Connect Figma node 3770:5959 to Transgender in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12176,8 +12176,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `triangle-dashed` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `triangle-dashed` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:16166 on the Iconset page.",
+        "Connect Figma node 3765:16166 to TriangleDashed in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12204,8 +12204,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `truck` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `truck` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:8046 on the Iconset page.",
+        "Connect Figma node 3764:8046 to TruckElectric in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12232,9 +12232,9 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `currency-circle-dollar` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+        "Renders Phosphor `currency-circle-dollar` (substitute match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:4859 on the Iconset page.",
         "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Connect Figma node 3769:4859 to TurkishLira in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12261,8 +12261,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `vinyl-record` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `vinyl-record` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3675:222 on the Iconset page.",
+        "Connect Figma node 3675:222 to Turntable in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12289,8 +12289,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `lock` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `lock` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3667:1708 on the Iconset page.",
+        "Connect Figma node 3667:1708 to UserLock in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12317,8 +12317,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `user` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `user` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3666:1708 on the Iconset page.",
+        "Connect Figma node 3666:1708 to UserStar in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12345,8 +12345,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `van` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `van` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3764:8142 on the Iconset page.",
+        "Connect Figma node 3764:8142 to Van in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12373,8 +12373,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `bounding-box` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `bounding-box` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3765:6976 on the Iconset page.",
+        "Connect Figma node 3765:6976 to VectorSquare in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12401,8 +12401,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `gender-female` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `gender-female` (exact match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:5564 on the Iconset page.",
+        "Connect Figma node 3770:5564 to Venus in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12429,8 +12429,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `gender-intersex` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `gender-intersex` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3770:5650 on the Iconset page.",
+        "Connect Figma node 3770:5650 to VenusAndMars in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12457,8 +12457,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `waves` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `waves` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3763:4344 on the Iconset page.",
+        "Connect Figma node 3763:4344 to WavesArrowDown in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12485,8 +12485,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `waves` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `waves` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3763:4344 on the Iconset page.",
+        "Connect Figma node 3763:4344 to WavesArrowUp in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12513,8 +12513,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `ladder` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `ladder` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:8402 on the Iconset page.",
+        "Connect Figma node 3769:8402 to WavesLadder in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12541,8 +12541,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `scales` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `scales` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3769:10881 on the Iconset page.",
+        "Connect Figma node 3769:10881 to WeightTilde in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12569,8 +12569,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `wifi-high` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `wifi-high` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:17101 on the Iconset page.",
+        "Connect Figma node 3767:17101 to WifiCog in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12597,8 +12597,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `wifi-high` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `wifi-high` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:17101 on the Iconset page.",
+        "Connect Figma node 3767:17101 to WifiPen in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12625,8 +12625,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `wifi-high` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `wifi-high` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3767:17101 on the Iconset page.",
+        "Connect Figma node 3767:17101 to WifiSync in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
@@ -12653,8 +12653,8 @@
         "coverage/phosphor-icons.json"
       ],
       "pendingChecks": [
-        "Renders Phosphor `wind` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
-        "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
+        "Renders Phosphor `wind` (close match); the Lucide master is no longer in Figma; the Phosphor set is node 3763:4422 on the Iconset page.",
+        "Connect Figma node 3763:4422 to WindArrowDown in Code Connect (needs a Figma Organization or Enterprise plan, or the Dev Mode UI)."
       ]
     }
   },
