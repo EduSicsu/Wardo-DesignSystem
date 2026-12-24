@@ -135,7 +135,12 @@ jobs:
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
       - name: Build library and samples
-        run: ./gradlew --no-daemon assembleDebug :sample:assembleDebug :sample:assembleDebugAndroidTest :xr:assembleDebug :xr-sample:assembleDebug
+        # Plugin resolution from the Gradle plugin portal fails now and then on hosted
+        # runners; resolve plugins and dependencies first, with one retry, so a network
+        # blip doesn't fail the build. Compile and lint errors are never retried.
+        run: |
+          ./gradlew --no-daemon help || { echo "::warning::Gradle plugin resolution failed once; retrying"; sleep 20; ./gradlew --no-daemon --refresh-dependencies help; }
+          ./gradlew --no-daemon assembleDebug :sample:assembleDebug :sample:assembleDebugAndroidTest :xr:assembleDebug :xr-sample:assembleDebug
       - name: Lint
         run: ./gradlew --no-daemon :lintDebug
       - uses: actions/upload-artifact@v4
