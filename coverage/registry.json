@@ -20687,7 +20687,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BadgeTurkishLira",
         "example": "<BadgeTurkishLira aria-hidden=\"true\" />",
         "gaps": []
@@ -20701,10 +20701,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `currency-circle-dollar` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -20730,7 +20732,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Balloon",
         "example": "<Balloon aria-hidden=\"true\" />",
         "gaps": []
@@ -20744,10 +20746,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `balloon` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -20773,7 +20776,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BanknoteArrowDown",
         "example": "<BanknoteArrowDown aria-hidden=\"true\" />",
         "gaps": []
@@ -20787,10 +20790,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `hand-withdraw` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -20816,7 +20820,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BanknoteArrowUp",
         "example": "<BanknoteArrowUp aria-hidden=\"true\" />",
         "gaps": []
@@ -20830,10 +20834,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `hand-deposit` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -20859,7 +20864,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BanknoteX",
         "example": "<BanknoteX aria-hidden=\"true\" />",
         "gaps": []
@@ -20873,10 +20878,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `money` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -20902,7 +20908,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Barrel",
         "example": "<Barrel aria-hidden=\"true\" />",
         "gaps": []
@@ -20916,10 +20922,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `database` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -20945,7 +20953,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BatteryPlus",
         "example": "<BatteryPlus aria-hidden=\"true\" />",
         "gaps": []
@@ -20959,10 +20967,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `battery-plus` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -20988,7 +20997,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Birdhouse",
         "example": "<Birdhouse aria-hidden=\"true\" />",
         "gaps": []
@@ -21002,10 +21011,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `bird` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21031,7 +21041,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BookAlert",
         "example": "<BookAlert aria-hidden=\"true\" />",
         "gaps": []
@@ -21045,10 +21055,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `book` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21074,7 +21085,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BookSearch",
         "example": "<BookSearch aria-hidden=\"true\" />",
         "gaps": []
@@ -21088,10 +21099,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `magnifying-glass` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21117,7 +21129,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BottleWine",
         "example": "<BottleWine aria-hidden=\"true\" />",
         "gaps": []
@@ -21131,10 +21143,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `wine` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21160,7 +21173,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BowArrow",
         "example": "<BowArrow aria-hidden=\"true\" />",
         "gaps": []
@@ -21174,10 +21187,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `arrow-up-right` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21203,7 +21218,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BrickWallFire",
         "example": "<BrickWallFire aria-hidden=\"true\" />",
         "gaps": []
@@ -21217,10 +21232,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `fire` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21246,7 +21262,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BrickWallShield",
         "example": "<BrickWallShield aria-hidden=\"true\" />",
         "gaps": []
@@ -21260,10 +21276,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `shield` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21289,7 +21306,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "BrushCleaning",
         "example": "<BrushCleaning aria-hidden=\"true\" />",
         "gaps": []
@@ -21303,10 +21320,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `broom` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21332,7 +21350,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Bubbles",
         "example": "<Bubbles aria-hidden=\"true\" />",
         "gaps": []
@@ -21346,10 +21364,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `drop` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21375,7 +21395,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CalendarSync",
         "example": "<CalendarSync aria-hidden=\"true\" />",
         "gaps": []
@@ -21389,10 +21409,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `arrows-clockwise` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21418,7 +21439,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Calendars",
         "example": "<Calendars aria-hidden=\"true\" />",
         "gaps": []
@@ -21432,10 +21453,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `calendar` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21461,7 +21483,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CannabisOff",
         "example": "<CannabisOff aria-hidden=\"true\" />",
         "gaps": []
@@ -21475,10 +21497,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `prohibit` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21504,7 +21528,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CardSim",
         "example": "<CardSim aria-hidden=\"true\" />",
         "gaps": []
@@ -21518,10 +21542,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `sim-card` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21547,7 +21572,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CheckLine",
         "example": "<CheckLine aria-hidden=\"true\" />",
         "gaps": []
@@ -21561,10 +21586,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `check` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21590,7 +21616,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ChessBishop",
         "example": "<ChessBishop aria-hidden=\"true\" />",
         "gaps": []
@@ -21604,10 +21630,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `crown-simple` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21633,7 +21661,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ChessKing",
         "example": "<ChessKing aria-hidden=\"true\" />",
         "gaps": []
@@ -21647,10 +21675,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `crown` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21676,7 +21705,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ChessKnight",
         "example": "<ChessKnight aria-hidden=\"true\" />",
         "gaps": []
@@ -21690,10 +21719,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `horse` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21719,7 +21749,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ChessPawn",
         "example": "<ChessPawn aria-hidden=\"true\" />",
         "gaps": []
@@ -21733,10 +21763,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `user` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21762,7 +21794,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ChessQueen",
         "example": "<ChessQueen aria-hidden=\"true\" />",
         "gaps": []
@@ -21776,10 +21808,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `crown-cross` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21805,7 +21838,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ChessRook",
         "example": "<ChessRook aria-hidden=\"true\" />",
         "gaps": []
@@ -21819,10 +21852,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `castle-turret` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21848,7 +21882,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CirclePile",
         "example": "<CirclePile aria-hidden=\"true\" />",
         "gaps": []
@@ -21862,10 +21896,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `circles-three` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21891,7 +21926,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CirclePoundSterling",
         "example": "<CirclePoundSterling aria-hidden=\"true\" />",
         "gaps": []
@@ -21905,10 +21940,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `currency-gbp` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21934,7 +21970,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CircleSmall",
         "example": "<CircleSmall aria-hidden=\"true\" />",
         "gaps": []
@@ -21948,10 +21984,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `circle` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -21977,7 +22014,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CircleStar",
         "example": "<CircleStar aria-hidden=\"true\" />",
         "gaps": []
@@ -21991,10 +22028,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `star` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22020,7 +22058,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ClipboardClock",
         "example": "<ClipboardClock aria-hidden=\"true\" />",
         "gaps": []
@@ -22034,10 +22072,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `clipboard` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22063,7 +22102,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ClockCheck",
         "example": "<ClockCheck aria-hidden=\"true\" />",
         "gaps": []
@@ -22077,10 +22116,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `clock` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22106,7 +22146,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ClockFading",
         "example": "<ClockFading aria-hidden=\"true\" />",
         "gaps": []
@@ -22120,10 +22160,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `clock-countdown` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22149,7 +22190,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ClockPlus",
         "example": "<ClockPlus aria-hidden=\"true\" />",
         "gaps": []
@@ -22163,10 +22204,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `clock` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22192,7 +22234,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ClosedCaption",
         "example": "<ClosedCaption aria-hidden=\"true\" />",
         "gaps": []
@@ -22206,10 +22248,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `closed-captioning` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22235,7 +22278,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CloudAlert",
         "example": "<CloudAlert aria-hidden=\"true\" />",
         "gaps": []
@@ -22249,10 +22292,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `cloud-warning` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22278,7 +22322,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CloudBackup",
         "example": "<CloudBackup aria-hidden=\"true\" />",
         "gaps": []
@@ -22292,10 +22336,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `cloud-arrow-up` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22321,7 +22366,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CloudCheck",
         "example": "<CloudCheck aria-hidden=\"true\" />",
         "gaps": []
@@ -22335,10 +22380,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `cloud-check` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22364,7 +22410,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "CloudSync",
         "example": "<CloudSync aria-hidden=\"true\" />",
         "gaps": []
@@ -22378,10 +22424,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `arrows-clockwise` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22407,7 +22454,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Columns3Cog",
         "example": "<Columns3Cog aria-hidden=\"true\" />",
         "gaps": []
@@ -22421,10 +22468,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `columns` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22450,7 +22498,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "DecimalsArrowLeft",
         "example": "<DecimalsArrowLeft aria-hidden=\"true\" />",
         "gaps": []
@@ -22464,10 +22512,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `arrow-left` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22493,7 +22543,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "DecimalsArrowRight",
         "example": "<DecimalsArrowRight aria-hidden=\"true\" />",
         "gaps": []
@@ -22507,10 +22557,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `arrow-right` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22536,7 +22588,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "DoorClosedLocked",
         "example": "<DoorClosedLocked aria-hidden=\"true\" />",
         "gaps": []
@@ -22550,10 +22602,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `door` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22579,7 +22632,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Drone",
         "example": "<Drone aria-hidden=\"true\" />",
         "gaps": []
@@ -22593,10 +22646,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `drone` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22622,7 +22676,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "DropletOff",
         "example": "<DropletOff aria-hidden=\"true\" />",
         "gaps": []
@@ -22636,10 +22690,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `drop-slash` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22665,7 +22720,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "EqualApproximately",
         "example": "<EqualApproximately aria-hidden=\"true\" />",
         "gaps": []
@@ -22679,10 +22734,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `approximate-equals` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22708,7 +22764,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "EvCharger",
         "example": "<EvCharger aria-hidden=\"true\" />",
         "gaps": []
@@ -22722,10 +22778,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `charging-station` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22751,7 +22808,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FileBracesCorner",
         "example": "<FileBracesCorner aria-hidden=\"true\" />",
         "gaps": []
@@ -22765,10 +22822,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file-code` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22794,7 +22852,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FileCheckCorner",
         "example": "<FileCheckCorner aria-hidden=\"true\" />",
         "gaps": []
@@ -22808,10 +22866,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22837,7 +22896,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FileCodeCorner",
         "example": "<FileCodeCorner aria-hidden=\"true\" />",
         "gaps": []
@@ -22851,10 +22910,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file-code` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22880,7 +22940,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FileHeadphone",
         "example": "<FileHeadphone aria-hidden=\"true\" />",
         "gaps": []
@@ -22894,10 +22954,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file-audio` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22923,7 +22984,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FileMinusCorner",
         "example": "<FileMinusCorner aria-hidden=\"true\" />",
         "gaps": []
@@ -22937,10 +22998,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file-minus` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -22966,7 +23028,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FilePlay",
         "example": "<FilePlay aria-hidden=\"true\" />",
         "gaps": []
@@ -22980,10 +23042,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file-video` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23009,7 +23072,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FilePlusCorner",
         "example": "<FilePlusCorner aria-hidden=\"true\" />",
         "gaps": []
@@ -23023,10 +23086,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file-plus` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23052,7 +23116,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FileSearchCorner",
         "example": "<FileSearchCorner aria-hidden=\"true\" />",
         "gaps": []
@@ -23066,10 +23130,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file-magnifying-glass` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23095,7 +23160,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FileTypeCorner",
         "example": "<FileTypeCorner aria-hidden=\"true\" />",
         "gaps": []
@@ -23109,10 +23174,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file-text` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23138,7 +23204,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FileVideoCamera",
         "example": "<FileVideoCamera aria-hidden=\"true\" />",
         "gaps": []
@@ -23152,10 +23218,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file-video` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23181,7 +23248,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FileXCorner",
         "example": "<FileXCorner aria-hidden=\"true\" />",
         "gaps": []
@@ -23195,10 +23262,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `file-x` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23224,7 +23292,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FishingHook",
         "example": "<FishingHook aria-hidden=\"true\" />",
         "gaps": []
@@ -23238,10 +23306,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `fish` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23267,7 +23336,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Form",
         "example": "<Form aria-hidden=\"true\" />",
         "gaps": []
@@ -23281,10 +23350,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `textbox` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23310,7 +23380,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Funnel",
         "example": "<Funnel aria-hidden=\"true\" />",
         "gaps": []
@@ -23324,10 +23394,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `funnel` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23353,7 +23424,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FunnelPlus",
         "example": "<FunnelPlus aria-hidden=\"true\" />",
         "gaps": []
@@ -23367,10 +23438,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `funnel` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23396,7 +23468,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "FunnelX",
         "example": "<FunnelX aria-hidden=\"true\" />",
         "gaps": []
@@ -23410,10 +23482,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `funnel-x` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23439,7 +23512,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "GamepadDirectional",
         "example": "<GamepadDirectional aria-hidden=\"true\" />",
         "gaps": []
@@ -23453,10 +23526,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `game-controller` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23482,7 +23556,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "GeorgianLari",
         "example": "<GeorgianLari aria-hidden=\"true\" />",
         "gaps": []
@@ -23496,10 +23570,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `currency-circle-dollar` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23525,7 +23601,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "GitBranchMinus",
         "example": "<GitBranchMinus aria-hidden=\"true\" />",
         "gaps": []
@@ -23539,10 +23615,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `git-branch` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23568,7 +23645,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "GlobeX",
         "example": "<GlobeX aria-hidden=\"true\" />",
         "gaps": []
@@ -23582,10 +23659,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `globe-x` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23611,7 +23689,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Gpu",
         "example": "<Gpu aria-hidden=\"true\" />",
         "gaps": []
@@ -23625,10 +23703,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `graphics-card` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23654,7 +23733,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Grid3x2",
         "example": "<Grid3x2 aria-hidden=\"true\" />",
         "gaps": []
@@ -23668,10 +23747,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `grid-four` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23697,7 +23777,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Hamburger",
         "example": "<Hamburger aria-hidden=\"true\" />",
         "gaps": []
@@ -23711,10 +23791,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `hamburger` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23740,7 +23821,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "HandFist",
         "example": "<HandFist aria-hidden=\"true\" />",
         "gaps": []
@@ -23754,10 +23835,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `hand-fist` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23783,7 +23865,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Handbag",
         "example": "<Handbag aria-hidden=\"true\" />",
         "gaps": []
@@ -23797,10 +23879,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `handbag` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23826,7 +23909,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "HatGlasses",
         "example": "<HatGlasses aria-hidden=\"true\" />",
         "gaps": []
@@ -23840,10 +23923,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `detective` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23869,7 +23953,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Hd",
         "example": "<Hd aria-hidden=\"true\" />",
         "gaps": []
@@ -23883,10 +23967,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `high-definition` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23912,7 +23997,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "HeartMinus",
         "example": "<HeartMinus aria-hidden=\"true\" />",
         "gaps": []
@@ -23926,10 +24011,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `heart-break` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23955,7 +24041,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "HeartPlus",
         "example": "<HeartPlus aria-hidden=\"true\" />",
         "gaps": []
@@ -23969,10 +24055,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `heart` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -23998,7 +24085,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Helicopter",
         "example": "<Helicopter aria-hidden=\"true\" />",
         "gaps": []
@@ -24012,10 +24099,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `airplane-tilt` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24041,7 +24130,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "HouseHeart",
         "example": "<HouseHeart aria-hidden=\"true\" />",
         "gaps": []
@@ -24055,10 +24144,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `house` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24084,7 +24174,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "HouseWifi",
         "example": "<HouseWifi aria-hidden=\"true\" />",
         "gaps": []
@@ -24098,10 +24188,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `house` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24127,7 +24218,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "IdCardLanyard",
         "example": "<IdCardLanyard aria-hidden=\"true\" />",
         "gaps": []
@@ -24141,10 +24232,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `identification-badge` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24170,7 +24262,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ImageUpscale",
         "example": "<ImageUpscale aria-hidden=\"true\" />",
         "gaps": []
@@ -24184,10 +24276,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `resize` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24213,7 +24306,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Kayak",
         "example": "<Kayak aria-hidden=\"true\" />",
         "gaps": []
@@ -24227,10 +24320,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `boat` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24256,7 +24350,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "LaptopMinimalCheck",
         "example": "<LaptopMinimalCheck aria-hidden=\"true\" />",
         "gaps": []
@@ -24270,10 +24364,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `laptop` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24299,7 +24394,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "LayersPlus",
         "example": "<LayersPlus aria-hidden=\"true\" />",
         "gaps": []
@@ -24313,10 +24408,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `stack-plus` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24342,7 +24438,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "LineSquiggle",
         "example": "<LineSquiggle aria-hidden=\"true\" />",
         "gaps": []
@@ -24356,10 +24452,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `wave-sine` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24385,7 +24482,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ListChevronsDownUp",
         "example": "<ListChevronsDownUp aria-hidden=\"true\" />",
         "gaps": []
@@ -24399,10 +24496,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `arrows-in-line-vertical` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24428,7 +24526,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ListChevronsUpDown",
         "example": "<ListChevronsUpDown aria-hidden=\"true\" />",
         "gaps": []
@@ -24442,10 +24540,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `arrows-out-line-vertical` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24471,7 +24570,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ListFilterPlus",
         "example": "<ListFilterPlus aria-hidden=\"true\" />",
         "gaps": []
@@ -24485,10 +24584,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `list-plus` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24514,7 +24614,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "MapMinus",
         "example": "<MapMinus aria-hidden=\"true\" />",
         "gaps": []
@@ -24528,10 +24628,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `map-trifold` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24557,7 +24658,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "MapPinPen",
         "example": "<MapPinPen aria-hidden=\"true\" />",
         "gaps": []
@@ -24571,10 +24672,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `map-pin` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24600,7 +24702,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "MapPlus",
         "example": "<MapPlus aria-hidden=\"true\" />",
         "gaps": []
@@ -24614,10 +24716,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `map-pin-plus` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24643,7 +24746,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Mars",
         "example": "<Mars aria-hidden=\"true\" />",
         "gaps": []
@@ -24657,10 +24760,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `gender-male` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24686,7 +24790,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "MarsStroke",
         "example": "<MarsStroke aria-hidden=\"true\" />",
         "gaps": []
@@ -24700,10 +24804,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `gender-transgender` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24729,7 +24834,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "MonitorCloud",
         "example": "<MonitorCloud aria-hidden=\"true\" />",
         "gaps": []
@@ -24743,10 +24848,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `monitor` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24772,7 +24878,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Motorbike",
         "example": "<Motorbike aria-hidden=\"true\" />",
         "gaps": []
@@ -24786,10 +24892,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `motorcycle` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24815,7 +24922,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "MousePointer2Off",
         "example": "<MousePointer2Off aria-hidden=\"true\" />",
         "gaps": []
@@ -24829,10 +24936,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `cursor` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24858,7 +24966,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "NonBinary",
         "example": "<NonBinary aria-hidden=\"true\" />",
         "gaps": []
@@ -24872,10 +24980,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `gender-nonbinary` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24901,7 +25010,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Panda",
         "example": "<Panda aria-hidden=\"true\" />",
         "gaps": []
@@ -24915,10 +25024,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `paw-print` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24944,7 +25055,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "PanelLeftRightDashed",
         "example": "<PanelLeftRightDashed aria-hidden=\"true\" />",
         "gaps": []
@@ -24958,10 +25069,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `sidebar-simple` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -24987,7 +25099,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "PanelTopBottomDashed",
         "example": "<PanelTopBottomDashed aria-hidden=\"true\" />",
         "gaps": []
@@ -25001,10 +25113,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `rectangle-dashed` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25030,7 +25143,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ReceiptTurkishLira",
         "example": "<ReceiptTurkishLira aria-hidden=\"true\" />",
         "gaps": []
@@ -25044,10 +25157,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `receipt` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25073,7 +25187,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "RectangleCircle",
         "example": "<RectangleCircle aria-hidden=\"true\" />",
         "gaps": []
@@ -25087,10 +25201,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `rectangle` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25116,7 +25231,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "RectangleGoggles",
         "example": "<RectangleGoggles aria-hidden=\"true\" />",
         "gaps": []
@@ -25130,10 +25245,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `virtual-reality` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25159,7 +25275,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Rose",
         "example": "<Rose aria-hidden=\"true\" />",
         "gaps": []
@@ -25173,10 +25289,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `flower` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25202,7 +25319,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "RotateCcwKey",
         "example": "<RotateCcwKey aria-hidden=\"true\" />",
         "gaps": []
@@ -25216,10 +25333,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `key` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25245,7 +25363,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "RulerDimensionLine",
         "example": "<RulerDimensionLine aria-hidden=\"true\" />",
         "gaps": []
@@ -25259,10 +25377,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `ruler` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25288,7 +25407,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SaudiRiyal",
         "example": "<SaudiRiyal aria-hidden=\"true\" />",
         "gaps": []
@@ -25302,10 +25421,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `currency-circle-dollar` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25331,7 +25452,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ScanHeart",
         "example": "<ScanHeart aria-hidden=\"true\" />",
         "gaps": []
@@ -25345,10 +25466,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `heartbeat` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25374,7 +25496,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Scooter",
         "example": "<Scooter aria-hidden=\"true\" />",
         "gaps": []
@@ -25388,10 +25510,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `scooter` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25417,7 +25540,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SearchAlert",
         "example": "<SearchAlert aria-hidden=\"true\" />",
         "gaps": []
@@ -25431,10 +25554,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `magnifying-glass` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25460,7 +25584,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ShieldUser",
         "example": "<ShieldUser aria-hidden=\"true\" />",
         "gaps": []
@@ -25474,10 +25598,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `shield` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25503,7 +25628,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Shredder",
         "example": "<Shredder aria-hidden=\"true\" />",
         "gaps": []
@@ -25517,10 +25642,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `trash` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25546,7 +25673,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Shrimp",
         "example": "<Shrimp aria-hidden=\"true\" />",
         "gaps": []
@@ -25560,10 +25687,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `shrimp` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25589,7 +25717,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SoapDispenserDroplet",
         "example": "<SoapDispenserDroplet aria-hidden=\"true\" />",
         "gaps": []
@@ -25603,10 +25731,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `hand-soap` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25632,7 +25761,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SolarPanel",
         "example": "<SolarPanel aria-hidden=\"true\" />",
         "gaps": []
@@ -25646,10 +25775,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `solar-panel` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25675,7 +25805,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SplinePointer",
         "example": "<SplinePointer aria-hidden=\"true\" />",
         "gaps": []
@@ -25689,10 +25819,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `bezier-curve` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25718,7 +25849,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Spool",
         "example": "<Spool aria-hidden=\"true\" />",
         "gaps": []
@@ -25732,10 +25863,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `spiral` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25761,7 +25894,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Spotlight",
         "example": "<Spotlight aria-hidden=\"true\" />",
         "gaps": []
@@ -25775,10 +25908,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `lamp` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25804,7 +25939,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SquareDashedTopSolid",
         "example": "<SquareDashedTopSolid aria-hidden=\"true\" />",
         "gaps": []
@@ -25818,10 +25953,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `square` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25847,7 +25983,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SquarePause",
         "example": "<SquarePause aria-hidden=\"true\" />",
         "gaps": []
@@ -25861,10 +25997,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `pause` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25890,7 +26027,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SquareRoundCorner",
         "example": "<SquareRoundCorner aria-hidden=\"true\" />",
         "gaps": []
@@ -25904,10 +26041,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `square` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25933,7 +26071,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SquareStar",
         "example": "<SquareStar aria-hidden=\"true\" />",
         "gaps": []
@@ -25947,10 +26085,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `star` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -25976,7 +26115,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SquareStop",
         "example": "<SquareStop aria-hidden=\"true\" />",
         "gaps": []
@@ -25990,10 +26129,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `stop` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26019,7 +26159,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SquaresExclude",
         "example": "<SquaresExclude aria-hidden=\"true\" />",
         "gaps": []
@@ -26033,10 +26173,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `exclude-square` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26062,7 +26203,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SquaresIntersect",
         "example": "<SquaresIntersect aria-hidden=\"true\" />",
         "gaps": []
@@ -26076,10 +26217,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `intersect-square` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26105,7 +26247,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SquaresSubtract",
         "example": "<SquaresSubtract aria-hidden=\"true\" />",
         "gaps": []
@@ -26119,10 +26261,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `subtract-square` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26148,7 +26291,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SquaresUnite",
         "example": "<SquaresUnite aria-hidden=\"true\" />",
         "gaps": []
@@ -26162,10 +26305,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `unite-square` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26191,7 +26335,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "SquircleDashed",
         "example": "<SquircleDashed aria-hidden=\"true\" />",
         "gaps": []
@@ -26205,10 +26349,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `circle-dashed` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26234,7 +26379,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Stone",
         "example": "<Stone aria-hidden=\"true\" />",
         "gaps": []
@@ -26248,10 +26393,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `hexagon` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26277,7 +26424,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "TextWrap",
         "example": "<TextWrap aria-hidden=\"true\" />",
         "gaps": []
@@ -26291,10 +26438,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `text-indent` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26320,7 +26468,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Toilet",
         "example": "<Toilet aria-hidden=\"true\" />",
         "gaps": []
@@ -26334,10 +26482,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `toilet` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26363,7 +26512,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "ToolCase",
         "example": "<ToolCase aria-hidden=\"true\" />",
         "gaps": []
@@ -26377,10 +26526,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `toolbox` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26406,7 +26556,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Toolbox",
         "example": "<Toolbox aria-hidden=\"true\" />",
         "gaps": []
@@ -26420,10 +26570,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `toolbox` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26449,7 +26600,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Transgender",
         "example": "<Transgender aria-hidden=\"true\" />",
         "gaps": []
@@ -26463,10 +26614,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `gender-transgender` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26492,7 +26644,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "TriangleDashed",
         "example": "<TriangleDashed aria-hidden=\"true\" />",
         "gaps": []
@@ -26506,10 +26658,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `triangle-dashed` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26535,7 +26688,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "TruckElectric",
         "example": "<TruckElectric aria-hidden=\"true\" />",
         "gaps": []
@@ -26549,10 +26702,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `truck` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26578,7 +26732,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "TurkishLira",
         "example": "<TurkishLira aria-hidden=\"true\" />",
         "gaps": []
@@ -26592,10 +26746,12 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `currency-circle-dollar` (substitute match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Phosphor has no equivalent for this glyph; the stand-in should be reviewed or replaced with a custom Wardo icon.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26621,7 +26777,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Turntable",
         "example": "<Turntable aria-hidden=\"true\" />",
         "gaps": []
@@ -26635,10 +26791,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `vinyl-record` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26664,7 +26821,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "UserLock",
         "example": "<UserLock aria-hidden=\"true\" />",
         "gaps": []
@@ -26678,10 +26835,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `lock` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26707,7 +26865,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "UserStar",
         "example": "<UserStar aria-hidden=\"true\" />",
         "gaps": []
@@ -26721,10 +26879,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `user` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26750,7 +26909,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Van",
         "example": "<Van aria-hidden=\"true\" />",
         "gaps": []
@@ -26764,10 +26923,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `van` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26793,7 +26953,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "VectorSquare",
         "example": "<VectorSquare aria-hidden=\"true\" />",
         "gaps": []
@@ -26807,10 +26967,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `bounding-box` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26836,7 +26997,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "Venus",
         "example": "<Venus aria-hidden=\"true\" />",
         "gaps": []
@@ -26850,10 +27011,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `gender-female` (exact match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26879,7 +27041,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "VenusAndMars",
         "example": "<VenusAndMars aria-hidden=\"true\" />",
         "gaps": []
@@ -26893,10 +27055,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `gender-intersex` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26922,7 +27085,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "WavesArrowDown",
         "example": "<WavesArrowDown aria-hidden=\"true\" />",
         "gaps": []
@@ -26936,10 +27099,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `waves` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -26965,7 +27129,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "WavesArrowUp",
         "example": "<WavesArrowUp aria-hidden=\"true\" />",
         "gaps": []
@@ -26979,10 +27143,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `waves` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -27008,7 +27173,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "WavesLadder",
         "example": "<WavesLadder aria-hidden=\"true\" />",
         "gaps": []
@@ -27022,10 +27187,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `ladder` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -27051,7 +27217,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "WeightTilde",
         "example": "<WeightTilde aria-hidden=\"true\" />",
         "gaps": []
@@ -27065,10 +27231,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `scales` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -27094,7 +27261,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "WifiCog",
         "example": "<WifiCog aria-hidden=\"true\" />",
         "gaps": []
@@ -27108,10 +27275,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `wifi-high` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -27137,7 +27305,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "WifiPen",
         "example": "<WifiPen aria-hidden=\"true\" />",
         "gaps": []
@@ -27151,10 +27319,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `wifi-high` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -27180,7 +27349,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "WifiSync",
         "example": "<WifiSync aria-hidden=\"true\" />",
         "gaps": []
@@ -27194,10 +27363,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `wifi-high` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {
@@ -27223,7 +27393,7 @@
         "platforms": [
           "web"
         ],
-        "source": "src/components/LucideIcons.tsx",
+        "source": "src/components/PhosphorIcons.tsx",
         "symbol": "WindArrowDown",
         "example": "<WindArrowDown aria-hidden=\"true\" />",
         "gaps": []
@@ -27237,10 +27407,11 @@
       "validation": {
         "status": "pending",
         "evidence": [
-          "coverage/evidence/2026-11-09/lucide-source-checkpoint.json"
+          "coverage/phosphor-icons.json"
         ],
         "pendingChecks": [
-          "Compare imported Figma glyph geometry with the pinned official package before marking visually verified."
+          "Renders Phosphor `wind` (close match); the Figma master still draws the Lucide glyph until Figma moves to Phosphor.",
+          "Swap the Figma master to the Phosphor glyph, then compare geometry before marking visually verified."
         ]
       },
       "connection": {

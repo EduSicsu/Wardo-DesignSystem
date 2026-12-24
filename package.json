@@ -45,7 +45,9 @@
     "tokens:check": "node scripts/tokens/import-figma.mjs --check && node scripts/tokens/build.mjs --check && node scripts/build-tokens.mjs --check && npm run tokens:contrast",
     "tokens:import": "node scripts/tokens/import-figma.mjs",
     "tokens:build": "node scripts/tokens/build.mjs",
-    "tokens:contrast": "node scripts/tokens/contrast.mjs"
+    "tokens:contrast": "node scripts/tokens/contrast.mjs",
+    "icons:build": "node scripts/icons/build-icons.mjs",
+    "icons:check": "node scripts/icons/build-icons.mjs --check"
   },
   "peerDependencies": {
     "react": "^19.0.0",
@@ -56,6 +58,7 @@
     "@figma/code-connect": "^2.1.0",
     "@fontsource-variable/geologica": "^5.2.0",
     "@fontsource-variable/source-serif-4": "^5.2.0",
+    "@phosphor-icons/core": "2.1.1",
     "@playwright/test": "^1.56.0",
     "@testing-library/jest-dom": "^6.6.0",
     "@testing-library/react": "^16.3.0",
@@ -75,7 +78,7 @@
     "node": ">=22.12.0"
   },
   "dependencies": {
-    "lucide-react": "1.70.0",
+    "@phosphor-icons/react": "2.1.10",
     "react-aria-components": "^1.22.1"
   }
 }
