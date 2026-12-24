@@ -1,0 +1,32 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introduction" />
+
+# Wardo Design System
+
+Every React component in `@wardo/design-system`, with its variants and states.
+
+## Find your way around
+
+- **Theme** in the toolbar switches every story between the ten Wardo themes.
+- **Direction** in the toolbar mirrors the layout for right-to-left languages.
+- **Controls** below a story changes its props. **Accessibility** lists what the automated checks found.
+- Each component page links to its Figma master and names the closest native source.
+
+## Use a component
+
+```tsx
+import { Button, WardoProvider } from '@wardo/design-system';
+import '@wardo/design-system/styles.css';
+
+<WardoProvider theme="wardo-light">
+  <Button>Continue</Button>
+</WardoProvider>
+```
+
+Load Geologica and Source Serif 4 in your application. The package does not load fonts.
+
+## Add a story
+
+Add a `Name.stories.tsx` file under `stories/`, then list the component in `stories/support/counterparts.ts`.
+`npm test` fails when an exported component has no story or no entry there.
