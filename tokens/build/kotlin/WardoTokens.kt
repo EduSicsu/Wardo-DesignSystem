@@ -900,6 +900,7 @@ object WardoColorTokens {
     val colorFeedbackWarningBackground: Color = Color(0xFFFFD0A6)
     val colorFeedbackWarningForeground: Color = Color(0xFF853007)
     val colorIconBrand: Color = Color(0xFF667304)
+    val colorIconPrimary: Color = Color(0xFF161615)
     val colorOverlayScrim: Color = Color(0x7A000000)
     val colorOverlaySubtle: Color = Color(0x14242422)
     val colorSeparatorDefault: Color = Color(0x57A49F99)
@@ -2241,6 +2242,7 @@ data class WardoColorTokensValues(
     val colorFeedbackWarningBackground: Color,
     val colorFeedbackWarningForeground: Color,
     val colorIconBrand: Color,
+    val colorIconPrimary: Color,
     val colorOverlayScrim: Color,
     val colorOverlaySubtle: Color,
     val colorSeparatorDefault: Color,
@@ -2355,6 +2357,7 @@ private val WardoColorTokensWardoLight = WardoColorTokensValues(
     colorFeedbackWarningBackground = Color(0xFFFFD0A6),
     colorFeedbackWarningForeground = Color(0xFF853007),
     colorIconBrand = Color(0xFF667304),
+    colorIconPrimary = Color(0xFF161615),
     colorOverlayScrim = Color(0x7A000000),
     colorOverlaySubtle = Color(0x14242422),
     colorSeparatorDefault = Color(0x57A49F99),
@@ -2443,6 +2446,7 @@ private val WardoColorTokensWardoDark = WardoColorTokensValues(
     colorFeedbackWarningBackground = Color(0xFF591D03),
     colorFeedbackWarningForeground = Color(0xFFFFD0A6),
     colorIconBrand = Color(0xFFE7F268),
+    colorIconPrimary = Color(0xFFFFFDFC),
     colorOverlayScrim = Color(0x99000000),
     colorOverlaySubtle = Color(0x14FFFFFF),
     colorSeparatorDefault = Color(0x57F9F2EA),
@@ -2531,6 +2535,7 @@ private val WardoColorTokensOceanLight = WardoColorTokensValues(
     colorFeedbackWarningBackground = Color(0xFFFFD0A6),
     colorFeedbackWarningForeground = Color(0xFF853007),
     colorIconBrand = Color(0xFF123568),
+    colorIconPrimary = Color(0xFF15181E),
     colorOverlayScrim = Color(0x99000000),
     colorOverlaySubtle = Color(0x1415181E),
     colorSeparatorDefault = Color(0x57454C5E),
@@ -2619,6 +2624,7 @@ private val WardoColorTokensOceanDark = WardoColorTokensValues(
     colorFeedbackWarningBackground = Color(0xFF591D03),
     colorFeedbackWarningForeground = Color(0xFFFFE9D8),
     colorIconBrand = Color(0xFFD1E5FF),
+    colorIconPrimary = Color(0xFFFCFCFD),
     colorOverlayScrim = Color(0x99000000),
     colorOverlaySubtle = Color(0x14FCFCFD),
     colorSeparatorDefault = Color(0x57E5E9EF),
@@ -2707,6 +2713,7 @@ private val WardoColorTokensOrchidLight = WardoColorTokensValues(
     colorFeedbackWarningBackground = Color(0xFFFFD0A6),
     colorFeedbackWarningForeground = Color(0xFF853007),
     colorIconBrand = Color(0xFF451E68),
+    colorIconPrimary = Color(0xFF17171F),
     colorOverlayScrim = Color(0x99000000),
     colorOverlaySubtle = Color(0x1417171F),
     colorSeparatorDefault = Color(0x57494A5E),
@@ -2795,6 +2802,7 @@ private val WardoColorTokensOrchidDark = WardoColorTokensValues(
     colorFeedbackWarningBackground = Color(0xFF591D03),
     colorFeedbackWarningForeground = Color(0xFFFFE9D8),
     colorIconBrand = Color(0xFFF1D5FF),
+    colorIconPrimary = Color(0xFFFCFCFD),
     colorOverlayScrim = Color(0x99000000),
     colorOverlaySubtle = Color(0x14FCFCFD),
     colorSeparatorDefault = Color(0x57E8E7EF),
@@ -2883,6 +2891,7 @@ private val WardoColorTokensEmberLight = WardoColorTokensValues(
     colorFeedbackWarningBackground = Color(0xFFFFD0A6),
     colorFeedbackWarningForeground = Color(0xFF853007),
     colorIconBrand = Color(0xFF853007),
+    colorIconPrimary = Color(0xFF1A171C),
     colorOverlayScrim = Color(0x99000000),
     colorOverlaySubtle = Color(0x141A171C),
     colorSeparatorDefault = Color(0x57564B55),
@@ -2971,6 +2980,7 @@ private val WardoColorTokensEmberDark = WardoColorTokensValues(
     colorFeedbackWarningBackground = Color(0xFF591D03),
     colorFeedbackWarningForeground = Color(0xFFFFE9D8),
     colorIconBrand = Color(0xFFFFD0A6),
+    colorIconPrimary = Color(0xFFFCFCFC),
     colorOverlayScrim = Color(0x99000000),
     colorOverlaySubtle = Color(0x14FCFCFC),
     colorSeparatorDefault = Color(0x57E9E7E9),
@@ -3059,6 +3069,7 @@ private val WardoColorTokensCloudLight = WardoColorTokensValues(
     colorFeedbackWarningBackground = Color(0xFFFFD0A6),
     colorFeedbackWarningForeground = Color(0xFF853007),
     colorIconBrand = Color(0xFF333333),
+    colorIconPrimary = Color(0xFF121212),
     colorOverlayScrim = Color(0x99000000),
     colorOverlaySubtle = Color(0x14121212),
     colorSeparatorDefault = Color(0x57484848),
@@ -3147,6 +3158,7 @@ private val WardoColorTokensCloudDark = WardoColorTokensValues(
     colorFeedbackWarningBackground = Color(0xFF591D03),
     colorFeedbackWarningForeground = Color(0xFFFFE9D8),
     colorIconBrand = Color(0xFFE8E8E8),
+    colorIconPrimary = Color(0xFFFFFFFF),
     colorOverlayScrim = Color(0x99000000),
     colorOverlaySubtle = Color(0x14FFFFFF),
     colorSeparatorDefault = Color(0x57E8E8E8),

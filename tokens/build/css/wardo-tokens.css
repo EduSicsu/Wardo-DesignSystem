@@ -847,6 +847,7 @@
   --color-feedback-warning-background: #ffd0a6;
   --color-feedback-warning-foreground: #853007;
   --color-icon-brand: #667304;
+  --color-icon-primary: #161615;
   --color-overlay-scrim: #0000007a;
   --color-overlay-subtle: #24242214;
   --color-separator-default: #a49f9957;
@@ -1891,6 +1892,7 @@
   --color-feedback-warning-background: #ffd0a6;
   --color-feedback-warning-foreground: #853007;
   --color-icon-brand: #667304;
+  --color-icon-primary: #161615;
   --color-overlay-scrim: #0000007a;
   --color-overlay-subtle: #24242214;
   --color-separator-default: #a49f9957;
@@ -1989,6 +1991,7 @@
   --color-feedback-warning-background: #591d03;
   --color-feedback-warning-foreground: #ffd0a6;
   --color-icon-brand: #e7f268;
+  --color-icon-primary: #fffdfc;
   --color-overlay-scrim: #00000099;
   --color-overlay-subtle: #ffffff14;
   --color-separator-default: #f9f2ea57;
@@ -2087,6 +2090,7 @@
   --color-feedback-warning-background: #ffd0a6;
   --color-feedback-warning-foreground: #853007;
   --color-icon-brand: #123568;
+  --color-icon-primary: #15181e;
   --color-overlay-scrim: #00000099;
   --color-overlay-subtle: #15181e14;
   --color-separator-default: #454c5e57;
@@ -2185,6 +2189,7 @@
   --color-feedback-warning-background: #591d03;
   --color-feedback-warning-foreground: #ffe9d8;
   --color-icon-brand: #d1e5ff;
+  --color-icon-primary: #fcfcfd;
   --color-overlay-scrim: #00000099;
   --color-overlay-subtle: #fcfcfd14;
   --color-separator-default: #e5e9ef57;
@@ -2283,6 +2288,7 @@
   --color-feedback-warning-background: #ffd0a6;
   --color-feedback-warning-foreground: #853007;
   --color-icon-brand: #451e68;
+  --color-icon-primary: #17171f;
   --color-overlay-scrim: #00000099;
   --color-overlay-subtle: #17171f14;
   --color-separator-default: #494a5e57;
@@ -2381,6 +2387,7 @@
   --color-feedback-warning-background: #591d03;
   --color-feedback-warning-foreground: #ffe9d8;
   --color-icon-brand: #f1d5ff;
+  --color-icon-primary: #fcfcfd;
   --color-overlay-scrim: #00000099;
   --color-overlay-subtle: #fcfcfd14;
   --color-separator-default: #e8e7ef57;
@@ -2479,6 +2486,7 @@
   --color-feedback-warning-background: #ffd0a6;
   --color-feedback-warning-foreground: #853007;
   --color-icon-brand: #853007;
+  --color-icon-primary: #1a171c;
   --color-overlay-scrim: #00000099;
   --color-overlay-subtle: #1a171c14;
   --color-separator-default: #564b5557;
@@ -2577,6 +2585,7 @@
   --color-feedback-warning-background: #591d03;
   --color-feedback-warning-foreground: #ffe9d8;
   --color-icon-brand: #ffd0a6;
+  --color-icon-primary: #fcfcfc;
   --color-overlay-scrim: #00000099;
   --color-overlay-subtle: #fcfcfc14;
   --color-separator-default: #e9e7e957;
@@ -2675,6 +2684,7 @@
   --color-feedback-warning-background: #ffd0a6;
   --color-feedback-warning-foreground: #853007;
   --color-icon-brand: #333333;
+  --color-icon-primary: #121212;
   --color-overlay-scrim: #00000099;
   --color-overlay-subtle: #12121214;
   --color-separator-default: #48484857;
@@ -2773,6 +2783,7 @@
   --color-feedback-warning-background: #591d03;
   --color-feedback-warning-foreground: #ffe9d8;
   --color-icon-brand: #e8e8e8;
+  --color-icon-primary: #ffffff;
   --color-overlay-scrim: #00000099;
   --color-overlay-subtle: #ffffff14;
   --color-separator-default: #e8e8e857;
