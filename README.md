@@ -49,7 +49,41 @@ Provider buttons expose callbacks for application integration. They do not perfo
 
 ## Use in an application
 
-The package is private and is not published to npm. For local use, install this repository as a file dependency or add it as a workspace package, build it, and import:
+Wardo is published privately to GitHub Packages. Only people with access to this repository can install it. Each platform needs a GitHub token with the `read:packages` scope (a classic personal access token, or `GITHUB_TOKEN` inside GitHub Actions).
+
+**Web (npm).** Add an `.npmrc` next to your app's `package.json`:
+
+```
+@edusicsu:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
+```
+
+Then install it under the Wardo name, so imports stay `@wardo/design-system`:
+
+```
+npm install @wardo/design-system@npm:@edusicsu/wardo-design-system
+```
+
+**iOS, iPadOS, visionOS and macOS (Swift Package Manager).** In Xcode, choose File > Add Package Dependencies and enter `https://github.com/EduSicsu/Wardo-DesignSystem`, then pick a version tag. Xcode uses your GitHub account to reach the private repository. In `Package.swift`: `.package(url: "https://github.com/EduSicsu/Wardo-DesignSystem", from: "0.1.0")` and the product `WardoDesignSystem`.
+
+**Android (Maven).** In `settings.gradle.kts`:
+
+```kotlin
+dependencyResolutionManagement {
+    repositories {
+        google(); mavenCentral()
+        maven("https://maven.pkg.github.com/EduSicsu/Wardo-DesignSystem") {
+            credentials { username = providers.gradleProperty("gpr.user").get(); password = providers.gradleProperty("gpr.key").get() }
+        }
+    }
+}
+```
+
+and `implementation("com.wardo:design-system:0.1.0")`. Put `gpr.user` and `gpr.key` (your GitHub username and token) in `~/.gradle/gradle.properties`, never in the project.
+
+**Releasing.** Bump `version` in `package.json`, merge, then push a tag with the same number (`git tag v0.2.0 && git push origin v0.2.0`). The Release workflow checks the tag matches, runs the web checks, and publishes npm and Maven to GitHub Packages, then creates the GitHub release that Swift Package Manager reads.
+
+For work on Wardo itself, you can still install this repository as a file dependency or a workspace package, build it, and import:
 
 ```tsx
 import { Button, TextField, Accordion, WardoProvider } from '@wardo/design-system';
