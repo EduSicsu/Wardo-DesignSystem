@@ -1,0 +1,988 @@
+{
+  "fileKey": "rkJclvwYpmw9ja5vUwkl3P",
+  "label": "React",
+  "status": "blocked-by-plan",
+  "blocker": "Figma refused on 2026-12-24: Code connections can only be made in libraries that are in Organization or Enterprise plans.",
+  "mappings": [
+    {
+      "nodeId": "3764:573",
+      "componentName": "Helicopter",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Helicopter${weight} />`, imports: ['import { Helicopter } from \"@wardo/design-system\"'], id: 'phosphor-airplane-tilt', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:17560",
+      "componentName": "EqualApproximately",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<EqualApproximately${weight} />`, imports: ['import { EqualApproximately } from \"@wardo/design-system\"'], id: 'phosphor-approximate-equals', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3664:1751",
+      "componentName": "DecimalsArrowLeft",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<DecimalsArrowLeft${weight} />`, imports: ['import { DecimalsArrowLeft } from \"@wardo/design-system\"'], id: 'phosphor-arrow-left', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3664:1744",
+      "componentName": "Icon",
+      "source": "src/components/Icon.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Icon name=\"arrow-right\"${weight} />`, imports: ['import { Icon } from \"@wardo/design-system\"'], id: 'phosphor-arrow-right', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3664:1772",
+      "componentName": "BowArrow",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BowArrow${weight} />`, imports: ['import { BowArrow } from \"@wardo/design-system\"'], id: 'phosphor-arrow-up-right', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:2030",
+      "componentName": "CalendarSync",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<CalendarSync${weight} />`, imports: ['import { CalendarSync } from \"@wardo/design-system\"'], id: 'phosphor-arrows-clockwise', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:2620",
+      "componentName": "ListChevronsDownUp",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ListChevronsDownUp${weight} />`, imports: ['import { ListChevronsDownUp } from \"@wardo/design-system\"'], id: 'phosphor-arrows-in-line-vertical', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:3221",
+      "componentName": "ListChevronsUpDown",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ListChevronsUpDown${weight} />`, imports: ['import { ListChevronsUpDown } from \"@wardo/design-system\"'], id: 'phosphor-arrows-out-line-vertical', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:142",
+      "componentName": "Balloon",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Balloon${weight} />`, imports: ['import { Balloon } from \"@wardo/design-system\"'], id: 'phosphor-balloon', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:5906",
+      "componentName": "BatteryPlus",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BatteryPlus${weight} />`, imports: ['import { BatteryPlus } from \"@wardo/design-system\"'], id: 'phosphor-battery-plus', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:6786",
+      "componentName": "SplinePointer",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SplinePointer${weight} />`, imports: ['import { SplinePointer } from \"@wardo/design-system\"'], id: 'phosphor-bezier-curve', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3762:295",
+      "componentName": "Birdhouse",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Birdhouse${weight} />`, imports: ['import { Birdhouse } from \"@wardo/design-system\"'], id: 'phosphor-bird', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:990",
+      "componentName": "Kayak",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Kayak${weight} />`, imports: ['import { Kayak } from \"@wardo/design-system\"'], id: 'phosphor-boat', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3771:8694",
+      "componentName": "BookAlert",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BookAlert${weight} />`, imports: ['import { BookAlert } from \"@wardo/design-system\"'], id: 'phosphor-book', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3665:1715",
+      "componentName": "Icon",
+      "source": "src/components/Icon.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Icon name=\"bookmark\"${weight} />`, imports: ['import { Icon } from \"@wardo/design-system\"'], id: 'phosphor-bookmark-simple', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:6976",
+      "componentName": "VectorSquare",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<VectorSquare${weight} />`, imports: ['import { VectorSquare } from \"@wardo/design-system\"'], id: 'phosphor-bounding-box', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:1603",
+      "componentName": "BrushCleaning",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BrushCleaning${weight} />`, imports: ['import { BrushCleaning } from \"@wardo/design-system\"'], id: 'phosphor-broom', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:17181",
+      "componentName": "Calendars",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Calendars${weight} />`, imports: ['import { Calendars } from \"@wardo/design-system\"'], id: 'phosphor-calendar', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3664:1716",
+      "componentName": "Icon",
+      "source": "src/components/Icon.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Icon name=\"chevron-down\"${weight} />`, imports: ['import { Icon } from \"@wardo/design-system\"'], id: 'phosphor-caret-down', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:458",
+      "componentName": "ChessRook",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ChessRook${weight} />`, imports: ['import { ChessRook } from \"@wardo/design-system\"'], id: 'phosphor-castle-turret', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:1508",
+      "componentName": "EvCharger",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<EvCharger${weight} />`, imports: ['import { EvCharger } from \"@wardo/design-system\"'], id: 'phosphor-charging-station', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3664:1709",
+      "componentName": "Icon",
+      "source": "src/components/Icon.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Icon name=\"check\"${weight} />`, imports: ['import { Icon } from \"@wardo/design-system\"'], id: 'phosphor-check', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:7042",
+      "componentName": "CircleSmall",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<CircleSmall${weight} />`, imports: ['import { CircleSmall } from \"@wardo/design-system\"'], id: 'phosphor-circle', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:7133",
+      "componentName": "SquircleDashed",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SquircleDashed${weight} />`, imports: ['import { SquircleDashed } from \"@wardo/design-system\"'], id: 'phosphor-circle-dashed', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:7525",
+      "componentName": "CirclePile",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<CirclePile${weight} />`, imports: ['import { CirclePile } from \"@wardo/design-system\"'], id: 'phosphor-circles-three', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:6652",
+      "componentName": "ClipboardClock",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ClipboardClock${weight} />`, imports: ['import { ClipboardClock } from \"@wardo/design-system\"'], id: 'phosphor-clipboard', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3665:1708",
+      "componentName": "ClockCheck",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ClockCheck${weight} />`, imports: ['import { ClockCheck } from \"@wardo/design-system\"'], id: 'phosphor-clock', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:18325",
+      "componentName": "ClockFading",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ClockFading${weight} />`, imports: ['import { ClockFading } from \"@wardo/design-system\"'], id: 'phosphor-clock-countdown', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:9064",
+      "componentName": "ClosedCaption",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ClosedCaption${weight} />`, imports: ['import { ClosedCaption } from \"@wardo/design-system\"'], id: 'phosphor-closed-captioning', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:8856",
+      "componentName": "CloudBackup",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<CloudBackup${weight} />`, imports: ['import { CloudBackup } from \"@wardo/design-system\"'], id: 'phosphor-cloud-arrow-up', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:8927",
+      "componentName": "CloudCheck",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<CloudCheck${weight} />`, imports: ['import { CloudCheck } from \"@wardo/design-system\"'], id: 'phosphor-cloud-check', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:9084",
+      "componentName": "CloudAlert",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<CloudAlert${weight} />`, imports: ['import { CloudAlert } from \"@wardo/design-system\"'], id: 'phosphor-cloud-warning', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:7685",
+      "componentName": "Columns3Cog",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Columns3Cog${weight} />`, imports: ['import { Columns3Cog } from \"@wardo/design-system\"'], id: 'phosphor-columns', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:969",
+      "componentName": "ChessKing",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ChessKing${weight} />`, imports: ['import { ChessKing } from \"@wardo/design-system\"'], id: 'phosphor-crown', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:1045",
+      "componentName": "ChessQueen",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ChessQueen${weight} />`, imports: ['import { ChessQueen } from \"@wardo/design-system\"'], id: 'phosphor-crown-cross', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:1111",
+      "componentName": "ChessBishop",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ChessBishop${weight} />`, imports: ['import { ChessBishop } from \"@wardo/design-system\"'], id: 'phosphor-crown-simple', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:4859",
+      "componentName": "BadgeTurkishLira",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BadgeTurkishLira${weight} />`, imports: ['import { BadgeTurkishLira } from \"@wardo/design-system\"'], id: 'phosphor-currency-circle-dollar', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:5312",
+      "componentName": "CirclePoundSterling",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<CirclePoundSterling${weight} />`, imports: ['import { CirclePoundSterling } from \"@wardo/design-system\"'], id: 'phosphor-currency-gbp', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:9462",
+      "componentName": "MousePointer2Off",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<MousePointer2Off${weight} />`, imports: ['import { MousePointer2Off } from \"@wardo/design-system\"'], id: 'phosphor-cursor', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3771:3771",
+      "componentName": "Barrel",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Barrel${weight} />`, imports: ['import { Barrel } from \"@wardo/design-system\"'], id: 'phosphor-database', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3771:5297",
+      "componentName": "HatGlasses",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<HatGlasses${weight} />`, imports: ['import { HatGlasses } from \"@wardo/design-system\"'], id: 'phosphor-detective', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:5934",
+      "componentName": "DoorClosedLocked",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<DoorClosedLocked${weight} />`, imports: ['import { DoorClosedLocked } from \"@wardo/design-system\"'], id: 'phosphor-door', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:1985",
+      "componentName": "Drone",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Drone${weight} />`, imports: ['import { Drone } from \"@wardo/design-system\"'], id: 'phosphor-drone', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3763:978",
+      "componentName": "Bubbles",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Bubbles${weight} />`, imports: ['import { Bubbles } from \"@wardo/design-system\"'], id: 'phosphor-drop', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:8581",
+      "componentName": "DropletOff",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<DropletOff${weight} />`, imports: ['import { DropletOff } from \"@wardo/design-system\"'], id: 'phosphor-drop-slash', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:8842",
+      "componentName": "SquaresExclude",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SquaresExclude${weight} />`, imports: ['import { SquaresExclude } from \"@wardo/design-system\"'], id: 'phosphor-exclude-square', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3664:1800",
+      "componentName": "Icon",
+      "source": "src/components/Icon.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Icon name=\"eye\"${weight} />`, imports: ['import { Icon } from \"@wardo/design-system\"'], id: 'phosphor-eye', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3665:1687",
+      "componentName": "Icon",
+      "source": "src/components/Icon.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Icon name=\"eye-off\"${weight} />`, imports: ['import { Icon } from \"@wardo/design-system\"'], id: 'phosphor-eye-slash', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3665:1771",
+      "componentName": "FileCheckCorner",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FileCheckCorner${weight} />`, imports: ['import { FileCheckCorner } from \"@wardo/design-system\"'], id: 'phosphor-file', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:7339",
+      "componentName": "FileHeadphone",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FileHeadphone${weight} />`, imports: ['import { FileHeadphone } from \"@wardo/design-system\"'], id: 'phosphor-file-audio', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:7669",
+      "componentName": "FileCodeCorner",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FileCodeCorner${weight} />`, imports: ['import { FileCodeCorner } from \"@wardo/design-system\"'], id: 'phosphor-file-code', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:8809",
+      "componentName": "FileSearchCorner",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FileSearchCorner${weight} />`, imports: ['import { FileSearchCorner } from \"@wardo/design-system\"'], id: 'phosphor-file-magnifying-glass', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:8966",
+      "componentName": "FileMinusCorner",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FileMinusCorner${weight} />`, imports: ['import { FileMinusCorner } from \"@wardo/design-system\"'], id: 'phosphor-file-minus', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:9138",
+      "componentName": "FilePlusCorner",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FilePlusCorner${weight} />`, imports: ['import { FilePlusCorner } from \"@wardo/design-system\"'], id: 'phosphor-file-plus', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:9745",
+      "componentName": "FileTypeCorner",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FileTypeCorner${weight} />`, imports: ['import { FileTypeCorner } from \"@wardo/design-system\"'], id: 'phosphor-file-text', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:10114",
+      "componentName": "FileVideoCamera",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FileVideoCamera${weight} />`, imports: ['import { FileVideoCamera } from \"@wardo/design-system\"'], id: 'phosphor-file-video', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:10286",
+      "componentName": "FileXCorner",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FileXCorner${weight} />`, imports: ['import { FileXCorner } from \"@wardo/design-system\"'], id: 'phosphor-file-x', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3763:1196",
+      "componentName": "BrickWallFire",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BrickWallFire${weight} />`, imports: ['import { BrickWallFire } from \"@wardo/design-system\"'], id: 'phosphor-fire', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3763:1338",
+      "componentName": "FishingHook",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FishingHook${weight} />`, imports: ['import { FishingHook } from \"@wardo/design-system\"'], id: 'phosphor-fish', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3689:171695",
+      "componentName": "Rose",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Rose${weight} />`, imports: ['import { Rose } from \"@wardo/design-system\"'], id: 'phosphor-flower', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3666:1778",
+      "componentName": "Funnel",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Funnel${weight} />`, imports: ['import { Funnel } from \"@wardo/design-system\"'], id: 'phosphor-funnel', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:12195",
+      "componentName": "FunnelX",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<FunnelX${weight} />`, imports: ['import { FunnelX } from \"@wardo/design-system\"'], id: 'phosphor-funnel-x', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:2404",
+      "componentName": "GamepadDirectional",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<GamepadDirectional${weight} />`, imports: ['import { GamepadDirectional } from \"@wardo/design-system\"'], id: 'phosphor-game-controller', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:5564",
+      "componentName": "Venus",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Venus${weight} />`, imports: ['import { Venus } from \"@wardo/design-system\"'], id: 'phosphor-gender-female', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:5650",
+      "componentName": "VenusAndMars",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<VenusAndMars${weight} />`, imports: ['import { VenusAndMars } from \"@wardo/design-system\"'], id: 'phosphor-gender-intersex', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:5726",
+      "componentName": "Mars",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Mars${weight} />`, imports: ['import { Mars } from \"@wardo/design-system\"'], id: 'phosphor-gender-male', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:5878",
+      "componentName": "NonBinary",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<NonBinary${weight} />`, imports: ['import { NonBinary } from \"@wardo/design-system\"'], id: 'phosphor-gender-nonbinary', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:5959",
+      "componentName": "Transgender",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Transgender${weight} />`, imports: ['import { Transgender } from \"@wardo/design-system\"'], id: 'phosphor-gender-transgender', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3771:3857",
+      "componentName": "GitBranchMinus",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<GitBranchMinus${weight} />`, imports: ['import { GitBranchMinus } from \"@wardo/design-system\"'], id: 'phosphor-git-branch', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:3277",
+      "componentName": "GlobeX",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<GlobeX${weight} />`, imports: ['import { GlobeX } from \"@wardo/design-system\"'], id: 'phosphor-globe-x', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3771:4384",
+      "componentName": "Gpu",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Gpu${weight} />`, imports: ['import { Gpu } from \"@wardo/design-system\"'], id: 'phosphor-graphics-card', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:9729",
+      "componentName": "Grid3x2",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Grid3x2${weight} />`, imports: ['import { Grid3x2 } from \"@wardo/design-system\"'], id: 'phosphor-grid-four', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:7353",
+      "componentName": "Hamburger",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Hamburger${weight} />`, imports: ['import { Hamburger } from \"@wardo/design-system\"'], id: 'phosphor-hamburger', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:6278",
+      "componentName": "BanknoteArrowUp",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BanknoteArrowUp${weight} />`, imports: ['import { BanknoteArrowUp } from \"@wardo/design-system\"'], id: 'phosphor-hand-deposit', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:6440",
+      "componentName": "HandFist",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<HandFist${weight} />`, imports: ['import { HandFist } from \"@wardo/design-system\"'], id: 'phosphor-hand-fist', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:4037",
+      "componentName": "SoapDispenserDroplet",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SoapDispenserDroplet${weight} />`, imports: ['import { SoapDispenserDroplet } from \"@wardo/design-system\"'], id: 'phosphor-hand-soap', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:6916",
+      "componentName": "BanknoteArrowDown",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BanknoteArrowDown${weight} />`, imports: ['import { BanknoteArrowDown } from \"@wardo/design-system\"'], id: 'phosphor-hand-withdraw', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:7583",
+      "componentName": "Handbag",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Handbag${weight} />`, imports: ['import { Handbag } from \"@wardo/design-system\"'], id: 'phosphor-handbag', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3667:1694",
+      "componentName": "HeartPlus",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<HeartPlus${weight} />`, imports: ['import { HeartPlus } from \"@wardo/design-system\"'], id: 'phosphor-heart', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:2763",
+      "componentName": "HeartMinus",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<HeartMinus${weight} />`, imports: ['import { HeartMinus } from \"@wardo/design-system\"'], id: 'phosphor-heart-break', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:4108",
+      "componentName": "ScanHeart",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ScanHeart${weight} />`, imports: ['import { ScanHeart } from \"@wardo/design-system\"'], id: 'phosphor-heartbeat', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:9881",
+      "componentName": "Stone",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Stone${weight} />`, imports: ['import { Stone } from \"@wardo/design-system\"'], id: 'phosphor-hexagon', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:11147",
+      "componentName": "Hd",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Hd${weight} />`, imports: ['import { Hd } from \"@wardo/design-system\"'], id: 'phosphor-high-definition', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:3141",
+      "componentName": "ChessKnight",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ChessKnight${weight} />`, imports: ['import { ChessKnight } from \"@wardo/design-system\"'], id: 'phosphor-horse', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3666:1694",
+      "componentName": "Icon",
+      "source": "src/components/Icon.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Icon name=\"home\"${weight} />`, imports: ['import { Icon } from \"@wardo/design-system\"'], id: 'phosphor-house', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3770:7273",
+      "componentName": "IdCardLanyard",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<IdCardLanyard${weight} />`, imports: ['import { IdCardLanyard } from \"@wardo/design-system\"'], id: 'phosphor-identification-badge', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:10186",
+      "componentName": "SquaresIntersect",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SquaresIntersect${weight} />`, imports: ['import { SquaresIntersect } from \"@wardo/design-system\"'], id: 'phosphor-intersect-square', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3771:5857",
+      "componentName": "RotateCcwKey",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<RotateCcwKey${weight} />`, imports: ['import { RotateCcwKey } from \"@wardo/design-system\"'], id: 'phosphor-key', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:8402",
+      "componentName": "WavesLadder",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<WavesLadder${weight} />`, imports: ['import { WavesLadder } from \"@wardo/design-system\"'], id: 'phosphor-ladder', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:8569",
+      "componentName": "Spotlight",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Spotlight${weight} />`, imports: ['import { Spotlight } from \"@wardo/design-system\"'], id: 'phosphor-lamp', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:12294",
+      "componentName": "LaptopMinimalCheck",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<LaptopMinimalCheck${weight} />`, imports: ['import { LaptopMinimalCheck } from \"@wardo/design-system\"'], id: 'phosphor-laptop', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:12781",
+      "componentName": "ListFilterPlus",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ListFilterPlus${weight} />`, imports: ['import { ListFilterPlus } from \"@wardo/design-system\"'], id: 'phosphor-list-plus', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3667:1708",
+      "componentName": "UserLock",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<UserLock${weight} />`, imports: ['import { UserLock } from \"@wardo/design-system\"'], id: 'phosphor-lock', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3664:1793",
+      "componentName": "Icon",
+      "source": "src/components/Icon.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Icon name=\"search\"${weight} />`, imports: ['import { Icon } from \"@wardo/design-system\"'], id: 'phosphor-magnifying-glass', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3667:1750",
+      "componentName": "MapPinPen",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<MapPinPen${weight} />`, imports: ['import { MapPinPen } from \"@wardo/design-system\"'], id: 'phosphor-map-pin', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:4599",
+      "componentName": "MapPlus",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<MapPlus${weight} />`, imports: ['import { MapPlus } from \"@wardo/design-system\"'], id: 'phosphor-map-pin-plus', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:4898",
+      "componentName": "MapMinus",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<MapMinus${weight} />`, imports: ['import { MapMinus } from \"@wardo/design-system\"'], id: 'phosphor-map-trifold', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:8821",
+      "componentName": "BanknoteX",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BanknoteX${weight} />`, imports: ['import { BanknoteX } from \"@wardo/design-system\"'], id: 'phosphor-money', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:13765",
+      "componentName": "MonitorCloud",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<MonitorCloud${weight} />`, imports: ['import { MonitorCloud } from \"@wardo/design-system\"'], id: 'phosphor-monitor', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:5237",
+      "componentName": "Motorbike",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Motorbike${weight} />`, imports: ['import { Motorbike } from \"@wardo/design-system\"'], id: 'phosphor-motorcycle', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3665:1757",
+      "componentName": "SquarePause",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SquarePause${weight} />`, imports: ['import { SquarePause } from \"@wardo/design-system\"'], id: 'phosphor-pause', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3763:2398",
+      "componentName": "Panda",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Panda${weight} />`, imports: ['import { Panda } from \"@wardo/design-system\"'], id: 'phosphor-paw-print', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3664:1688",
+      "componentName": "Icon",
+      "source": "src/components/Icon.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Icon name=\"plus\"${weight} />`, imports: ['import { Icon } from \"@wardo/design-system\"'], id: 'phosphor-plus', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3675:264",
+      "componentName": "CannabisOff",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<CannabisOff${weight} />`, imports: ['import { CannabisOff } from \"@wardo/design-system\"'], id: 'phosphor-prohibit', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:10607",
+      "componentName": "ReceiptTurkishLira",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ReceiptTurkishLira${weight} />`, imports: ['import { ReceiptTurkishLira } from \"@wardo/design-system\"'], id: 'phosphor-receipt', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:12858",
+      "componentName": "RectangleCircle",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<RectangleCircle${weight} />`, imports: ['import { RectangleCircle } from \"@wardo/design-system\"'], id: 'phosphor-rectangle', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:12959",
+      "componentName": "PanelTopBottomDashed",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<PanelTopBottomDashed${weight} />`, imports: ['import { PanelTopBottomDashed } from \"@wardo/design-system\"'], id: 'phosphor-rectangle-dashed', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:13050",
+      "componentName": "ImageUpscale",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<ImageUpscale${weight} />`, imports: ['import { ImageUpscale } from \"@wardo/design-system\"'], id: 'phosphor-resize', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:13367",
+      "componentName": "RulerDimensionLine",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<RulerDimensionLine${weight} />`, imports: ['import { RulerDimensionLine } from \"@wardo/design-system\"'], id: 'phosphor-ruler', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:10881",
+      "componentName": "WeightTilde",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<WeightTilde${weight} />`, imports: ['import { WeightTilde } from \"@wardo/design-system\"'], id: 'phosphor-scales', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:5991",
+      "componentName": "Scooter",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Scooter${weight} />`, imports: ['import { Scooter } from \"@wardo/design-system\"'], id: 'phosphor-scooter', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3771:7519",
+      "componentName": "BrickWallShield",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BrickWallShield${weight} />`, imports: ['import { BrickWallShield } from \"@wardo/design-system\"'], id: 'phosphor-shield', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3763:2975",
+      "componentName": "Shrimp",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Shrimp${weight} />`, imports: ['import { Shrimp } from \"@wardo/design-system\"'], id: 'phosphor-shrimp', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3665:1729",
+      "componentName": "PanelLeftRightDashed",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<PanelLeftRightDashed${weight} />`, imports: ['import { PanelLeftRightDashed } from \"@wardo/design-system\"'], id: 'phosphor-sidebar-simple', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:15953",
+      "componentName": "CardSim",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<CardSim${weight} />`, imports: ['import { CardSim } from \"@wardo/design-system\"'], id: 'phosphor-sim-card', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:11946",
+      "componentName": "SolarPanel",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SolarPanel${weight} />`, imports: ['import { SolarPanel } from \"@wardo/design-system\"'], id: 'phosphor-solar-panel', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:4922",
+      "componentName": "Spool",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Spool${weight} />`, imports: ['import { Spool } from \"@wardo/design-system\"'], id: 'phosphor-spiral', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:14898",
+      "componentName": "SquareRoundCorner",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SquareRoundCorner${weight} />`, imports: ['import { SquareRoundCorner } from \"@wardo/design-system\"'], id: 'phosphor-square', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:15536",
+      "componentName": "LayersPlus",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<LayersPlus${weight} />`, imports: ['import { LayersPlus } from \"@wardo/design-system\"'], id: 'phosphor-stack-plus', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3667:1701",
+      "componentName": "CircleStar",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<CircleStar${weight} />`, imports: ['import { CircleStar } from \"@wardo/design-system\"'], id: 'phosphor-star', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:15524",
+      "componentName": "SquareStop",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SquareStop${weight} />`, imports: ['import { SquareStop } from \"@wardo/design-system\"'], id: 'phosphor-stop', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:15852",
+      "componentName": "SquaresSubtract",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SquaresSubtract${weight} />`, imports: ['import { SquaresSubtract } from \"@wardo/design-system\"'], id: 'phosphor-subtract-square', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:15548",
+      "componentName": "TextWrap",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<TextWrap${weight} />`, imports: ['import { TextWrap } from \"@wardo/design-system\"'], id: 'phosphor-text-indent', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3768:16257",
+      "componentName": "Form",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Form${weight} />`, imports: ['import { Form } from \"@wardo/design-system\"'], id: 'phosphor-textbox', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:4828",
+      "componentName": "Toilet",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Toilet${weight} />`, imports: ['import { Toilet } from \"@wardo/design-system\"'], id: 'phosphor-toilet', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:13064",
+      "componentName": "Toolbox",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Toolbox${weight} />`, imports: ['import { Toolbox } from \"@wardo/design-system\"'], id: 'phosphor-toolbox', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3666:1764",
+      "componentName": "Shredder",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Shredder${weight} />`, imports: ['import { Shredder } from \"@wardo/design-system\"'], id: 'phosphor-trash', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:16166",
+      "componentName": "TriangleDashed",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<TriangleDashed${weight} />`, imports: ['import { TriangleDashed } from \"@wardo/design-system\"'], id: 'phosphor-triangle-dashed', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:8046",
+      "componentName": "TruckElectric",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<TruckElectric${weight} />`, imports: ['import { TruckElectric } from \"@wardo/design-system\"'], id: 'phosphor-truck', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:16344",
+      "componentName": "SquaresUnite",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<SquaresUnite${weight} />`, imports: ['import { SquaresUnite } from \"@wardo/design-system\"'], id: 'phosphor-unite-square', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3666:1708",
+      "componentName": "UserStar",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<UserStar${weight} />`, imports: ['import { UserStar } from \"@wardo/design-system\"'], id: 'phosphor-user', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:8142",
+      "componentName": "Van",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Van${weight} />`, imports: ['import { Van } from \"@wardo/design-system\"'], id: 'phosphor-van', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3675:222",
+      "componentName": "Turntable",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Turntable${weight} />`, imports: ['import { Turntable } from \"@wardo/design-system\"'], id: 'phosphor-vinyl-record', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3765:5598",
+      "componentName": "RectangleGoggles",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<RectangleGoggles${weight} />`, imports: ['import { RectangleGoggles } from \"@wardo/design-system\"'], id: 'phosphor-virtual-reality', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3764:16525",
+      "componentName": "LineSquiggle",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<LineSquiggle${weight} />`, imports: ['import { LineSquiggle } from \"@wardo/design-system\"'], id: 'phosphor-wave-sine', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3763:4344",
+      "componentName": "WavesArrowDown",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<WavesArrowDown${weight} />`, imports: ['import { WavesArrowDown } from \"@wardo/design-system\"'], id: 'phosphor-waves', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3767:17101",
+      "componentName": "WifiCog",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<WifiCog${weight} />`, imports: ['import { WifiCog } from \"@wardo/design-system\"'], id: 'phosphor-wifi-high', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3763:4422",
+      "componentName": "WindArrowDown",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<WindArrowDown${weight} />`, imports: ['import { WindArrowDown } from \"@wardo/design-system\"'], id: 'phosphor-wind', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3769:14048",
+      "componentName": "BottleWine",
+      "source": "src/components/PhosphorIcons.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<BottleWine${weight} />`, imports: ['import { BottleWine } from \"@wardo/design-system\"'], id: 'phosphor-wine', metadata: { nestable: true } }\n"
+    },
+    {
+      "nodeId": "3664:1702",
+      "componentName": "Icon",
+      "source": "src/components/Icon.tsx",
+      "label": "React",
+      "template": "const figma = require('figma')\nconst instance = figma.selectedInstance\nconst weight = instance.getEnum('Weight', { Regular: '', Thin: ' weight=\"thin\"', Light: ' weight=\"light\"', Bold: ' weight=\"bold\"', Fill: ' weight=\"fill\"', Duotone: ' weight=\"duotone\"' })\nexport default { example: figma.code`<Icon name=\"close\"${weight} />`, imports: ['import { Icon } from \"@wardo/design-system\"'], id: 'phosphor-x', metadata: { nestable: true } }\n"
+    }
+  ]
+}

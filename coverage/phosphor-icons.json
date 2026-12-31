@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "package": "@phosphor-icons/react",
   "version": "2.1.10",
   "documentation": "https://phosphoricons.com",
@@ -10,55 +10,64 @@
       "name": "plus",
       "phosphor": "plus",
       "swift": "plus",
-      "sfSymbol": "plus"
+      "sfSymbol": "plus",
+      "figmaNodeId": "3664:1688"
     },
     {
       "name": "arrow-right",
       "phosphor": "arrow-right",
       "swift": "arrowRight",
-      "sfSymbol": "arrow.right"
+      "sfSymbol": "arrow.right",
+      "figmaNodeId": "3664:1744"
     },
     {
       "name": "bookmark",
       "phosphor": "bookmark-simple",
       "swift": "bookmark",
-      "sfSymbol": "bookmark"
+      "sfSymbol": "bookmark",
+      "figmaNodeId": "3665:1715"
     },
     {
       "name": "chevron-down",
       "phosphor": "caret-down",
       "swift": "chevronDown",
-      "sfSymbol": "chevron.down"
+      "sfSymbol": "chevron.down",
+      "figmaNodeId": "3664:1716"
     },
     {
       "name": "check",
       "phosphor": "check",
       "swift": "check",
-      "sfSymbol": "checkmark"
+      "sfSymbol": "checkmark",
+      "figmaNodeId": "3664:1709"
     },
     {
       "name": "close",
       "phosphor": "x",
       "swift": "close",
-      "sfSymbol": "xmark"
+      "sfSymbol": "xmark",
+      "figmaNodeId": "3664:1702"
     },
     {
       "name": "search",
       "phosphor": "magnifying-glass",
       "swift": "search",
-      "sfSymbol": "magnifyingglass"
+      "sfSymbol": "magnifyingglass",
+      "figmaNodeId": "3664:1793"
     },
     {
       "name": "eye",
       "phosphor": "eye",
       "swift": "eye",
-      "sfSymbol": "eye"
+      "sfSymbol": "eye",
+      "figmaNodeId": "3664:1800"
     },
     {
       "name": "eye-off",
       "phosphor": "eye-slash",
       "swift": "eyeOff",
-      "sfSymbol": "eye.slash"
+      "sfSymbol": "eye.slash",
+      "figmaNodeId": "3665:1687"
     },
     {
       "name": "events",
@@ -92,7 +101,8 @@
       "name": "home",
       "phosphor": "house",
       "swift": "home",
-      "sfSymbol": "house"
+      "sfSymbol": "house",
+      "figmaNodeId": "3666:1694"
     }
   ],
   "icons": [
@@ -102,7 +112,8 @@
       "symbol": "BadgeTurkishLira",
       "phosphor": "currency-circle-dollar",
       "phosphorSymbol": "CurrencyCircleDollar",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3769:4859"
     },
     {
       "nodeId": "125:7601",
@@ -110,7 +121,8 @@
       "symbol": "Balloon",
       "phosphor": "balloon",
       "phosphorSymbol": "Balloon",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3769:142"
     },
     {
       "nodeId": "125:7607",
@@ -118,7 +130,8 @@
       "symbol": "BanknoteArrowDown",
       "phosphor": "hand-withdraw",
       "phosphorSymbol": "HandWithdraw",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3770:6916"
     },
     {
       "nodeId": "125:7609",
@@ -126,7 +139,8 @@
       "symbol": "BanknoteArrowUp",
       "phosphor": "hand-deposit",
       "phosphorSymbol": "HandDeposit",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3770:6278"
     },
     {
       "nodeId": "125:7611",
@@ -134,7 +148,8 @@
       "symbol": "BanknoteX",
       "phosphor": "money",
       "phosphorSymbol": "Money",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3769:8821"
     },
     {
       "nodeId": "125:7614",
@@ -142,7 +157,8 @@
       "symbol": "Barrel",
       "phosphor": "database",
       "phosphorSymbol": "Database",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3771:3771"
     },
     {
       "nodeId": "125:7623",
@@ -150,7 +166,8 @@
       "symbol": "BatteryPlus",
       "phosphor": "battery-plus",
       "phosphorSymbol": "BatteryPlus",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3767:5906"
     },
     {
       "nodeId": "125:7652",
@@ -158,7 +175,8 @@
       "symbol": "Birdhouse",
       "phosphor": "bird",
       "phosphorSymbol": "Bird",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3762:295"
     },
     {
       "nodeId": "125:7668",
@@ -166,7 +184,8 @@
       "symbol": "BookAlert",
       "phosphor": "book",
       "phosphorSymbol": "Book",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3771:8694"
     },
     {
       "nodeId": "125:7686",
@@ -174,7 +193,8 @@
       "symbol": "BookSearch",
       "phosphor": "magnifying-glass",
       "phosphorSymbol": "MagnifyingGlass",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3664:1793"
     },
     {
       "nodeId": "125:7703",
@@ -182,7 +202,8 @@
       "symbol": "BottleWine",
       "phosphor": "wine",
       "phosphorSymbol": "Wine",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3769:14048"
     },
     {
       "nodeId": "125:7705",
@@ -190,7 +211,8 @@
       "symbol": "BowArrow",
       "phosphor": "arrow-up-right",
       "phosphorSymbol": "ArrowUpRight",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3664:1772"
     },
     {
       "nodeId": "125:7715",
@@ -198,7 +220,8 @@
       "symbol": "BrickWallFire",
       "phosphor": "fire",
       "phosphorSymbol": "Fire",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3763:1196"
     },
     {
       "nodeId": "125:7717",
@@ -206,7 +229,8 @@
       "symbol": "BrickWallShield",
       "phosphor": "shield",
       "phosphorSymbol": "Shield",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3771:7519"
     },
     {
       "nodeId": "125:7725",
@@ -214,7 +238,8 @@
       "symbol": "BrushCleaning",
       "phosphor": "broom",
       "phosphorSymbol": "Broom",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3769:1603"
     },
     {
       "nodeId": "125:7727",
@@ -222,7 +247,8 @@
       "symbol": "Bubbles",
       "phosphor": "drop",
       "phosphorSymbol": "Drop",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3763:978"
     },
     {
       "nodeId": "125:7759",
@@ -230,7 +256,8 @@
       "symbol": "CalendarSync",
       "phosphor": "arrows-clockwise",
       "phosphorSymbol": "ArrowsClockwise",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3770:2030"
     },
     {
       "nodeId": "125:7763",
@@ -238,7 +265,8 @@
       "symbol": "Calendars",
       "phosphor": "calendar",
       "phosphorSymbol": "Calendar",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3764:17181"
     },
     {
       "nodeId": "125:7771",
@@ -246,7 +274,8 @@
       "symbol": "CannabisOff",
       "phosphor": "prohibit",
       "phosphorSymbol": "Prohibit",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3675:264"
     },
     {
       "nodeId": "125:7779",
@@ -254,7 +283,8 @@
       "symbol": "CardSim",
       "phosphor": "sim-card",
       "phosphorSymbol": "SimCard",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3767:15953"
     },
     {
       "nodeId": "125:7815",
@@ -262,7 +292,8 @@
       "symbol": "CheckLine",
       "phosphor": "check",
       "phosphorSymbol": "Check",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3664:1709"
     },
     {
       "nodeId": "125:7819",
@@ -270,7 +301,8 @@
       "symbol": "ChessBishop",
       "phosphor": "crown-simple",
       "phosphorSymbol": "CrownSimple",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3765:1111"
     },
     {
       "nodeId": "125:7821",
@@ -278,7 +310,8 @@
       "symbol": "ChessKing",
       "phosphor": "crown",
       "phosphorSymbol": "Crown",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:969"
     },
     {
       "nodeId": "125:7823",
@@ -286,7 +319,8 @@
       "symbol": "ChessKnight",
       "phosphor": "horse",
       "phosphorSymbol": "Horse",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:3141"
     },
     {
       "nodeId": "125:7825",
@@ -294,7 +328,8 @@
       "symbol": "ChessPawn",
       "phosphor": "user",
       "phosphorSymbol": "User",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3666:1708"
     },
     {
       "nodeId": "125:7827",
@@ -302,7 +337,8 @@
       "symbol": "ChessQueen",
       "phosphor": "crown-cross",
       "phosphorSymbol": "CrownCross",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:1045"
     },
     {
       "nodeId": "125:7829",
@@ -310,7 +346,8 @@
       "symbol": "ChessRook",
       "phosphor": "castle-turret",
       "phosphorSymbol": "CastleTurret",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:458"
     },
     {
       "nodeId": "125:7882",
@@ -318,7 +355,8 @@
       "symbol": "CirclePile",
       "phosphor": "circles-three",
       "phosphorSymbol": "CirclesThree",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:7525"
     },
     {
       "nodeId": "125:7886",
@@ -326,7 +364,8 @@
       "symbol": "CirclePoundSterling",
       "phosphor": "currency-gbp",
       "phosphorSymbol": "CurrencyGbp",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3769:5312"
     },
     {
       "nodeId": "125:7892",
@@ -334,7 +373,8 @@
       "symbol": "CircleSmall",
       "phosphor": "circle",
       "phosphorSymbol": "Circle",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:7042"
     },
     {
       "nodeId": "125:7894",
@@ -342,7 +382,8 @@
       "symbol": "CircleStar",
       "phosphor": "star",
       "phosphorSymbol": "Star",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3667:1701"
     },
     {
       "nodeId": "125:7905",
@@ -350,7 +391,8 @@
       "symbol": "ClipboardClock",
       "phosphor": "clipboard",
       "phosphorSymbol": "Clipboard",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3768:6652"
     },
     {
       "nodeId": "125:7932",
@@ -358,7 +400,8 @@
       "symbol": "ClockCheck",
       "phosphor": "clock",
       "phosphorSymbol": "Clock",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3665:1708"
     },
     {
       "nodeId": "125:7934",
@@ -366,7 +409,8 @@
       "symbol": "ClockFading",
       "phosphor": "clock-countdown",
       "phosphorSymbol": "ClockCountdown",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3764:18325"
     },
     {
       "nodeId": "125:7936",
@@ -374,7 +418,8 @@
       "symbol": "ClockPlus",
       "phosphor": "clock",
       "phosphorSymbol": "Clock",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3665:1708"
     },
     {
       "nodeId": "125:7938",
@@ -382,7 +427,8 @@
       "symbol": "ClosedCaption",
       "phosphor": "closed-captioning",
       "phosphorSymbol": "ClosedCaptioning",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3764:9064"
     },
     {
       "nodeId": "125:7941",
@@ -390,7 +436,8 @@
       "symbol": "CloudAlert",
       "phosphor": "cloud-warning",
       "phosphorSymbol": "CloudWarning",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3767:9084"
     },
     {
       "nodeId": "125:7943",
@@ -398,7 +445,8 @@
       "symbol": "CloudBackup",
       "phosphor": "cloud-arrow-up",
       "phosphorSymbol": "CloudArrowUp",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3767:8856"
     },
     {
       "nodeId": "125:7945",
@@ -406,7 +454,8 @@
       "symbol": "CloudCheck",
       "phosphor": "cloud-check",
       "phosphorSymbol": "CloudCheck",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3767:8927"
     },
     {
       "nodeId": "125:7961",
@@ -414,7 +463,8 @@
       "symbol": "CloudSync",
       "phosphor": "arrows-clockwise",
       "phosphorSymbol": "ArrowsClockwise",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3770:2030"
     },
     {
       "nodeId": "125:7976",
@@ -422,7 +472,8 @@
       "symbol": "Columns3Cog",
       "phosphor": "columns",
       "phosphorSymbol": "Columns",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:7685"
     },
     {
       "nodeId": "125:8025",
@@ -430,7 +481,8 @@
       "symbol": "DecimalsArrowLeft",
       "phosphor": "arrow-left",
       "phosphorSymbol": "ArrowLeft",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3664:1751"
     },
     {
       "nodeId": "125:8027",
@@ -438,7 +490,8 @@
       "symbol": "DecimalsArrowRight",
       "phosphor": "arrow-right",
       "phosphorSymbol": "ArrowRight",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3664:1744"
     },
     {
       "nodeId": "125:8056",
@@ -446,7 +499,8 @@
       "symbol": "DoorClosedLocked",
       "phosphor": "door",
       "phosphorSymbol": "Door",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3769:5934"
     },
     {
       "nodeId": "125:8065",
@@ -454,7 +508,8 @@
       "symbol": "Drone",
       "phosphor": "drone",
       "phosphorSymbol": "Drone",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:1985"
     },
     {
       "nodeId": "125:8068",
@@ -462,7 +517,8 @@
       "symbol": "DropletOff",
       "phosphor": "drop-slash",
       "phosphorSymbol": "DropSlash",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:8581"
     },
     {
       "nodeId": "125:8085",
@@ -470,7 +526,8 @@
       "symbol": "EqualApproximately",
       "phosphor": "approximate-equals",
       "phosphorSymbol": "ApproximateEquals",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3767:17560"
     },
     {
       "nodeId": "125:8091",
@@ -478,7 +535,8 @@
       "symbol": "EvCharger",
       "phosphor": "charging-station",
       "phosphorSymbol": "ChargingStation",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3764:1508"
     },
     {
       "nodeId": "125:8112",
@@ -486,7 +544,8 @@
       "symbol": "FileBracesCorner",
       "phosphor": "file-code",
       "phosphorSymbol": "FileCode",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3768:7669"
     },
     {
       "nodeId": "125:8119",
@@ -494,7 +553,8 @@
       "symbol": "FileCheckCorner",
       "phosphor": "file",
       "phosphorSymbol": "File",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3665:1771"
     },
     {
       "nodeId": "125:8123",
@@ -502,7 +562,8 @@
       "symbol": "FileCodeCorner",
       "phosphor": "file-code",
       "phosphorSymbol": "FileCode",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3768:7669"
     },
     {
       "nodeId": "125:8130",
@@ -510,7 +571,8 @@
       "symbol": "FileHeadphone",
       "phosphor": "file-audio",
       "phosphorSymbol": "FileAudio",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3768:7339"
     },
     {
       "nodeId": "125:8138",
@@ -518,7 +580,8 @@
       "symbol": "FileMinusCorner",
       "phosphor": "file-minus",
       "phosphorSymbol": "FileMinus",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3768:8966"
     },
     {
       "nodeId": "125:8144",
@@ -526,7 +589,8 @@
       "symbol": "FilePlay",
       "phosphor": "file-video",
       "phosphorSymbol": "FileVideo",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3768:10114"
     },
     {
       "nodeId": "125:8147",
@@ -534,7 +598,8 @@
       "symbol": "FilePlusCorner",
       "phosphor": "file-plus",
       "phosphorSymbol": "FilePlus",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3768:9138"
     },
     {
       "nodeId": "125:8152",
@@ -542,7 +607,8 @@
       "symbol": "FileSearchCorner",
       "phosphor": "file-magnifying-glass",
       "phosphorSymbol": "FileMagnifyingGlass",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3768:8809"
     },
     {
       "nodeId": "125:8162",
@@ -550,7 +616,8 @@
       "symbol": "FileTypeCorner",
       "phosphor": "file-text",
       "phosphorSymbol": "FileText",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3768:9745"
     },
     {
       "nodeId": "125:8166",
@@ -558,7 +625,8 @@
       "symbol": "FileVideoCamera",
       "phosphor": "file-video",
       "phosphorSymbol": "FileVideo",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3768:10114"
     },
     {
       "nodeId": "125:8170",
@@ -566,7 +634,8 @@
       "symbol": "FileXCorner",
       "phosphor": "file-x",
       "phosphorSymbol": "FileX",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3768:10286"
     },
     {
       "nodeId": "125:8179",
@@ -574,7 +643,8 @@
       "symbol": "FishingHook",
       "phosphor": "fish",
       "phosphorSymbol": "Fish",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3763:1338"
     },
     {
       "nodeId": "125:8234",
@@ -582,7 +652,8 @@
       "symbol": "Form",
       "phosphor": "textbox",
       "phosphorSymbol": "Textbox",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3768:16257"
     },
     {
       "nodeId": "125:8242",
@@ -590,7 +661,8 @@
       "symbol": "Funnel",
       "phosphor": "funnel",
       "phosphorSymbol": "Funnel",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3666:1778"
     },
     {
       "nodeId": "125:8244",
@@ -598,7 +670,8 @@
       "symbol": "FunnelPlus",
       "phosphor": "funnel",
       "phosphorSymbol": "Funnel",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3666:1778"
     },
     {
       "nodeId": "125:8246",
@@ -606,7 +679,8 @@
       "symbol": "FunnelX",
       "phosphor": "funnel-x",
       "phosphorSymbol": "FunnelX",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3768:12195"
     },
     {
       "nodeId": "125:8255",
@@ -614,7 +688,8 @@
       "symbol": "GamepadDirectional",
       "phosphor": "game-controller",
       "phosphorSymbol": "GameController",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:2404"
     },
     {
       "nodeId": "125:8260",
@@ -622,7 +697,8 @@
       "symbol": "GeorgianLari",
       "phosphor": "currency-circle-dollar",
       "phosphorSymbol": "CurrencyCircleDollar",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3769:4859"
     },
     {
       "nodeId": "125:8265",
@@ -630,7 +706,8 @@
       "symbol": "GitBranchMinus",
       "phosphor": "git-branch",
       "phosphorSymbol": "GitBranch",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3771:3857"
     },
     {
       "nodeId": "125:8287",
@@ -638,7 +715,8 @@
       "symbol": "GlobeX",
       "phosphor": "globe-x",
       "phosphorSymbol": "GlobeX",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3764:3277"
     },
     {
       "nodeId": "125:8290",
@@ -646,7 +724,8 @@
       "symbol": "Gpu",
       "phosphor": "graphics-card",
       "phosphorSymbol": "GraphicsCard",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3771:4384"
     },
     {
       "nodeId": "125:8298",
@@ -654,7 +733,8 @@
       "symbol": "Grid3x2",
       "phosphor": "grid-four",
       "phosphorSymbol": "GridFour",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:9729"
     },
     {
       "nodeId": "125:8307",
@@ -662,7 +742,8 @@
       "symbol": "Hamburger",
       "phosphor": "hamburger",
       "phosphorSymbol": "Hamburger",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3769:7353"
     },
     {
       "nodeId": "125:8312",
@@ -670,7 +751,8 @@
       "symbol": "HandFist",
       "phosphor": "hand-fist",
       "phosphorSymbol": "HandFist",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3770:6440"
     },
     {
       "nodeId": "125:8319",
@@ -678,7 +760,8 @@
       "symbol": "Handbag",
       "phosphor": "handbag",
       "phosphorSymbol": "Handbag",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3769:7583"
     },
     {
       "nodeId": "125:8327",
@@ -686,7 +769,8 @@
       "symbol": "HatGlasses",
       "phosphor": "detective",
       "phosphorSymbol": "Detective",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3771:5297"
     },
     {
       "nodeId": "125:8330",
@@ -694,7 +778,8 @@
       "symbol": "Hd",
       "phosphor": "high-definition",
       "phosphorSymbol": "HighDefinition",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3764:11147"
     },
     {
       "nodeId": "125:8346",
@@ -702,7 +787,8 @@
       "symbol": "HeartMinus",
       "phosphor": "heart-break",
       "phosphorSymbol": "HeartBreak",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:2763"
     },
     {
       "nodeId": "125:8349",
@@ -710,7 +796,8 @@
       "symbol": "HeartPlus",
       "phosphor": "heart",
       "phosphorSymbol": "Heart",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3667:1694"
     },
     {
       "nodeId": "125:8353",
@@ -718,7 +805,8 @@
       "symbol": "Helicopter",
       "phosphor": "airplane-tilt",
       "phosphorSymbol": "AirplaneTilt",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3764:573"
     },
     {
       "nodeId": "125:8364",
@@ -726,7 +814,8 @@
       "symbol": "HouseHeart",
       "phosphor": "house",
       "phosphorSymbol": "House",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3666:1694"
     },
     {
       "nodeId": "125:8368",
@@ -734,7 +823,8 @@
       "symbol": "HouseWifi",
       "phosphor": "house",
       "phosphorSymbol": "House",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3666:1694"
     },
     {
       "nodeId": "125:8373",
@@ -742,7 +832,8 @@
       "symbol": "IdCardLanyard",
       "phosphor": "identification-badge",
       "phosphorSymbol": "IdentificationBadge",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3770:7273"
     },
     {
       "nodeId": "125:8382",
@@ -750,7 +841,8 @@
       "symbol": "ImageUpscale",
       "phosphor": "resize",
       "phosphorSymbol": "Resize",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:13050"
     },
     {
       "nodeId": "125:8398",
@@ -758,7 +850,8 @@
       "symbol": "Kayak",
       "phosphor": "boat",
       "phosphorSymbol": "Boat",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3764:990"
     },
     {
       "nodeId": "125:8417",
@@ -766,7 +859,8 @@
       "symbol": "LaptopMinimalCheck",
       "phosphor": "laptop",
       "phosphorSymbol": "Laptop",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3767:12294"
     },
     {
       "nodeId": "125:8424",
@@ -774,7 +868,8 @@
       "symbol": "LayersPlus",
       "phosphor": "stack-plus",
       "phosphorSymbol": "StackPlus",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:15536"
     },
     {
       "nodeId": "125:8441",
@@ -782,7 +877,8 @@
       "symbol": "LineSquiggle",
       "phosphor": "wave-sine",
       "phosphorSymbol": "WaveSine",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3764:16525"
     },
     {
       "nodeId": "125:8450",
@@ -790,7 +886,8 @@
       "symbol": "ListChevronsDownUp",
       "phosphor": "arrows-in-line-vertical",
       "phosphorSymbol": "ArrowsInLineVertical",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3770:2620"
     },
     {
       "nodeId": "125:8452",
@@ -798,7 +895,8 @@
       "symbol": "ListChevronsUpDown",
       "phosphor": "arrows-out-line-vertical",
       "phosphorSymbol": "ArrowsOutLineVertical",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3770:3221"
     },
     {
       "nodeId": "125:8457",
@@ -806,7 +904,8 @@
       "symbol": "ListFilterPlus",
       "phosphor": "list-plus",
       "phosphorSymbol": "ListPlus",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3768:12781"
     },
     {
       "nodeId": "125:8499",
@@ -814,7 +913,8 @@
       "symbol": "MapMinus",
       "phosphor": "map-trifold",
       "phosphorSymbol": "MapTrifold",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3764:4898"
     },
     {
       "nodeId": "125:8508",
@@ -822,7 +922,8 @@
       "symbol": "MapPinPen",
       "phosphor": "map-pin",
       "phosphorSymbol": "MapPin",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3667:1750"
     },
     {
       "nodeId": "125:8515",
@@ -830,7 +931,8 @@
       "symbol": "MapPlus",
       "phosphor": "map-pin-plus",
       "phosphorSymbol": "MapPinPlus",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3764:4599"
     },
     {
       "nodeId": "125:8517",
@@ -838,7 +940,8 @@
       "symbol": "Mars",
       "phosphor": "gender-male",
       "phosphorSymbol": "GenderMale",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3770:5726"
     },
     {
       "nodeId": "125:8519",
@@ -846,7 +949,8 @@
       "symbol": "MarsStroke",
       "phosphor": "gender-transgender",
       "phosphorSymbol": "GenderTransgender",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3770:5959"
     },
     {
       "nodeId": "125:8573",
@@ -854,7 +958,8 @@
       "symbol": "MonitorCloud",
       "phosphor": "monitor",
       "phosphorSymbol": "Monitor",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3767:13765"
     },
     {
       "nodeId": "125:8588",
@@ -862,7 +967,8 @@
       "symbol": "Motorbike",
       "phosphor": "motorcycle",
       "phosphorSymbol": "Motorcycle",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3764:5237"
     },
     {
       "nodeId": "125:8596",
@@ -870,7 +976,8 @@
       "symbol": "MousePointer2Off",
       "phosphor": "cursor",
       "phosphorSymbol": "Cursor",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3767:9462"
     },
     {
       "nodeId": "125:8625",
@@ -878,7 +985,8 @@
       "symbol": "NonBinary",
       "phosphor": "gender-nonbinary",
       "phosphorSymbol": "GenderNonbinary",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3770:5878"
     },
     {
       "nodeId": "125:8657",
@@ -886,7 +994,8 @@
       "symbol": "Panda",
       "phosphor": "paw-print",
       "phosphorSymbol": "PawPrint",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3763:2398"
     },
     {
       "nodeId": "125:8667",
@@ -894,7 +1003,8 @@
       "symbol": "PanelLeftRightDashed",
       "phosphor": "sidebar-simple",
       "phosphorSymbol": "SidebarSimple",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3665:1729"
     },
     {
       "nodeId": "125:8674",
@@ -902,7 +1012,8 @@
       "symbol": "PanelTopBottomDashed",
       "phosphor": "rectangle-dashed",
       "phosphorSymbol": "RectangleDashed",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:12959"
     },
     {
       "nodeId": "125:8771",
@@ -910,7 +1021,8 @@
       "symbol": "ReceiptTurkishLira",
       "phosphor": "receipt",
       "phosphorSymbol": "Receipt",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3769:10607"
     },
     {
       "nodeId": "125:8773",
@@ -918,7 +1030,8 @@
       "symbol": "RectangleCircle",
       "phosphor": "rectangle",
       "phosphorSymbol": "Rectangle",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:12858"
     },
     {
       "nodeId": "125:8776",
@@ -926,7 +1039,8 @@
       "symbol": "RectangleGoggles",
       "phosphor": "virtual-reality",
       "phosphorSymbol": "VirtualReality",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:5598"
     },
     {
       "nodeId": "125:8803",
@@ -934,7 +1048,8 @@
       "symbol": "Rose",
       "phosphor": "flower",
       "phosphorSymbol": "Flower",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3689:171695"
     },
     {
       "nodeId": "125:8807",
@@ -942,7 +1057,8 @@
       "symbol": "RotateCcwKey",
       "phosphor": "key",
       "phosphorSymbol": "Key",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3771:5857"
     },
     {
       "nodeId": "125:8820",
@@ -950,7 +1066,8 @@
       "symbol": "RulerDimensionLine",
       "phosphor": "ruler",
       "phosphorSymbol": "Ruler",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:13367"
     },
     {
       "nodeId": "125:8828",
@@ -958,7 +1075,8 @@
       "symbol": "SaudiRiyal",
       "phosphor": "currency-circle-dollar",
       "phosphorSymbol": "CurrencyCircleDollar",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3769:4859"
     },
     {
       "nodeId": "125:8840",
@@ -966,7 +1084,8 @@
       "symbol": "ScanHeart",
       "phosphor": "heartbeat",
       "phosphorSymbol": "Heartbeat",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3767:4108"
     },
     {
       "nodeId": "125:8849",
@@ -974,7 +1093,8 @@
       "symbol": "Scooter",
       "phosphor": "scooter",
       "phosphorSymbol": "Scooter",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3764:5991"
     },
     {
       "nodeId": "125:8856",
@@ -982,7 +1102,8 @@
       "symbol": "SearchAlert",
       "phosphor": "magnifying-glass",
       "phosphorSymbol": "MagnifyingGlass",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3664:1793"
     },
     {
       "nodeId": "125:8889",
@@ -990,7 +1111,8 @@
       "symbol": "ShieldUser",
       "phosphor": "shield",
       "phosphorSymbol": "Shield",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3771:7519"
     },
     {
       "nodeId": "125:8900",
@@ -998,7 +1120,8 @@
       "symbol": "Shredder",
       "phosphor": "trash",
       "phosphorSymbol": "Trash",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3666:1764"
     },
     {
       "nodeId": "125:8902",
@@ -1006,7 +1129,8 @@
       "symbol": "Shrimp",
       "phosphor": "shrimp",
       "phosphorSymbol": "Shrimp",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3763:2975"
     },
     {
       "nodeId": "125:8932",
@@ -1014,7 +1138,8 @@
       "symbol": "SoapDispenserDroplet",
       "phosphor": "hand-soap",
       "phosphorSymbol": "HandSoap",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3767:4037"
     },
     {
       "nodeId": "125:8935",
@@ -1022,7 +1147,8 @@
       "symbol": "SolarPanel",
       "phosphor": "solar-panel",
       "phosphorSymbol": "SolarPanel",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3769:11946"
     },
     {
       "nodeId": "125:8947",
@@ -1030,7 +1156,8 @@
       "symbol": "SplinePointer",
       "phosphor": "bezier-curve",
       "phosphorSymbol": "BezierCurve",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:6786"
     },
     {
       "nodeId": "125:8950",
@@ -1038,7 +1165,8 @@
       "symbol": "Spool",
       "phosphor": "spiral",
       "phosphorSymbol": "Spiral",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3765:4922"
     },
     {
       "nodeId": "125:8952",
@@ -1046,7 +1174,8 @@
       "symbol": "Spotlight",
       "phosphor": "lamp",
       "phosphorSymbol": "Lamp",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3769:8569"
     },
     {
       "nodeId": "125:8985",
@@ -1054,7 +1183,8 @@
       "symbol": "SquareDashedTopSolid",
       "phosphor": "square",
       "phosphorSymbol": "Square",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:14898"
     },
     {
       "nodeId": "125:8999",
@@ -1062,7 +1192,8 @@
       "symbol": "SquarePause",
       "phosphor": "pause",
       "phosphorSymbol": "Pause",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3665:1757"
     },
     {
       "nodeId": "125:9009",
@@ -1070,7 +1201,8 @@
       "symbol": "SquareRoundCorner",
       "phosphor": "square",
       "phosphorSymbol": "Square",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:14898"
     },
     {
       "nodeId": "125:9018",
@@ -1078,7 +1210,8 @@
       "symbol": "SquareStar",
       "phosphor": "star",
       "phosphorSymbol": "Star",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3667:1701"
     },
     {
       "nodeId": "125:9020",
@@ -1086,7 +1219,8 @@
       "symbol": "SquareStop",
       "phosphor": "stop",
       "phosphorSymbol": "Stop",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3764:15524"
     },
     {
       "nodeId": "125:9026",
@@ -1094,7 +1228,8 @@
       "symbol": "SquaresExclude",
       "phosphor": "exclude-square",
       "phosphorSymbol": "ExcludeSquare",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:8842"
     },
     {
       "nodeId": "125:9028",
@@ -1102,7 +1237,8 @@
       "symbol": "SquaresIntersect",
       "phosphor": "intersect-square",
       "phosphorSymbol": "IntersectSquare",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:10186"
     },
     {
       "nodeId": "125:9030",
@@ -1110,7 +1246,8 @@
       "symbol": "SquaresSubtract",
       "phosphor": "subtract-square",
       "phosphorSymbol": "SubtractSquare",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:15852"
     },
     {
       "nodeId": "125:9032",
@@ -1118,7 +1255,8 @@
       "symbol": "SquaresUnite",
       "phosphor": "unite-square",
       "phosphorSymbol": "UniteSquare",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:16344"
     },
     {
       "nodeId": "125:9035",
@@ -1126,7 +1264,8 @@
       "symbol": "SquircleDashed",
       "phosphor": "circle-dashed",
       "phosphorSymbol": "CircleDashed",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3765:7133"
     },
     {
       "nodeId": "125:9047",
@@ -1134,7 +1273,8 @@
       "symbol": "Stone",
       "phosphor": "hexagon",
       "phosphorSymbol": "Hexagon",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3765:9881"
     },
     {
       "nodeId": "125:9105",
@@ -1142,7 +1282,8 @@
       "symbol": "TextWrap",
       "phosphor": "text-indent",
       "phosphorSymbol": "TextIndent",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3768:15548"
     },
     {
       "nodeId": "125:9127",
@@ -1150,7 +1291,8 @@
       "symbol": "Toilet",
       "phosphor": "toilet",
       "phosphorSymbol": "Toilet",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3767:4828"
     },
     {
       "nodeId": "125:9129",
@@ -1158,7 +1300,8 @@
       "symbol": "ToolCase",
       "phosphor": "toolbox",
       "phosphorSymbol": "Toolbox",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3769:13064"
     },
     {
       "nodeId": "125:9131",
@@ -1166,7 +1309,8 @@
       "symbol": "Toolbox",
       "phosphor": "toolbox",
       "phosphorSymbol": "Toolbox",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3769:13064"
     },
     {
       "nodeId": "125:9145",
@@ -1174,7 +1318,8 @@
       "symbol": "Transgender",
       "phosphor": "gender-transgender",
       "phosphorSymbol": "GenderTransgender",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3770:5959"
     },
     {
       "nodeId": "125:9159",
@@ -1182,7 +1327,8 @@
       "symbol": "TriangleDashed",
       "phosphor": "triangle-dashed",
       "phosphorSymbol": "TriangleDashed",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:16166"
     },
     {
       "nodeId": "125:9164",
@@ -1190,7 +1336,8 @@
       "symbol": "TruckElectric",
       "phosphor": "truck",
       "phosphorSymbol": "Truck",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3764:8046"
     },
     {
       "nodeId": "125:9166",
@@ -1198,7 +1345,8 @@
       "symbol": "TurkishLira",
       "phosphor": "currency-circle-dollar",
       "phosphorSymbol": "CurrencyCircleDollar",
-      "match": "substitute"
+      "match": "substitute",
+      "figmaNodeId": "3769:4859"
     },
     {
       "nodeId": "125:9168",
@@ -1206,7 +1354,8 @@
       "symbol": "Turntable",
       "phosphor": "vinyl-record",
       "phosphorSymbol": "VinylRecord",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3675:222"
     },
     {
       "nodeId": "125:9196",
@@ -1214,7 +1363,8 @@
       "symbol": "UserLock",
       "phosphor": "lock",
       "phosphorSymbol": "Lock",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3667:1708"
     },
     {
       "nodeId": "125:9210",
@@ -1222,7 +1372,8 @@
       "symbol": "UserStar",
       "phosphor": "user",
       "phosphorSymbol": "User",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3666:1708"
     },
     {
       "nodeId": "125:9218",
@@ -1230,7 +1381,8 @@
       "symbol": "Van",
       "phosphor": "van",
       "phosphorSymbol": "Van",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3764:8142"
     },
     {
       "nodeId": "125:9222",
@@ -1238,7 +1390,8 @@
       "symbol": "VectorSquare",
       "phosphor": "bounding-box",
       "phosphorSymbol": "BoundingBox",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3765:6976"
     },
     {
       "nodeId": "125:9226",
@@ -1246,7 +1399,8 @@
       "symbol": "Venus",
       "phosphor": "gender-female",
       "phosphorSymbol": "GenderFemale",
-      "match": "exact"
+      "match": "exact",
+      "figmaNodeId": "3770:5564"
     },
     {
       "nodeId": "125:9228",
@@ -1254,7 +1408,8 @@
       "symbol": "VenusAndMars",
       "phosphor": "gender-intersex",
       "phosphorSymbol": "GenderIntersex",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3770:5650"
     },
     {
       "nodeId": "125:9254",
@@ -1262,7 +1417,8 @@
       "symbol": "WavesArrowDown",
       "phosphor": "waves",
       "phosphorSymbol": "Waves",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3763:4344"
     },
     {
       "nodeId": "125:9256",
@@ -1270,7 +1426,8 @@
       "symbol": "WavesArrowUp",
       "phosphor": "waves",
       "phosphorSymbol": "Waves",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3763:4344"
     },
     {
       "nodeId": "125:9258",
@@ -1278,7 +1435,8 @@
       "symbol": "WavesLadder",
       "phosphor": "ladder",
       "phosphorSymbol": "Ladder",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3769:8402"
     },
     {
       "nodeId": "125:9265",
@@ -1286,7 +1444,8 @@
       "symbol": "WeightTilde",
       "phosphor": "scales",
       "phosphorSymbol": "Scales",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3769:10881"
     },
     {
       "nodeId": "125:9271",
@@ -1294,7 +1453,8 @@
       "symbol": "WifiCog",
       "phosphor": "wifi-high",
       "phosphorSymbol": "WifiHigh",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3767:17101"
     },
     {
       "nodeId": "125:9276",
@@ -1302,7 +1462,8 @@
       "symbol": "WifiPen",
       "phosphor": "wifi-high",
       "phosphorSymbol": "WifiHigh",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3767:17101"
     },
     {
       "nodeId": "125:9278",
@@ -1310,7 +1471,8 @@
       "symbol": "WifiSync",
       "phosphor": "wifi-high",
       "phosphorSymbol": "WifiHigh",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3767:17101"
     },
     {
       "nodeId": "125:9282",
@@ -1318,7 +1480,19 @@
       "symbol": "WindArrowDown",
       "phosphor": "wind",
       "phosphorSymbol": "Wind",
-      "match": "close"
+      "match": "close",
+      "figmaNodeId": "3763:4422"
     }
-  ]
+  ],
+  "figma": {
+    "fileKey": "rkJclvwYpmw9ja5vUwkl3P",
+    "page": "✦ Iconset",
+    "sections": {
+      "meaning": "3664:1666",
+      "catalogue": "3762:66"
+    },
+    "decision": "DS-011",
+    "checkedOn": "2026-12-24",
+    "note": "The Lucide masters (li:*) were removed from the Wardo DS file. Each row's figmaNodeId is the Phosphor component set on the Iconset page that draws the same glyph, with Weight variants Regular, Thin, Light, Bold, Fill and Duotone. The original Lucide node id stays in nodeId so coverage history still resolves."
+  }
 }
