@@ -5750,6 +5750,10 @@
 }
 
 /* Wardo web components. Fonts are supplied by the consuming application. */
+/* Long words in headings must never run past the screen edge (DES-68). :where() keeps specificity at zero.
+   Media-query em follows the reader's browser text size, so hyphenation covers 320px screens and enlarged text on phones. */
+:where([data-wardo-theme]) :where(h1,h2,h3,h4,h5,h6){overflow-wrap:break-word}
+@media(max-width:22em){:where([data-wardo-theme]) :where(h1,h2,h3,h4,h5,h6){-webkit-hyphens:auto;hyphens:auto}}
 .wardo-button,.wardo-field,.wardo-selection,.wardo-accordion,.wardo-card,.wardo-tag,.wardo-radio-group { box-sizing:border-box; color:var(--color-text-primary); }
 .wardo-button *, .wardo-field *, .wardo-accordion *, .wardo-card * {box-sizing:border-box}
 .wardo-button { --action-bg:var(--color-action-primary); --action-fg:var(--color-action-primary-foreground); display:inline-flex;align-items:center;justify-content:center;gap:var(--control-spacing-content);min-height:var(--control-size-min-height);padding:.65em calc(1.5em - 1px);border:1px solid transparent;border-radius:var(--control-shape-radius);font:500 var(--control-type-label-font-size)/1.2 var(--font-heading);background:var(--action-bg);color:var(--action-fg);cursor:pointer;text-decoration:none;vertical-align:middle;position:relative;isolation:isolate;transition:background-color var(--motion-duration-fast),color var(--motion-duration-fast),box-shadow var(--motion-duration-fast); }

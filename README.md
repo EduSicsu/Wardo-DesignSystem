@@ -68,6 +68,8 @@ export function Example() {
 
 Load Geologica and Source Serif 4 in your application. The preview uses the two `@fontsource-variable` packages. The component package supplies fallback font stacks but does not load fonts automatically.
 
+Headings inside `WardoProvider` wrap long words, and hyphenate them on very narrow screens or when the reader enlarges text. Set the correct `lang` on the page (for example `en` or `pt-BR`), because browsers need it to hyphenate. For page titles, use heading 40 on desktop and heading 32 on mobile.
+
 Use `WardoProvider` so popovers and modal portals inherit the selected theme. Supported themes: `wardo-light`, `wardo-dark`, `ocean-light`, `ocean-dark`, `orchid-light`, `orchid-dark`, `ember-light`, `ember-dark`, `cloud-light`, or `cloud-dark`. Controls expose `size` and `condition` props. Use `dir="rtl"` on the component or an ancestor for right-to-left layouts.
 
 Pass an accessible name (`aria-label`) to icon-only buttons. Use `selected` for a toggle button, `busy` during work, and `type="submit"` explicitly for submission. TextField, Checkbox, Switch, Select, RadioGroup, and Slider support native form behavior. Accordion supports both controlled `expanded` and uncontrolled `defaultExpanded`; groups support controlled `openItems` or uncontrolled `defaultOpenItems`.
